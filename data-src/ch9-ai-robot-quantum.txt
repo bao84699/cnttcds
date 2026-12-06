@@ -1,0 +1,501 @@
+CHƯƠNG 9: TRÍ TUỆ NHÂN TẠO (AI), ROBOT HỌC, ĐIỆN TOÁN LƯỢNG TỬ VÀ ĐẠO ĐỨC CÔNG NGHỆ
+
+Câu 1: Trong bối cảnh chuyển đổi số tại doanh nghiệp ngân hàng như HSBC, "black box effect" trong ứng dụng machine learning AI đề cập đến vấn đề đạo đức nào sau đây?
+A. Tăng tốc độ xử lý dữ liệu
+B. Khó giải thích cách AI đưa ra quyết định
+C. Tăng độ chính xác dự đoán
+D. Giảm chi phí lao động
+Đáp án: B
+Mã: C914
+Gợi ý: "Hộp đen" (black box) nghĩa là nhìn thấy đầu vào và đầu ra nhưng không rõ cơ chế suy luận bên trong.
+Giải thích: Chương 9 (Hiệu ứng hộp đen · Mã C914): "Black box effect" chỉ việc các mô hình học máy phức tạp không minh bạch cách thức suy luận, khiến con người khó giải thích lý do AI đưa ra một quyết định cụ thể.
+
+Câu 2: Trong AML applications powered by AI tại HSBC, feature engineering được sử dụng để xác định yếu tố dữ liệu hữu ích, liên quan đến an toàn thông tin bằng cách?
+A. Không liên quan đến dữ liệu
+B. Giảm số lượng nhân viên
+C. Chỉ tăng doanh thu
+D. Đảm bảo dữ liệu được chọn lọc để tránh rò rỉ thông tin nhạy cảm
+Đáp án: D
+Mã: C914
+Gợi ý: Feature engineering chọn lọc các đặc trưng cần thiết thay vì đưa toàn bộ thông tin mật của khách hàng vào mô hình.
+Giải thích: Chương 9 (AML & An toàn thông tin · Mã C914): Khi trích chọn đặc trưng (feature engineering) cho hệ thống chống rửa tiền (AML), việc lọc bỏ trường không cần thiết giúp bảo vệ dữ liệu nhạy cảm của khách hàng.
+
+Câu 3: Định nghĩa artificial intelligence theo Oxford University Press nhấn mạnh khả năng thực hiện nhiệm vụ yêu cầu trí tuệ con người, nhưng có thể gây lo ngại về quyền riêng tư vì?
+A. Thu thập dữ liệu lớn từ người dùng
+B. Chỉ áp dụng cho robot
+C. Giảm sử dụng công nghệ
+D. Không sử dụng dữ liệu
+Đáp án: A
+Mã: C914
+Gợi ý: Để AI đạt khả năng thông minh như con người, mô hình cần được nuôi bằng lượng dữ liệu người dùng rất lớn.
+Giải thích: Chương 9 (AI & Quyền riêng tư · Mã C914): AI cần thu thập và phân tích khối lượng dữ liệu khổng lồ từ hoạt động người dùng để huấn luyện và suy luận, làm tăng nguy cơ xâm phạm quyền riêng tư.
+
+Câu 4: Turing Test đánh giá trí tuệ AI dựa trên khả năng trò chuyện, nhưng trong chuyển đổi số doanh nghiệp, nó có thể liên quan đến vấn đề sức khỏe số nếu dẫn đến?
+A. Chỉ kiểm tra robot
+B. Giảm giao tiếp
+C. Tăng tương tác ảo, gây nghiện công nghệ
+D. Không dùng chat
+Đáp án: C
+Mã: C914
+Gợi ý: Khi AI trò chuyện ngày càng giống người thật, con người dễ gắn bó quá mức với tương tác ảo.
+Giải thích: Chương 9 (Turing Test & Sức khỏe số · Mã C914): Hệ thống AI hội thoại mượt mà như người có thể kéo người dùng vào tương tác ảo kéo dài, dẫn tới lệ thuộc hoặc nghiện công nghệ.
+
+Câu 5: Artificial Narrow Intelligence (ANI) là giai đoạn AI hiện tại, tập trung vào nhiệm vụ hẹp, nhưng có thể ảnh hưởng đến bền vững trong doanh nghiệp bằng cách?
+A. Tăng lãng phí
+B. Không tối ưu
+C. Chỉ siêu trí tuệ
+D. Tối ưu hóa quy trình, giảm lãng phí năng lượng
+Đáp án: D
+Mã: C914
+Gợi ý: AI hẹp rất giỏi tối ưu từng công đoạn chuyên biệt như điều phối điện, lộ trình hay sản xuất.
+Giải thích: Chương 9 (ANI & Bền vững · Mã C914): Dù chỉ giải quyết tác vụ chuyên biệt, ANI giúp tối ưu vận hành quy trình, tiết kiệm nguyên liệu và giảm lãng phí năng lượng cho doanh nghiệp.
+
+Câu 6: Trong HSBC, AI giúp giảm false positives trong AML bằng 20%, liên quan đến đạo đức vì?
+A. Tăng false positives
+B. Không giảm lỗi
+C. Chỉ tăng phạt
+D. Tránh cáo buộc sai, đảm bảo công bằng
+Đáp án: D
+Mã: C914
+Gợi ý: "False positive" trong chống rửa tiền là cảnh báo nhầm khách hàng vô tội thành đối tượng nghi vấn.
+Giải thích: Chương 9 (Đạo đức AML tại HSBC · Mã C914): Giảm 20% báo động giả (false positives) giúp ngân hàng hạn chế đóng băng nhầm tài khoản hoặc cáo buộc sai khách hàng, bảo đảm công bằng đạo đức.
+
+Câu 7: Quantum Computing có tiềm năng vượt trội máy tính hiện đại, nhưng lo ngại về an toàn thông tin là gì trong chuyển đổi số?
+A. Phá vỡ mã hóa hiện tại, đe dọa bảo mật dữ liệu
+B. Chỉ dùng cho robot
+C. Giảm bảo mật
+D. Không phá mã
+Đáp án: A
+Mã: C914
+Gợi ý: Năng lực tính toán song song lượng tử có thể giải các bài toán mật mã khóa công khai hiện nay cực nhanh.
+Giải thích: Chương 9 (Điện toán lượng tử & Bảo mật · Mã C914): Máy tính lượng tử đủ mạnh có thể phá vỡ các chuẩn mã hóa truyền thống (như RSA), đe dọa nghiêm trọng tính bí mật của dữ liệu số.
+
+Câu 8: Robotics kết hợp AI có thể thay thế việc làm, liên quan đến vấn đề đạo đức xã hội trong doanh nghiệp như?
+A. Không thay thế
+B. Chỉ lợi nhuận
+C. Mất việc làm, cần đào tạo lại lao động
+D. Tăng việc làm
+Đáp án: C
+Mã: C914
+Gợi ý: Tự động hóa thông minh đòi hỏi doanh nghiệp có trách nhiệm với lực lượng lao động bị thay thế.
+Giải thích: Chương 9 (Robot học & Xã hội · Mã C914): Sự thay thế lao động lặp lại bởi robot và AI đặt ra trách nhiệm đạo đức xã hội về giải quyết mất việc làm và đào tạo lại (reskilling) cho nhân viên.
+
+Câu 9: Trong AI applications in business, thu thập dữ liệu lớn có thể vi phạm quyền riêng tư nếu?
+A. Không thu thập dữ liệu
+B. Giảm dữ liệu
+C. Chỉ dùng nội bộ
+D. Không có sự đồng ý từ khách hàng
+Đáp án: D
+Mã: C914
+Gợi ý: Mọi hoạt động thu thập và dùng dữ liệu cá nhân đều đòi hỏi sự chấp thuận minh bạch từ chủ thể dữ liệu.
+Giải thích: Chương 9 (Quyền riêng tư dữ liệu AI · Mã C914): Việc thu thập và xử lý dữ liệu khách hàng cho ứng dụng AI mà không có sự đồng ý rõ ràng từ khách hàng sẽ vi phạm quyền riêng tư.
+
+Câu 10: Artificial General Intelligence (AGI) là giai đoạn tương lai, nhưng có thể ảnh hưởng đến sức khỏe số bằng cách?
+A. Giảm phụ thuộc
+B. Chỉ ANI
+C. Tăng phụ thuộc AI, gây stress tâm lý
+D. Không tương lai
+Đáp án: C
+Mã: C914
+Gợi ý: AI tổng quát có năng lực nhận thức ngang con người dễ khiến con người ỷ lại hoặc lo âu về vai trò bản thân.
+Giải thích: Chương 9 (AGI & Sức khỏe số · Mã C914): Sự xuất hiện của AGI có thể làm tăng mức độ phụ thuộc vào máy móc và tạo áp lực tâm lý, lo âu về năng lực cạnh tranh cho con người.
+
+Câu 11: Industrial Revolution thứ tư liên quan đến AI và robotics, thúc đẩy bền vững trong doanh nghiệp bằng cách?
+A. Tăng khí thải
+B. Chỉ lịch sử
+C. Tối ưu hóa sản xuất, giảm khí thải
+D. Không tối ưu
+Đáp án: C
+Mã: C914
+Gợi ý: Cách mạng công nghiệp 4.0 dùng nhà máy thông minh để sản xuất chính xác và ít phế phẩm hơn.
+Giải thích: Chương 9 (Công nghiệp 4.0 & Bền vững · Mã C914): Kết hợp AI và robot trong Công nghiệp 4.0 giúp tự động hóa chính xác, giảm phế phẩm sản xuất, tiết kiệm năng lượng và cắt giảm khí thải.
+
+Câu 12: Trong HSBC, AI phát hiện gian lận tín dụng, liên quan đến an toàn thông tin bằng cách?
+A. Không bảo vệ
+B. Tăng rủi ro
+C. Bảo vệ hệ thống khỏi hacker
+D. Chỉ AML
+Đáp án: C
+Mã: C914
+Gợi ý: Hệ thống AI giám sát giao dịch bất thường giúp phát hiện và ngăn chặn kịp thời các cuộc tấn công gian lận.
+Giải thích: Chương 9 (AI phát hiện gian lận · Mã C914): Việc phát hiện sớm giao dịch tín dụng bất thường giúp ngân hàng bảo vệ hệ thống thanh toán và tài sản khách hàng trước hành vi xâm nhập của hacker.
+
+Câu 13: Artificial Super Intelligence (ASI) vượt trội con người, nhưng lo ngại đạo đức là gì?
+A. Giảm trí tuệ
+B. Chỉ ANI
+C. Kiểm soát AI để tránh lạm dụng
+D. Không vượt trội
+Đáp án: C
+Mã: C914
+Gợi ý: Khi trí tuệ nhân tạo vượt xa con người, bài toán lớn nhất là giữ quyền kiểm soát và đảm bảo AI tuân thủ giá trị nhân loại.
+Giải thích: Chương 9 (Siêu trí tuệ ASI · Mã C914): Với ASI, mối bận tâm đạo đức hàng đầu là thiết lập cơ chế kiểm soát an toàn để ngăn chặn nguy cơ mất kiểm soát hoặc lạm dụng quyền lực công nghệ.
+
+Câu 14: Trong chuyển đổi số tại ngân hàng, việc sử dụng machine learning trong AML tại HSBC có thể dẫn đến vấn đề đạo đức nếu AI bị bias, dựa trên?
+A. Giảm bias
+B. Không dùng dữ liệu
+C. Chỉ tăng tốc độ
+D. Dữ liệu huấn luyện không đa dạng, dẫn đến phân biệt đối xử
+Đáp án: D
+Mã: C924
+Gợi ý: "Garbage in, garbage out" — dữ liệu đầu vào thiên lệch sẽ khiến mô hình chấm điểm/cảnh báo phân biệt đối xử.
+Giải thích: Chương 9 (Thiên vị AI trong ngân hàng · Mã C924): Nếu dữ liệu lịch sử huấn luyện thiếu đa dạng hoặc mang định kiến, mô hình AML có thể đánh dấu sai lệch và phân biệt đối xử với một số nhóm khách hàng.
+
+Câu 15: Quyền riêng tư trong AI applications in society bị ảnh hưởng khi dữ liệu cá nhân được sử dụng cho recommendation systems, nếu?
+A. Không chia sẻ
+B. Dữ liệu được chia sẻ mà không minh bạch
+C. Chỉ nội bộ
+D. Giảm dữ liệu
+Đáp án: B
+Mã: C924
+Gợi ý: Người dùng cần biết dữ liệu của mình được thu thập và luân chuyển tới đâu.
+Giải thích: Chương 9 (Hệ thống gợi ý & Quyền riêng tư · Mã C924): Việc dùng hoặc chia sẻ dữ liệu cá nhân để huấn luyện hệ thống đề xuất mà không công khai minh bạch với người dùng là xâm phạm quyền riêng tư.
+
+Câu 16: Trong robotics kết hợp AI, vấn đề bền vững trong doanh nghiệp sản xuất là gì nếu robot tăng năng suất nhưng?
+A. Tăng tiêu thụ năng lượng, cần thiết kế xanh
+B. Không tăng năng suất
+C. Giảm năng lượng
+D. Chỉ thủ công
+Đáp án: A
+Mã: C924
+Gợi ý: Dây chuyền robot chạy liên tục đòi hỏi nguồn điện lớn nếu không tối ưu phần cứng và năng lượng sạch.
+Giải thích: Chương 9 (Robot học & Bền vững · Mã C924): Tự động hóa bằng robot giúp tăng sản lượng nhưng làm tăng mức tiêu thụ điện năng, đòi hỏi thiết kế tiết kiệm năng lượng và sử dụng nguồn điện xanh.
+
+Câu 17: An toàn thông tin trong quantum computing có rủi ro cao vì?
+A. Chỉ máy tính cũ
+B. Giảm rủi ro
+C. Khả năng tính toán nhanh phá vỡ mã hóa, đe dọa dữ liệu doanh nghiệp
+D. Không phá mã
+Đáp án: C
+Mã: C924
+Gợi ý: Thuật toán lượng tử giải bài toán phân tích thừa số nguyên tố nhanh hơn nhiều so với máy tính cổ điển.
+Giải thích: Chương 9 (Rủi ro lượng tử · Mã C924): Sức mạnh tính toán lượng tử có thể giải mã nhanh các giao thức mã hóa hiện hành, đặt dữ liệu nhạy cảm của doanh nghiệp trước nguy cơ bị giải mã.
+
+Câu 18: Sức khỏe số trong chuyển đổi số bị ảnh hưởng bởi AI như Google Assistant, vì?
+A. Tăng thời gian sử dụng thiết bị, dẫn đến mệt mỏi kỹ thuật số
+B. Chỉ trò chuyện
+C. Không assistant
+D. Giảm sử dụng
+Đáp án: A
+Mã: C924
+Gợi ý: Trợ lý ảo tiện lợi khiến người dùng tương tác liên tục với thiết bị số cả ngày.
+Giải thích: Chương 9 (Trợ lý ảo & Sức khỏe số · Mã C924): Sự gắn kết thường xuyên với các trợ lý ảo AI có thể làm tăng tổng thời gian tiếp xúc thiết bị số, gây ra trạng thái mệt mỏi kỹ thuật số (digital fatigue).
+
+Câu 19: Đạo đức trong AI and Society bao gồm việc giảm job displacement bằng cách?
+A. Đào tạo lại nhân viên cho vai trò mới trong chuyển đổi số
+B. Không giảm việc làm
+C. Tăng displacement
+D. Chỉ lợi nhuận
+Đáp án: A
+Mã: C924
+Gợi ý: "Job displacement" là sự dịch chuyển/mất việc làm do công nghệ thay thế.
+Giải thích: Chương 9 (Ứng phó mất việc làm do AI · Mã C924): Doanh nghiệp có trách nhiệm đào tạo lại (reskilling) và nâng cao kỹ năng (upskilling) để người lao động chuyển sang các vai trò mới phù hợp kỷ nguyên số.
+
+Câu 20: Trong HSBC, AI phát hiện unusual activity trên hệ thống, liên quan đến an toàn thông tin bằng cách ngăn chặn?
+A. Hacker truy cập trái phép
+B. Chỉ AML
+C. Không ngăn chặn
+D. Tăng hacker
+Đáp án: A
+Mã: C924
+Gợi ý: Phát hiện hành vi đăng nhập/giao dịch bất thường giúp khóa kịp thời phiên xâm nhập của kẻ xấu.
+Giải thích: Chương 9 (AI trong an ninh ngân hàng · Mã C924): Giám sát hành vi bất thường giúp AI cảnh báo sớm và chặn đứng các nỗ lực xâm nhập trái phép của tin tặc vào hệ thống ngân hàng.
+
+Câu 21: Quyền riêng tư trong robotics có vấn đề nếu robot thu thập dữ liệu cá nhân mà?
+A. Có opt-out
+B. Chỉ công nghiệp
+C. Không thu thập
+D. Không có cơ chế opt-out cho người dùng
+Đáp án: D
+Mã: C924
+Gợi ý: Người dùng cần có quyền lựa chọn từ chối (opt-out) không cho robot ghi âm, ghi hình hay lưu dữ liệu riêng tư.
+Giải thích: Chương 9 (Robot & Quyền riêng tư · Mã C924): Robot dịch vụ/gia đình thường mang nhiều cảm biến camera, micro; nếu thiếu cơ chế từ chối thu thập dữ liệu (opt-out) sẽ xâm phạm nghiêm trọng đời tư người dùng.
+
+Câu 22: Bền vững trong quantum computing bị thách thức vì?
+A. Chỉ lý thuyết
+B. Giảm năng lượng
+C. Không qubit
+D. Cần năng lượng lớn để duy trì qubit, ảnh hưởng môi trường
+Đáp án: D
+Mã: C924
+Gợi ý: Qubit rất nhạy cảm với nhiệt độ và nhiễu nên cần hệ thống làm lạnh cực sâu tiêu tốn nhiều điện năng.
+Giải thích: Chương 9 (Bền vững điện toán lượng tử · Mã C924): Duy trì trạng thái lượng tử ổn định của các qubit đòi hỏi hệ thống làm lạnh nhiệt độ gần độ không tuyệt đối, tiêu thụ lượng điện năng rất lớn.
+
+Câu 23: Sức khỏe số trong AI applications bị ảnh hưởng khi recommendation systems khuyến khích?
+A. Tiêu dùng quá mức, gây stress tài chính
+B. Giảm tiêu dùng
+C. Không recommend
+D. Chỉ mua cần thiết
+Đáp án: A
+Mã: C924
+Gợi ý: Thuật toán gợi ý đánh trúng tâm lý sở thích liên tục mời chào khiến người dùng mua vượt nhu cầu thực.
+Giải thích: Chương 9 (Recommendation & Sức khỏe số · Mã C924): Hệ thống gợi ý liên tục đưa ra sản phẩm hấp dẫn kích thích tiêu dùng quá mức, dễ dẫn tới áp lực chi tiêu và stress tài chính.
+
+Câu 24: Đạo đức trong chuyển đổi số yêu cầu AI phải explainable, đặc biệt trong banking để tránh?
+A. Giảm explainable
+B. Tăng black box
+C. Chỉ tốc độ
+D. Black box effect, đảm bảo trách nhiệm
+Đáp án: D
+Mã: C924
+Gợi ý: Trong tài chính ngân hàng, quyết định từ chối vay hay khóa tài khoản cần giải thích rõ ràng (Explainable AI).
+Giải thích: Chương 9 (Explainable AI · Mã C924): AI có khả năng giải thích (XAI) giúp loại bỏ hiệu ứng hộp đen, bảo đảm tính minh bạch và trách nhiệm giải trình trong các quyết định tài chính quan trọng.
+
+Câu 25: Bền vững trong robotics trong doanh nghiệp được cải thiện bằng cách sử dụng AI để?
+A. Tăng lãng phí
+B. Chỉ thủ công
+C. Tối ưu hóa chuỗi cung ứng, giảm lãng phí
+D. Không tối ưu
+Đáp án: C
+Mã: C924
+Gợi ý: AI điều phối robot vận hành kho bãi và sản xuất chính xác theo nhu cầu giúp giảm phế phẩm.
+Giải thích: Chương 9 (AI + Robot & Bền vững · Mã C924): Kết hợp AI điều khiển robot giúp tối ưu lộ trình kho vận, giảm sai hỏng vật tư và hạn chế lãng phí trong chuỗi cung ứng.
+
+Câu 26: Phân tích đạo đức: Trong chuyển đổi số doanh nghiệp, black box effect trong machine learning AML tại HSBC có thể dẫn đến vấn đề trách nhiệm pháp lý nếu?
+A. Không AML
+B. Không giải thích được quyết định AI, vi phạm quy định ngân hàng
+C. Giải thích dễ dàng
+D. Chỉ tăng tốc độ
+Đáp án: B
+Mã: C934
+Gợi ý: Cơ quan quản lý tài chính yêu cầu ngân hàng phải chứng minh được căn cứ pháp lý và kỹ thuật cho các quyết định kiểm soát.
+Giải thích: Chương 9 (Trách nhiệm pháp lý AI · Mã C934): Nếu ngân hàng không thể giải trình vì sao mô hình AI đánh dấu hoặc chặn giao dịch của khách hàng, tổ chức có thể vi phạm quy định tuân thủ và giải trình pháp lý.
+
+Câu 27: Đánh giá quyền riêng tư: So sánh ANI và AGI, giai đoạn AGI có rủi ro cao hơn vì?
+A. Giảm xử lý
+B. Không dữ liệu
+C. Khả năng xử lý dữ liệu phức tạp hơn, tăng nguy cơ lạm dụng dữ liệu cá nhân
+D. Chỉ ANI
+Đáp án: C
+Mã: C934
+Gợi ý: AGI có thể tự tổng hợp, suy luận liên ngành trên nhiều nguồn dữ liệu khác nhau sâu rộng hơn nhiều so với ANI.
+Giải thích: Chương 9 (So sánh ANI và AGI · Mã C934): Khả năng tự học và suy luận tổng quát của AGI cho phép xâu chuỗi dữ liệu đa nguồn phức tạp, làm gia tăng nguy cơ suy đoán đời tư và lạm dụng dữ liệu cá nhân.
+
+Câu 28: Phân tích bền vững: Quantum computing trong doanh nghiệp có thể giảm tác động môi trường bằng tối ưu hóa, nhưng rủi ro là?
+A. Giảm năng lượng
+B. Không tiêu thụ
+C. Chỉ máy cũ
+D. Tiêu thụ năng lượng cao cho cooling system, bù đắp lợi ích
+Đáp án: D
+Mã: C934
+Gợi ý: Hệ thống làm lạnh (cooling system) cho bộ xử lý lượng tử tiêu tốn nguồn điện khổng lồ.
+Giải thích: Chương 9 (Đánh giá bền vững lượng tử · Mã C934): Điện toán lượng tử có thể giải bài toán tối ưu xanh rất tốt, nhưng hệ thống làm lạnh siêu dẫn tiêu thụ năng lượng rất cao có thể bù trừ phần lợi ích môi trường đó.
+
+Câu 29: An toàn thông tin trong robotics kết hợp AI: Trong chuyển đổi số, robot có thể bị hack dẫn đến?
+A. Không hack
+B. Chỉ manual
+C. Lộ dữ liệu sản xuất, ảnh hưởng an ninh doanh nghiệp
+D. Giảm rủi ro
+Đáp án: C
+Mã: C934
+Gợi ý: Robot thông minh kết nối mạng chứa dữ liệu quy trình sản xuất và có thể gây nguy hiểm vật lý nếu bị chiếm quyền.
+Giải thích: Chương 9 (An ninh mạng cho Robot · Mã C934): Khi robot kết nối mạng bị tin tặc chiếm quyền điều khiển, doanh nghiệp đối mặt rủi ro rò rỉ bí mật sản xuất và gián đoạn an ninh vận hành.
+
+Câu 30: Sức khỏe số: AI trong recommendation systems có thể góp phần vào nghiện tiêu dùng bằng cách?
+A. Chỉ mua offline
+B. Giảm gợi ý
+C. Không cá nhân hóa
+D. Cá nhân hóa gợi ý, tăng thời gian trực tuyến và stress
+Đáp án: D
+Mã: C934
+Gợi ý: Gợi ý đánh đúng sở thích giữ chân người dùng lướt ứng dụng lâu hơn và kích thích mua sắm liên tục.
+Giải thích: Chương 9 (Tác động hệ thống gợi ý · Mã C934): Thuật toán cá nhân hóa sâu giữ người dùng ở lại nền tảng lâu hơn, thúc đẩy hành vi tiêu dùng quá độ và gây căng thẳng tâm lý.
+
+Câu 31: Đạo đức trong AI and Society: Job displacement từ robotics yêu cầu doanh nghiệp thực hiện?
+A. Chính sách hỗ trợ chuyển đổi việc làm để đảm bảo công bằng xã hội
+B. Chỉ lợi nhuận
+C. Không hỗ trợ
+D. Tăng displacement
+Đáp án: A
+Mã: C934
+Gợi ý: Chuyển đổi số nhân văn không bỏ rơi người lao động bị thay thế bởi tự động hóa.
+Giải thích: Chương 9 (Trách nhiệm xã hội doanh nghiệp · Mã C934): Doanh nghiệp cần xây dựng lộ trình đào tạo lại và chính sách hỗ trợ chuyển đổi nghề nghiệp nhằm bảo đảm công bằng xã hội khi tự động hóa.
+
+Câu 32: Quyền riêng tư trong quantum computing: Tiềm năng phá mã hóa dẫn đến?
+A. Không phá mã
+B. Cần phát triển mã hóa quantum-resistant để bảo vệ dữ liệu
+C. Chỉ lý thuyết
+D. Giảm bảo vệ
+Đáp án: B
+Mã: C934
+Gợi ý: Giải pháp phòng thủ là mật mã hậu lượng tử (Post-Quantum Cryptography / Quantum-resistant).
+Giải thích: Chương 9 (Mật mã hậu lượng tử · Mã C934): Trước nguy cơ máy tính lượng tử phá vỡ thuật toán mã hóa hiện tại, giới công nghệ phải phát triển các chuẩn mã hóa kháng lượng tử (quantum-resistant) để bảo vệ dữ liệu.
+
+Câu 33: Bền vững: Trong Industrial Revolution 4.0, AI và robotics tối ưu hóa nhưng có thể tăng?
+A. Phụ thuộc năng lượng hóa thạch nếu không tích hợp năng lượng tái tạo
+B. Chỉ lịch sử
+C. Không tối ưu
+D. Giảm phụ thuộc
+Đáp án: A
+Mã: C934
+Gợi ý: Nhà máy và trung tâm dữ liệu AI tiêu thụ nhiều điện; nếu nguồn điện đó là than/dầu thì phát thải vẫn tăng.
+Giải thích: Chương 9 (Công nghiệp 4.0 & Năng lượng · Mã C934): Mức tiêu thụ điện tăng thêm từ hạ tầng AI và robot sẽ làm tăng phụ thuộc vào nhiên liệu hóa thạch nếu doanh nghiệp không chuyển sang năng lượng tái tạo.
+
+Câu 34: An toàn thông tin: Feature engineering trong AI có rủi ro nếu dữ liệu bị poisoned, dẫn đến?
+A. Dự đoán sai, ảnh hưởng quyết định kinh doanh
+B. Chỉ manual
+C. Không poisoned
+D. Giảm rủi ro
+Đáp án: A
+Mã: C934
+Gợi ý: "Data poisoning" (đầu độc dữ liệu) làm sai lệch đặc trưng đầu vào và khiến mô hình AI phán đoán hỏng.
+Giải thích: Chương 9 (Tấn công đầu độc dữ liệu · Mã C934): Nếu dữ liệu đầu vào cho feature engineering bị kẻ xấu cố tình đầu độc (poisoned), mô hình AI sẽ học sai mẫu, đưa ra dự đoán lệch lạc và gây thiệt hại kinh doanh.
+
+Câu 35: Sức khỏe số trong ASI: Siêu trí tuệ có thể gây?
+A. Phụ thuộc quá mức, dẫn đến suy giảm kỹ năng con người
+B. Chỉ ANI
+C. Không siêu
+D. Giảm phụ thuộc
+Đáp án: A
+Mã: C934
+Gợi ý: Khi giao phó mọi suy nghĩ và kỹ năng cho AI siêu việt, năng lực tự chủ của con người có nguy cơ bị thui chột.
+Giải thích: Chương 9 (Tác động của ASI · Mã C934): Quá lệ thuộc vào siêu trí tuệ có thể khiến con người giảm rèn luyện tư duy phản biện và các kỹ năng chuyên môn cốt lõi.
+
+Câu 36: Đạo đức: Trong banking, AI phải tuân thủ quy định để tránh?
+A. Tăng bias
+B. Không quy định
+C. Bias trong fraud detection, đảm bảo công bằng
+D. Chỉ tốc độ
+Đáp án: C
+Mã: C934
+Gợi ý: Hệ thống phát hiện gian lận không được thiên vị hay phân biệt đối xử vô căn cứ với nhóm khách hàng nào.
+Giải thích: Chương 9 (Kiểm soát AI ngân hàng · Mã C934): AI ngân hàng phải tuân thủ chuẩn kiểm định đạo đức và pháp lý để loại bỏ thiên vị (bias) trong phát hiện gian lận, bảo đảm đối xử công bằng.
+
+Câu 37: Quyền riêng tư và bền vững: AI trong doanh nghiệp thu thập dữ liệu lớn có thể vi phạm nếu không?
+A. Tích hợp GDPR và giảm dữ liệu không cần thiết để bền vững
+B. Không GDPR
+C. Chỉ thu thập
+D. Tăng dữ liệu
+Đáp án: A
+Mã: C934
+Gợi ý: Thu thập dữ liệu tối giản (data minimization) vừa tuân thủ GDPR vừa tiết kiệm năng lượng lưu trữ trung tâm dữ liệu.
+Giải thích: Chương 9 (Quản trị dữ liệu AI bền vững · Mã C934): Tích hợp quy chuẩn như GDPR và loại bỏ dữ liệu dư thừa giúp doanh nghiệp vừa bảo vệ quyền riêng tư vừa giảm tiêu tốn tài nguyên lưu trữ, xử lý.
+
+Câu 38: Phân tích tổng hợp: Trong chuyển đổi số, cân bằng đạo đức và an toàn thông tin trong AI yêu cầu?
+A. Không minh bạch
+B. Minh bạch, đồng ý dữ liệu và thiết kế an toàn từ đầu
+C. Giảm an toàn
+D. Chỉ lợi nhuận
+Đáp án: B
+Mã: C934
+Gợi ý: Ba trụ cột của AI có trách nhiệm là Transparency (minh bạch), Consent (đồng ý) và Security by Design (an toàn từ khâu thiết kế).
+Giải thích: Chương 9 (AI có trách nhiệm · Mã C934): Để cân bằng hiệu quả kinh doanh với đạo đức và bảo mật, hệ thống AI cần bảo đảm tính minh bạch, sự đồng ý dữ liệu và thiết kế an toàn ngay từ đầu.
+
+Câu 39: Để vận dụng AI giải quyết vấn đề quản lý lập lịch trình, người ta thường dùng nhánh AI nào hiệu quả nhất?
+A. Hệ thống có tự nhận thức hoàn toàn độc lập tự chủ và không bao giờ cần đến bất kỳ một sự can thiệp nhỏ nào của con người.
+B. Hệ thống phân tích cảm xúc để thấu hiểu sâu sắc thái độ của người tiêu dùng đối với các chiến dịch tiếp thị và truyền thông.
+C. Hệ chuyên gia sử dụng cơ sở tri thức và các công cụ suy luận nhằm thay thế cho năng lực của các chuyên gia lập kế hoạch.
+D. Hệ thống máy tính lượng tử mô phỏng tương tác phân tử vi mô để đẩy nhanh quá trình phát triển các loại thuốc kháng sinh mới.
+Đáp án: C
+Mã: C935
+Gợi ý: Bài toán lập lịch trình dựa trên các quy tắc, ràng buộc và tri thức nghiệp vụ — thế mạnh của Hệ chuyên gia (Expert System).
+Giải thích: Chương 9 (Hệ chuyên gia · Mã C935): Hệ chuyên gia (Expert System) khai thác cơ sở tri thức quy tắc và bộ máy suy luận để giải quyết bài toán lập lịch trình tối ưu tương đương chuyên gia hoạch định.
+
+Câu 40: Mối liên hệ trọng yếu giữa việc quản lý danh tính số người dùng và ngăn ngừa thiên vị (bias) trong hệ thống học máy (ML) là gì?
+A. Quản lý dữ liệu danh tính số tốt giúp hệ thống đánh giá khách quan, ngăn chặn sự thiên vị phân biệt đối xử trong dự đoán rủi ro.
+B. Hệ thống học máy chỉ có thể xử lý các danh tính ẩn danh nên việc quản lý nguồn dữ liệu cá nhân là một việc làm không cần thiết.
+C. Tất cả các phương án được nêu ở trên đều là những nhận định hoàn toàn đúng và phản ánh chính xác bản chất của vấn đề trên thực tế.
+D. Mọi sự thiên vị trong các hệ thống học máy sẽ luôn tự động bị loại bỏ hoàn toàn khi sử dụng nền tảng bảo mật bằng cơ học lượng tử.
+Đáp án: A
+Mã: C935
+Gợi ý: Dữ liệu danh tính sạch, chuẩn xác giúp mô hình ML tránh đánh giá nhầm hoặc suy diễn thiên lệch theo nhóm.
+Giải thích: Chương 9 (Danh tính số & Chống thiên vị ML · Mã C935): Quản trị dữ liệu danh tính chuẩn hóa và kiểm soát chặt trường nhạy cảm giúp mô hình học máy đánh giá khách quan, giảm thiểu rủi ro phân biệt đối xử.
+
+Câu 41: Khi thiết kế hệ thống giao tiếp số, máy tự nhận thức khác biệt với lý thuyết tâm trí ở tiêu chí mấu chốt nào?
+A. Lý thuyết tâm trí sở hữu khả năng dự đoán thị trường chứng khoán nhanh hơn các hệ máy tự nhận thức.
+B. Máy tự nhận thức chỉ giới hạn ở việc hiểu biểu diễn của các đối tượng khác trong một môi trường hẹp.
+C. Máy tự nhận thức không chỉ hiểu môi trường mà còn có thể tạo hình ảnh đại diện cho chính bản thân nó.
+D. Máy tự nhận thức hiện đã được các tập đoàn công nghệ áp dụng rộng rãi trong các hệ thống xe tự lái.
+Đáp án: C
+Mã: C935
+Gợi ý: Phân loại AI theo 4 cấp độ (Reactive → Limited Memory → Theory of Mind → Self-Aware): cấp cao nhất có ý thức về chính bản thân mình.
+Giải thích: Chương 9 (Phân loại cấp độ AI · Mã C935): Trong khi AI Lý thuyết tâm trí (Theory of Mind) hiểu cảm xúc/ý định của đối tượng khác, máy Tự nhận thức (Self-aware) còn có nhận thức và mô hình hóa chính bản thân nó.
+
+Câu 42: Việc sử dụng AI quản lý an ninh mạng được kỳ vọng sẽ mang lại đột phá gì nhờ sự kết hợp điện toán lượng tử?
+A. Tất cả các phương án được nêu ở trên đều là những đánh giá sai lệch nghiêm trọng về khả năng lượng tử.
+B. Phát hiện các hoạt động vi phạm dữ liệu và hành vi của tin tặc với tốc độ nhanh hơn rất nhiều so với hiện tại.
+C. Thay thế hoàn toàn chuyên gia an ninh mạng bằng các loại robot tự động viết mã hóa chống lại mọi loại virus.
+D. Xóa bỏ hoàn toàn mạng internet toàn cầu để xây dựng một mạng lưới liên lạc riêng tư và an toàn tuyệt đối.
+Đáp án: B
+Mã: C935
+Gợi ý: Tốc độ xử lý lượng tử giúp AI phân tích lưu lượng mạng khổng lồ và phát hiện bất thường gần như tức thì.
+Giải thích: Chương 9 (AI lượng tử trong an ninh mạng · Mã C935): Kết hợp AI và điện toán lượng tử giúp sàng lọc tập dữ liệu mạng cực lớn, phát hiện xâm nhập và hành vi tin tặc nhanh vượt trội.
+
+Câu 43: Để chế tạo robot có khả năng hợp tác, tính liên ngành của Robot học thể hiện ở việc kết hợp những lĩnh vực nào?
+A. Sinh học tiến hóa, tâm lý học hành vi và triết học nhận thức để tạo ra các robot có cảm xúc người thật.
+B. Kỹ thuật cơ khí, điện, khoa học máy tính, trí tuệ nhân tạo, công nghệ nano và các ngành kỹ thuật sinh học.
+C. Chỉ giới hạn ở khoa học máy tính và toán học ứng dụng thuần túy để lập trình điều khiển phần mềm.
+D. Trí tuệ nhân tạo tổng quát và cơ học lượng tử nhằm mục đích thay thế hoàn toàn sức lao động của con người.
+Đáp án: B
+Mã: C935
+Gợi ý: Robotics kết hợp cả phần cứng (cơ khí, điện, vật liệu nano/sinh học) lẫn phần mềm thông minh (CS, AI).
+Giải thích: Chương 9 (Tính liên ngành của Robotics · Mã C935): Chế tạo robot hợp tác đòi hỏi sự hội tụ đa ngành gồm cơ khí, điện tử, khoa học máy tính, AI, công nghệ nano và kỹ thuật sinh học.
+
+Câu 44: Trong mô hình trưởng thành Gartner, việc vận dụng "Giai đoạn 4: Có hệ thống" yêu cầu đặc trưng gì từ doanh nghiệp?
+A. Mọi công việc chân tay và trí óc của con người tại doanh nghiệp đều đã bị thay thế hoàn toàn bởi máy móc tự động.
+B. Chỉ triển khai AI trong các hoạt động marketing trên mạng xã hội nhằm tăng cường mức độ nhận diện thương hiệu.
+C. AI mới chỉ là một ý tưởng được thảo luận nội bộ trong ban lãnh đạo nhưng chưa hề có bất kỳ dự án thử nghiệm nào.
+D. Áp dụng AI một cách phổ biến trong toàn bộ quy trình số hóa và chuỗi cung ứng để tận dụng mô hình kinh doanh mới.
+Đáp án: D
+Mã: C935
+Gợi ý: Ở mức độ trưởng thành cao (Systemic/Giai đoạn 4), AI không còn thử nghiệm rời rạc mà thấm vào toàn bộ quy trình vận hành.
+Giải thích: Chương 9 (Mô hình trưởng thành AI của Gartner · Mã C935): Giai đoạn 4 (Có hệ thống) đánh dấu việc doanh nghiệp triển khai AI rộng khắp trong các quy trình số và chuỗi cung ứng, khai mở mô hình kinh doanh mới.
+
+Câu 45: Để vận dụng công cụ AI nền tảng thành công, kỹ năng nào là quan trọng nhất khi đối mặt với rào cản ứng dụng?
+A. Từ bỏ hoàn toàn các mô hình kinh doanh hiện tại để theo đuổi triệt để xu hướng công nghệ lượng tử đắt đỏ ở tương lai.
+B. Cần phát triển bộ kỹ năng mới, vượt qua nỗi sợ hãi điều chưa biết và đảm bảo quản lý được phạm vi chất lượng dữ liệu.
+C. Lảng tránh việc áp dụng công nghệ số mới và tiếp tục sử dụng các phương thức quản lý thủ công theo kiểu truyền thống.
+D. Chuyển giao toàn bộ quyền ra quyết định cấp chiến lược cho các thuật toán học sâu mà không cần sự giám sát từ con người.
+Đáp án: B
+Mã: C935
+Gợi ý: Hai rào cản lớn nhất khi triển khai AI là con người (kỹ năng, tâm lý ngại thay đổi) và chất lượng dữ liệu.
+Giải thích: Chương 9 (Vượt rào cản ứng dụng AI · Mã C935): Thành công với AI nền tảng đòi hỏi nhân sự học kỹ năng mới, vượt qua tâm lý e ngại công nghệ và quản trị tốt chất lượng dữ liệu đầu vào.
+
+Câu 46: Sự lo ngại về quản lý danh tính và quyền riêng tư đối với AI trong lĩnh vực công chủ yếu xuất phát từ công nghệ nào?
+A. Sử dụng phần mềm dịch thuật tự động NLP trong các hội nghị quốc tế và môi trường giao tiếp đa ngôn ngữ toàn cầu.
+B. Phân tích cảm xúc mạng xã hội để cải thiện chất lượng dịch vụ chăm sóc khách hàng trực tuyến tại các cơ quan nhà nước.
+C. Tất cả các phương án được nêu ở trên đều là những nhận định hoàn toàn đúng đắn về các vấn đề vi phạm quyền riêng tư.
+D. Ứng dụng các hệ thống nhận dạng khuôn mặt cũng như giám sát và phân tích lượng lớn cuộc gọi, tin nhắn của người dân.
+Đáp án: D
+Mã: C935
+Gợi ý: Khu vực công nắm quyền lực giám sát diện rộng thông qua camera nhận dạng khuôn mặt và dữ liệu viễn thông.
+Giải thích: Chương 9 (AI trong lĩnh vực công · Mã C935): Việc sử dụng nhận diện khuôn mặt nơi công cộng và phân tích quy mô lớn dữ liệu cuộc gọi, tin nhắn làm dấy lên lo ngại sâu sắc về giám sát và quyền riêng tư công dân.
+
+Câu 47: Việc dùng công cụ số AI logic mờ (fuzzy logic) giải quyết các vấn đề vận hành phức tạp của con người như thế nào?
+A. Bằng cách sử dụng năng lực của hệ thống máy tính lượng tử để dịch các ngôn ngữ cổ đại sang ngôn ngữ lập trình kỹ thuật số.
+B. Bằng cách mô phỏng khả năng suy luận logic, xử lý dữ liệu vùng "có thể" nằm giữa đúng và sai giống cách con người tư duy.
+C. Bằng cách ép buộc mọi quyết định phải tuân theo đúng một quy tắc nhị phân đúng hoặc sai hoàn toàn tuyệt đối và cứng nhắc.
+D. Bằng cách loại bỏ hoàn toàn các dạng dữ liệu không chắc chắn để có thể đảm bảo tính minh bạch tuyệt đối trong quá trình hợp tác.
+Đáp án: B
+Mã: C935
+Gợi ý: Khác với logic nhị phân chỉ có 0 hoặc 1, "fuzzy logic" xử lý các mức độ chân lý liên tục trong khoảng [0, 1].
+Giải thích: Chương 9 (Logic mờ - Fuzzy Logic · Mã C935): Logic mờ mô phỏng cách tư duy linh hoạt của con người khi xử lý thông tin không chắc chắn ở vùng trung gian "có thể" giữa đúng tuyệt đối và sai tuyệt đối.
+
+Câu 48: Thách thức kỹ thuật lớn nhất hiện nay trong việc vận dụng hệ thống điện toán lượng tử vào thực tiễn đời sống là gì?
+A. Tốc độ xử lý thông tin của các đơn vị Qubit chậm hơn rất nhiều so với các hệ thống vi xử lý bit nhị phân truyền thống.
+B. Không thể ứng dụng cơ học lượng tử vào việc giải quyết các bài toán liên quan đến an ninh mạng và mã hóa dữ liệu số.
+C. Máy lượng tử hiện tại rất dễ bị lỗi do hiện tượng nhiễu, mất tính nhất quán cũng như giá thành chế tạo thiết bị khá cao.
+D. Tất cả các phương án được nêu ở trên đều là những nhận định hoàn toàn phản ánh chính xác thực trạng của công nghệ này.
+Đáp án: C
+Mã: C935
+Gợi ý: Trạng thái lượng tử cực kỳ mong manh (decoherence/mất tính nhất quán) và chi phí vận hành phần cứng rất đắt.
+Giải thích: Chương 9 (Thách thức điện toán lượng tử · Mã C935): Máy tính lượng tử hiện nay gặp rào cản lớn về tỷ lệ lỗi cao do nhiễu môi trường, hiện tượng mất tính nhất quán lượng tử (decoherence) và chi phí chế tạo, làm lạnh rất đắt đỏ.
+
+Câu 49: Để vận dụng AI giải quyết vấn đề quản lý lập lịch trình, người ta thường dùng nhánh AI nào hiệu quả nhất?
+A. Hệ thống máy tính lượng tử mô phỏng tương tác phân tử vi mô để đẩy nhanh quá trình phát triển các loại thuốc kháng sinh mới.
+B. Hệ thống có tự nhận thức hoàn toàn độc lập tự chủ và không bao giờ cần đến bất kỳ một sự can thiệp nhỏ nào của con người.
+C. Hệ thống phân tích cảm xúc để thấu hiểu sâu sắc thái độ của người tiêu dùng đối với các chiến dịch tiếp thị và truyền thông.
+D. Hệ chuyên gia sử dụng cơ sở tri thức và các công cụ suy luận nhằm thay thế cho năng lực của các chuyên gia lập kế hoạch.
+Đáp án: D
+Mã: C935
+Gợi ý: Nhánh AI mô phỏng tri thức chuyên gia và suy luận theo luật rất phù hợp bài toán lập kế hoạch/lịch trình.
+Giải thích: Chương 9 (Ứng dụng Hệ chuyên gia · Mã C935): Hệ chuyên gia dựa trên tập luật tri thức và bộ suy luận giúp giải quyết hiệu quả bài toán lập lịch trình với nhiều ràng buộc nghiệp vụ phức tạp.
+
+Câu 50: Mối liên hệ trọng yếu giữa việc quản lý danh tính số người dùng và ngăn ngừa thiên vị (bias) trong hệ thống học máy (ML) là gì?
+A. Hệ thống học máy chỉ có thể xử lý các danh tính ẩn danh nên việc quản lý nguồn dữ liệu cá nhân là một việc làm không cần thiết.
+B. Tất cả các phương án được nêu ở trên đều là những nhận định hoàn toàn đúng và phản ánh chính xác bản chất của vấn đề trên thực tế.
+C. Mọi sự thiên vị trong các hệ thống học máy sẽ luôn tự động bị loại bỏ hoàn toàn khi sử dụng nền tảng bảo mật bằng cơ học lượng tử.
+D. Quản lý dữ liệu danh tính số tốt giúp hệ thống đánh giá khách quan, ngăn chặn sự thiên vị phân biệt đối xử trong dự đoán rủi ro.
+Đáp án: D
+Mã: C935
+Gợi ý: Dữ liệu định danh chính xác và được quản trị minh bạch giúp tránh định kiến sai lệch khi mô hình đánh giá rủi ro.
+Giải thích: Chương 9 (Danh tính số & Đạo đức ML · Mã C935): Quản lý danh tính số chặt chẽ giúp bảo đảm tính chính xác, khách quan của dữ liệu đầu vào và hạn chế thiên vị phân biệt đối xử trong các mô hình dự đoán rủi ro.

@@ -1,0 +1,401 @@
+CHƯƠNG 6: DỮ LIỆU LỚN (BIG DATA), TRÍ TUỆ DOANH NGHIỆP (BI) VÀ PHÂN TÍCH DỮ LIỆU
+
+Câu 1: Thuật ngữ Dữ liệu lớn (Big Data) được định nghĩa cơ bản là gì?
+A. Tất cả các phương án trên đều hoàn toàn sai lầm.
+B. Tập dữ liệu chỉ chứa các số liệu không cấu trúc.
+C. Tập dữ liệu có cấu trúc cực kỳ nhỏ gọn và tĩnh.
+D. Tập dữ liệu quá lớn hoặc phức tạp để xử lý cũ.
+Đáp án: D
+Mã: C613
+Gợi ý: Big Data vượt quá khả năng lưu trữ và xử lý của các công cụ cơ sở dữ liệu truyền thống.
+Giải thích: Chương 6 (Khái niệm Big Data · Mã C613): Dữ liệu lớn là các tập dữ liệu có quy mô quá lớn, tốc độ sinh nhanh hoặc cấu trúc quá phức tạp khiến các phần mềm xử lý truyền thống không đáp ứng nổi.
+
+Câu 2: Bốn đặc điểm (4Vs) cốt lõi của Dữ liệu lớn (Big Data) bao gồm những gì?
+A. Các đặc điểm chính: Veracity, Value, Vision và Volume.
+B. Các đặc điểm chính: Volume, Value, Velocity và Variety.
+C. Các đặc điểm chính: Volume, Variety, Velocity và Veracity.
+D. Tất cả các phương án trên đều hoàn toàn không đúng.
+Đáp án: C
+Mã: C613
+Gợi ý: 4V gồm Khối lượng (Volume), Đa dạng (Variety), Tốc độ (Velocity) và Tính xác thực (Veracity).
+Giải thích: Chương 6 (4Vs của Big Data · Mã C613): Mô hình 4V kinh điển của Big Data gồm Volume (khối lượng), Variety (sự đa dạng), Velocity (vận tốc) và Veracity (tính xác thực/độ tin cậy).
+
+Câu 3: Ba cấp độ chính của phân tích dữ liệu (Data Analytics) là gì?
+A. Tất cả các phương án trên đều hoàn toàn không chính xác.
+B. Phân tích mô tả, phân tích dự đoán và phân tích đề xuất.
+C. Phân tích mô tả, phân tích thống kê và báo cáo tổng hợp.
+D. Phân tích cấu trúc, phân tích thăm dò và đánh giá kết quả.
+Đáp án: B
+Mã: C613
+Gợi ý: Ba cấp độ đi từ "Chuyện gì đã xảy ra" → "Điều gì sẽ xảy ra" → "Nên làm gì".
+Giải thích: Chương 6 (Cấp độ phân tích dữ liệu · Mã C613): Ba cấp độ phân tích dữ liệu gồm Descriptive (Mô tả quá khứ), Predictive (Dự đoán tương lai) và Prescriptive (Đề xuất hành động tối ưu).
+
+Câu 4: Trong ứng dụng công cụ số để giải quyết vấn đề, giai đoạn đầu tiên của quá trình ra quyết định là gì?
+A. Giai đoạn xem xét, đánh giá hiệu quả và kiểm soát các quyết định đã chọn.
+B. Giai đoạn thiết kế và tạo ra các phương án hành động thay thế khác nhau.
+C. Giai đoạn thu thập và tìm hiểu thông tin để xác định vấn đề hoặc cơ hội.
+D. Giai đoạn lựa chọn một phương án hành động duy nhất để thực thi ngay.
+Đáp án: C
+Mã: C615
+Gợi ý: Trước khi thiết kế phương án hay lựa chọn, ta phải tìm hiểu thực trạng để nhận diện vấn đề (Intelligence).
+Giải thích: Chương 6 (Quy trình ra quyết định · Mã C615): Giai đoạn đầu tiên (Intelligence/Xác định) là thu thập, phân tích thông tin để nhận biết rõ vấn đề hoặc cơ hội kinh doanh.
+
+Câu 5: Phân tích dữ liệu mô tả (Descriptive data analytics) cung cấp nền tảng giải quyết vấn đề bằng cách nào?
+A. Sử dụng trí tuệ nhân tạo để ra quyết định kinh doanh thay cho con người.
+B. Lập mô hình dự đoán các sự kiện chưa được biết đến dựa trên thuật toán.
+C. Đưa ra hướng hành động tốt nhất để tối ưu hóa nguồn lực trong tương lai.
+D. Tạo ra bản tóm tắt dữ liệu lịch sử nhằm mang lại các thông tin hữu ích.
+Đáp án: D
+Mã: C615
+Gợi ý: "Mô tả" trả lời câu hỏi "Đã xảy ra chuyện gì?" dựa trên dữ liệu quá khứ.
+Giải thích: Chương 6 (Descriptive Analytics · Mã C615): Phân tích mô tả tổng hợp và tóm tắt dữ liệu lịch sử thành báo cáo, biểu đồ giúp nhà quản lý hiểu rõ tình hình đã qua.
+
+Câu 6: Các công cụ Trí tuệ doanh nghiệp (BI) truyền thống thường quản lý loại dữ liệu nào để hỗ trợ quyết định?
+A. Dữ liệu tĩnh và có cấu trúc cao được trích xuất từ một nguồn duy nhất.
+B. Các tệp dữ liệu phi cấu trúc phức tạp như hình ảnh, video và âm thanh.
+C. Các tệp dữ liệu cảm biến IoT có dung lượng khổng lồ trên hệ thống mạng.
+D. Dữ liệu thời gian thực được thu thập liên tục từ các trang mạng xã hội.
+Đáp án: A
+Mã: C615
+Gợi ý: BI truyền thống thường làm việc với bảng biểu quan hệ ổn định trước khi có Big Data.
+Giải thích: Chương 6 (BI truyền thống · Mã C615): Các hệ thống BI truyền thống chủ yếu xử lý dữ liệu lịch sử dạng tĩnh, có cấu trúc chặt chẽ được trích xuất từ kho dữ liệu hoặc một nguồn chuẩn hóa.
+
+Câu 7: Bảng điều khiển (Dashboard) trong các hệ thống công cụ số được định nghĩa là gì?
+A. Một thuật toán học máy giúp tự động hóa toàn bộ quy trình làm việc nội bộ.
+B. Cơ sở dữ liệu đám mây dùng để lưu trữ các tài liệu tĩnh theo dạng cấu trúc.
+C. Giao diện đồ họa cung cấp cái nhìn tổng quan về các chỉ số KPI liên quan.
+D. Một công cụ AI chuyên dụng để phân tích và đánh giá rủi ro an ninh mạng.
+Đáp án: C
+Mã: C615
+Gợi ý: Giống bảng đồng hồ trên xe hơi, Dashboard gom các chỉ số đo lường cốt lõi vào một màn hình trực quan.
+Giải thích: Chương 6 (Dashboard · Mã C615): Dashboard là giao diện trực quan hóa tổng hợp các chỉ số hiệu suất cốt lõi (KPI) trên một màn hình để người quản lý theo dõi nhanh tình trạng hoạt động.
+
+Câu 8: Dữ liệu lớn (Big Data) khác với dữ liệu nhỏ ở đặc điểm nào về mặt khối lượng (Volume)?
+A. Chỉ chứa các tệp văn bản nhẹ nhằm hỗ trợ xử lý dữ liệu với tốc độ cực kỳ nhanh.
+B. Thường được tính toán, đo lường bằng các đơn vị Megabyte (MB) và Gigabyte (GB).
+C. Có quy mô khổng lồ, thường được đo lường bằng đơn vị từ Terabyte đến Zettabyte.
+D. Dung lượng lưu trữ tối đa của toàn bộ hệ thống thường không vượt quá 1 Terabyte.
+Đáp án: C
+Mã: C615
+Gợi ý: Big Data có kích thước vượt xa mức MB/GB thông thường.
+Giải thích: Chương 6 (Đặc trưng Volume · Mã C615): Về khối lượng, Big Data có quy mô cực lớn, thường tính từ hàng Terabyte (TB), Petabyte (PB) lên tới Zettabyte (ZB).
+
+Câu 9: Đặc trưng "Velocity" (Vận tốc) trong 4V của dữ liệu lớn đề cập đến nội dung nào?
+A. Tốc độ dữ liệu được tiến hành lưu trữ, phân tích và tạo ra các số liệu báo cáo.
+B. Tính chính xác và độ tin cậy của các nguồn cấp dữ liệu kinh doanh từ bên ngoài.
+C. Sự đa dạng của các định dạng dữ liệu được thu thập vào trong hệ thống lưu trữ.
+D. Quy mô băng thông mạng nội bộ cần thiết để truyền tải tệp lên máy chủ đám mây.
+Đáp án: A
+Mã: C615
+Gợi ý: Velocity là tốc độ phát sinh, thu nhận và xử lý luồng dữ liệu theo thời gian thực hoặc cận thời gian thực.
+Giải thích: Chương 6 (Đặc trưng Velocity · Mã C615): Velocity phản ánh tốc độ dữ liệu được tạo ra, thu thập, lưu trữ, phân tích và xuất báo cáo kịp thời để ra quyết định.
+
+Câu 10: Trong quản trị số, công cụ khai thác dữ liệu (Data mining) đảm nhận vai trò chính là gì?
+A. Trình bày các dữ liệu số liệu khô khan bằng hệ thống biểu đồ đồ họa sinh động.
+B. Chuyển đổi định dạng các văn bản thông thường thành dạng số liệu có cấu trúc.
+C. Phân tích dữ liệu từ nhiều góc độ nhằm rút ra các kiểu mẫu và mối tương quan.
+D. Tự động kiểm tra và xóa bỏ toàn bộ các tập tin lỗi trong hệ thống lưu trữ lõi.
+Đáp án: C
+Mã: C615
+Gợi ý: "Khai thác" (mining) nghĩa là đào sâu tìm các quy luật, mẫu ẩn có giá trị trong kho dữ liệu lớn.
+Giải thích: Chương 6 (Data Mining · Mã C615): Khai thác dữ liệu sử dụng các thuật toán thống kê và học máy để phân tích dữ liệu đa chiều, phát hiện các mẫu (patterns) và mối tương quan ẩn.
+
+Câu 11: Tại sao việc trực quan hóa dữ liệu (Data visualization) lại cực kỳ quan trọng trong giao tiếp số?
+A. Hỗ trợ tăng tốc độ đường truyền tải mạng bằng cách nén dữ liệu hình ảnh phức tạp.
+B. Trực tiếp đưa ra quyết định kinh doanh một cách tự động để thay thế con người.
+C. Cung cấp cách trình bày đồ họa dễ hiểu, phù hợp với cách não bộ xử lý thông tin.
+D. Giúp mã hóa các dữ liệu nhằm tăng cường tính năng bảo mật nội bộ cho hệ thống.
+Đáp án: C
+Mã: C615
+Gợi ý: Não người tiếp thu hình ảnh, màu sắc và biểu đồ nhanh hơn nhiều so với bảng số liệu thô.
+Giải thích: Chương 6 (Data Visualization · Mã C615): Trực quan hóa biến số liệu phức tạp thành biểu đồ, bản đồ trực quan, giúp não bộ nhanh chóng nhận diện xu hướng và bất thường.
+
+Câu 12: Sự kết hợp dữ liệu (Data Mashup) có chức năng gì trong quy trình giải quyết vấn đề?
+A. Thay đổi định dạng của file hình ảnh để giảm tải tối đa dung lượng cho bộ nhớ máy chủ.
+B. Kết hợp dữ liệu từ nhiều nguồn khác nhau để tạo thành một trải nghiệm thông tin tích hợp.
+C. Ngăn chặn sự truy cập trái phép của người dùng nội bộ vào các cơ sở dữ liệu cốt lõi.
+D. Tự động tìm kiếm, phân loại và xóa bỏ hoàn toàn các tệp tin lưu trữ dữ liệu trùng lặp.
+Đáp án: B
+Mã: C615
+Gợi ý: "Mashup" là pha trộn, ghép nối nhiều nguồn dữ liệu lại trên một giao diện/ứng dụng chung.
+Giải thích: Chương 6 (Data Mashup · Mã C615): Data Mashup tổng hợp và liên kết dữ liệu từ nhiều nguồn nội bộ và bên ngoài để tạo ra góc nhìn thông tin thống nhất, giàu ngữ cảnh hơn.
+
+Câu 13: Học máy (Machine Learning) là công nghệ cốt lõi của lĩnh vực tiên tiến nào sau đây?
+A. Xử lý văn bản thuần túy và quản lý các định dạng bảng tính kế toán cơ bản.
+B. Quản trị hệ thống mạng không dây và thiết lập lớp bảo mật thông tin nội bộ.
+C. Lập trình và thiết kế giao diện đồ họa người dùng cho các ứng dụng di động.
+D. Điện toán nhận thức (Cognitive computing) dựa trên các thuật toán học máy chuyên sâu.
+Đáp án: D
+Mã: C615
+Gợi ý: Hệ thống mô phỏng khả năng học hỏi và suy luận của con người cần dựa trên Machine Learning.
+Giải thích: Chương 6 (Cognitive Computing · Mã C615): Điện toán nhận thức dựa vào các thuật toán học máy chuyên sâu để học từ dữ liệu, hiểu ngữ cảnh và hỗ trợ giải quyết vấn đề phức tạp.
+
+Câu 14: Tính năng AI nào giúp tự động hóa khâu chuẩn bị dữ liệu trong BI hiện đại?
+A. Phân tích tăng cường kết hợp giữa công nghệ học máy và trí tuệ nhân tạo (AI).
+B. Phần mềm bảng tính Excel nâng cao kết hợp tính năng vẽ biểu đồ dạng tròn.
+C. Kỹ thuật khai thác dữ liệu không gian hỗ trợ việc định vị và lập bản đồ số.
+D. Phân tích dữ liệu mô tả dựa trên các báo cáo số liệu kinh doanh truyền thống.
+Đáp án: A
+Mã: C615
+Gợi ý: Thuật ngữ chuyên ngành là "Augmented Analytics" (Phân tích tăng cường).
+Giải thích: Chương 6 (BI hiện đại · Mã C615): Phân tích tăng cường (Augmented Analytics) ứng dụng AI và Machine Learning để tự động làm sạch, chuẩn bị dữ liệu và gợi ý phát hiện mới trong BI.
+
+Câu 15: Công cụ Khai thác văn bản (Text mining) chủ yếu tập trung xử lý loại dữ liệu nào?
+A. Dữ liệu phi cấu trúc để có thể phân tích và diễn giải các từ ngữ, khái niệm theo ngữ cảnh.
+B. Dữ liệu số liệu tài chính có cấu trúc rõ ràng, cố định và phân bổ theo cột dạng bảng.
+C. Dữ liệu thuộc bảng tọa độ địa lý toàn cầu phục vụ cho hệ thống theo dõi xe tự hành.
+D. Dữ liệu dạng tệp video và âm thanh thời gian thực thu được từ các thiết bị di động.
+Đáp án: A
+Mã: C615
+Gợi ý: Văn bản email, bình luận, tài liệu tự do không nằm theo hàng cột chuẩn nên thuộc nhóm phi cấu trúc.
+Giải thích: Chương 6 (Text Mining · Mã C615): Khai thác văn bản chuyên xử lý dữ liệu văn bản phi cấu trúc (bài viết, phản hồi khách hàng, email) nhằm rút trích chủ đề, cảm xúc và thông tin hữu ích.
+
+Câu 16: Trong 4V của dữ liệu lớn, "Variety" (Sự đa dạng) mang ý nghĩa gì về mặt thực tiễn?
+A. Khả năng tiến hành sao lưu dữ liệu tự động nhiều lần trên các máy chủ phân tán toàn cầu.
+B. Tính toàn vẹn, độ chính xác và tính bảo mật của luồng dữ liệu khi thực hiện truyền tải mạng.
+C. Tốc độ thu thập và xử lý các tập tin dữ liệu lớn để có thể xuất ra báo cáo theo thời gian thực.
+D. Sự mở rộng từ nguồn dữ liệu có cấu trúc sang các dạng dữ liệu bán cấu trúc và phi cấu trúc.
+Đáp án: D
+Mã: C615
+Gợi ý: Dữ liệu hiện nay không chỉ là bảng số liệu mà còn gồm JSON, XML, ảnh, video, văn bản, log cảm biến.
+Giải thích: Chương 6 (Đặc trưng Variety · Mã C615): Variety phản ánh sự đa dạng định dạng, mở rộng từ dữ liệu có cấu trúc truyền thống sang dữ liệu bán cấu trúc (JSON/XML) và phi cấu trúc (văn bản, hình ảnh, video).
+
+Câu 17: Cấp độ phân tích dữ liệu nào có khả năng tư vấn cách phản ứng tốt nhất cho tổ chức?
+A. Phân tích hồi quy tuyến tính đơn giản nhằm tìm ra xu hướng thay đổi của thị trường chứng khoán.
+B. Phân tích dữ liệu đề xuất (Prescriptive analytics) dùng máy học để hướng dẫn cách tối ưu hóa.
+C. Phân tích dữ liệu dự đoán chuyên dùng các mô hình thống kê để dự báo biến động trong tương lai.
+D. Phân tích dữ liệu mô tả chuyên cung cấp cái nhìn tổng quan về tình hình kinh doanh quá khứ.
+Đáp án: B
+Mã: C615
+Gợi ý: "Tư vấn cách phản ứng tốt nhất" chính là cấp độ cao nhất — phân tích đề xuất (Prescriptive).
+Giải thích: Chương 6 (Prescriptive Analytics · Mã C615): Phân tích đề xuất kết hợp tối ưu hóa và học máy để gợi ý phương án hành động tốt nhất cho tổ chức trước các kịch bản tương lai.
+
+Câu 18: Các công ty bảo hiểm sử dụng nền tảng nào để phân tích tác động thảm họa theo thời gian thực?
+A. Ứng dụng tích hợp hệ thống dữ liệu đám mây nhằm trực quan hóa bản đồ và báo cáo tác động tức thời.
+B. Hệ thống sổ sách ghi chép nội bộ được phân quyền truy cập và mã hóa bằng công nghệ hiện đại.
+C. Hệ thống xuất bản các báo cáo tài chính in trên giấy và tiến hành gửi thông qua đường bưu điện nội bộ.
+D. Nền tảng tổng đài điện thoại hotline truyền thống để tiếp nhận và ghi âm lại các cuộc gọi khẩn cấp.
+Đáp án: A
+Mã: C615
+Gợi ý: Phân tích thảm họa thời gian thực cần dữ liệu đám mây kết hợp bản đồ địa lý (GIS) trực quan.
+Giải thích: Chương 6 (Ứng dụng phân tích thời gian thực · Mã C615): Các hãng bảo hiểm tích hợp dữ liệu trên nền tảng đám mây và trực quan hóa bản đồ để đánh giá ngay mức độ thiệt hại và xử lý bồi thường nhanh.
+
+Câu 19: Sự khác biệt giữa khái niệm "Known unknown" và "Unknown unknown" trong quản trị dữ liệu là gì?
+A. "Known unknown" là khái niệm chỉ được áp dụng riêng cho quá trình phân tích số liệu mô tả của khoa học dữ liệu.
+B. "Unknown unknown" là vấn đề rất dễ dàng được giải quyết nếu áp dụng các công cụ báo cáo BI truyền thống.
+C. Cả hai thuật ngữ đều chỉ những kiến thức mà toàn bộ chuyên gia quản lý tổ chức đã nắm chắc chắn từ lâu.
+D. Ta nhận thức được những gì mình không biết, so với việc ta hoàn toàn không nhận ra mình đang thiếu hiểu biết.
+Đáp án: D
+Mã: C625
+Gợi ý: "Known unknown" = biết là mình chưa biết; "Unknown unknown" = thậm chí không biết là mình thiếu thông tin đó.
+Giải thích: Chương 6 (Quản trị tri thức & Dữ liệu · Mã C625): Known unknown là những khoảng trống thông tin ta biết cần đi tìm, còn Unknown unknown là những rủi ro hoặc biến số ẩn mà tổ chức chưa hề nhận thức được sự tồn tại.
+
+Câu 20: Hệ thống BI hiện đại (Modern BI) ưu việt hơn BI truyền thống ở điểm cốt lõi nào sau đây?
+A. Loại bỏ hoàn toàn vai trò tư duy và phán đoán của các cấp quản lý trong suốt quá trình ra các quyết định chiến lược.
+B. Đòi hỏi sự can thiệp hoàn toàn của bộ phận kỹ thuật IT để xuất được bất kỳ bảng báo cáo kinh doanh nội bộ nào.
+C. Chỉ cung cấp một bức ảnh chụp nhanh và tĩnh về các số liệu tài chính đã diễn ra trong quá khứ của công ty.
+D. Cung cấp phân tích tự phục vụ tương tác trực quan, truy cập dữ liệu và ra quyết định ngay trên thiết bị di động.
+Đáp án: D
+Mã: C625
+Gợi ý: Modern BI nổi bật ở tính tự phục vụ (self-service), tương tác trực quan và truy cập linh hoạt trên di động.
+Giải thích: Chương 6 (Modern BI · Mã C625): BI hiện đại trao quyền tự phục vụ cho người dùng nghiệp vụ, hỗ trợ tương tác kéo-thả trực quan và truy cập báo cáo thời gian thực trên thiết bị di động.
+
+Câu 21: Giai đoạn "Design" (Thiết kế) trong quy trình 4 bước ra quyết định đòi hỏi người dùng làm gì?
+A. Khảo sát và thu thập các thông tin tình báo kinh doanh từ đa dạng các nguồn dữ liệu mạng phân tán nội bộ.
+B. Phân tích các phương án khả thi nhất và chỉ định ra các kế hoạch hành động khác nhau để khai thác cơ hội.
+C. Lựa chọn một phương án hành động ưu tiên duy nhất để ngay lập tức đưa vào triển khai giải quyết vấn đề.
+D. Giám sát chi tiết các lựa chọn đã chốt để đảm bảo việc thực hiện sẽ diễn ra chính xác và đúng như kế hoạch.
+Đáp án: B
+Mã: C625
+Gợi ý: 4 bước gồm Intelligence (Xác định) → Design (Thiết kế phương án) → Choice (Lựa chọn) → Implementation/Review.
+Giải thích: Chương 6 (Giai đoạn Design · Mã C625): Ở bước Thiết kế, người ra quyết định xây dựng, mô hình hóa và phân tích các phương án hành động khả thi để giải quyết vấn đề hoặc tận dụng cơ hội.
+
+Câu 22: Khi phân tích hành vi người dùng, tính năng Data Mashups (Kết hợp dữ liệu) mang lại lợi thế cốt lõi nào?
+A. Tự động hóa toàn bộ quá trình đưa ra quyết định phức tạp mà không cần người dùng thao tác phân tích dữ liệu thêm.
+B. Hạn chế và giới hạn chặt chẽ quyền truy cập dữ liệu vào một hệ thống máy chủ cơ sở duy nhất nhằm tăng bảo mật.
+C. Thay thế hoàn toàn các hệ thống phần mềm quản trị kho dữ liệu doanh nghiệp hiện đang được sử dụng rộng rãi.
+D. Kết hợp nhanh chóng dữ liệu nội bộ với bên ngoài mà không cần bộ phận IT phải thực hiện việc trích xuất (ETL).
+Đáp án: D
+Mã: C625
+Gợi ý: Data Mashup giúp người dùng nghiệp vụ ghép nối dữ liệu nhanh mà không phải chờ quy trình ETL phức tạp của IT.
+Giải thích: Chương 6 (Lợi thế Data Mashup · Mã C625): Data Mashup cho phép kết hợp linh hoạt dữ liệu nội bộ với nguồn dữ liệu bên ngoài ngay trên công cụ phân tích mà không phải chờ IT xây dựng quy trình ETL truyền thống.
+
+Câu 23: Thế nào là "Phân tích tự phục vụ" (Self-service analytics) trong quản lý công cụ số?
+A. Hình thức khách hàng của cửa hàng dịch vụ có thể tự động thực hiện thanh toán qua hệ thống phần mềm điện toán.
+B. Dạng phần mềm BI cho phép người dùng tự thực hiện các truy vấn dữ liệu và tự tạo lập báo cáo tùy chỉnh của riêng họ.
+C. Máy chủ ảo tự động chạy các thuật toán mạng nơ-ron chuyên sâu mà không cần có bất cứ tương tác nào của con người.
+D. Đội ngũ chuyên gia CNTT sẽ chịu trách nhiệm hỗ trợ kỹ thuật trong toàn bộ quá trình xuất báo cáo dữ liệu cho ban quản lý.
+Đáp án: B
+Mã: C625
+Gợi ý: Người dùng cuối (kinh doanh, marketing) tự thao tác tạo báo cáo mà không phụ thuộc hoàn toàn vào IT.
+Giải thích: Chương 6 (Self-service Analytics · Mã C625): Phân tích tự phục vụ cho phép người dùng không chuyên kỹ thuật tự truy vấn dữ liệu, khám phá thông tin và thiết kế báo cáo/dashboard theo nhu cầu riêng.
+
+Câu 24: Mục đích chính của phân tích dữ liệu mô tả (Descriptive Analytics) là gì?
+A. Tìm ra hướng hành động tối ưu nhất cho thời điểm hiện tại.
+B. Tất cả các phương án trên đều hoàn toàn không chính xác.
+C. Đưa ra dự báo chính xác về các sự kiện trong tương lai.
+D. Tạo ra một bản tóm tắt dữ liệu lịch sử của doanh nghiệp.
+Đáp án: D
+Mã: C613
+Gợi ý: Phân tích mô tả tập trung tổng hợp những gì đã diễn ra trong quá khứ.
+Giải thích: Chương 6 (Descriptive Analytics · Mã C613): Phân tích mô tả tóm tắt dữ liệu quá khứ thành các chỉ số và báo cáo tổng hợp để doanh nghiệp nắm bắt trạng thái đã xảy ra.
+
+Câu 25: Trong phân tích dữ liệu, khái niệm Khai thác dữ liệu (Data mining) có nghĩa là gì?
+A. Tất cả các phương án trên đều hoàn toàn không chính xác.
+B. Trực quan hóa dữ liệu thông qua các biểu đồ đồ họa.
+C. Tích hợp nhiều nguồn thông tin thành bảng điều khiển.
+D. Phân tích để rút ra các mối tương quan hoặc mẫu ẩn.
+Đáp án: D
+Mã: C613
+Gợi ý: Data mining tìm kiếm các quy luật, xu hướng và mối liên hệ tiềm ẩn trong dữ liệu.
+Giải thích: Chương 6 (Data Mining · Mã C613): Data mining là quá trình khám phá dữ liệu quy mô lớn nhằm phát hiện các mẫu ẩn (patterns), bất thường và mối tương quan có ý nghĩa.
+
+Câu 26: Trí tuệ doanh nghiệp (BI) truyền thống thường tập trung xử lý loại dữ liệu nào?
+A. Chủ yếu phân tích các dữ liệu văn bản hoàn toàn phi cấu trúc.
+B. Tất cả các phương án trên đều hoàn toàn không chính xác.
+C. Chủ yếu dự đoán chính xác các hành vi người tiêu dùng tương lai.
+D. Chủ yếu xử lý dữ liệu tĩnh và có cấu trúc từ một nguồn.
+Đáp án: D
+Mã: C613
+Gợi ý: Đặc trưng của BI truyền thống là dữ liệu bảng biểu có cấu trúc và ổn định.
+Giải thích: Chương 6 (BI truyền thống · Mã C613): BI truyền thống dựa vào dữ liệu tĩnh, có cấu trúc rõ ràng (dạng bảng) từ một nguồn dữ liệu tập trung để tạo báo cáo định kỳ.
+
+Câu 27: Học máy (Machine Learning) trong công nghệ AI được hiểu như thế nào?
+A. Tất cả các phương án trên đều hoàn toàn không chính xác.
+B. Là thuật toán nhận diện mẫu để học và tạo hiểu biết từ dữ liệu.
+C. Là phần mềm trực quan hóa thông tin dưới dạng tĩnh đơn giản.
+D. Là quá trình xử lý dữ liệu dạng văn bản bằng ngôn ngữ tự nhiên.
+Đáp án: B
+Mã: C613
+Gợi ý: Máy tính tự học quy luật từ dữ liệu mẫu mà không cần lập trình cứng từng quy tắc.
+Giải thích: Chương 6 (Machine Learning · Mã C613): Học máy là tập hợp thuật toán cho phép hệ thống tự nhận diện mẫu từ dữ liệu huấn luyện, cải thiện độ chính xác và tạo ra tri thức dự đoán.
+
+Câu 28: Đặc điểm chính của Bảng điều khiển kỹ thuật số (Digital Dashboard) là gì?
+A. Chỉ có khả năng hiển thị các dữ liệu văn bản hoàn toàn phi cấu trúc.
+B. Là một giao diện không hề hỗ trợ bất kỳ tính năng tương tác nào.
+C. Kết hợp nhiều trực quan hóa dữ liệu trên một màn hình duy nhất.
+D. Tất cả các phương án trên đều hoàn toàn không chính xác.
+Đáp án: C
+Mã: C613
+Gợi ý: Dashboard gom nhiều biểu đồ, thẻ số liệu và chỉ số KPI vào cùng một màn hình tổng quan.
+Giải thích: Chương 6 (Digital Dashboard · Mã C613): Bảng điều khiển kỹ thuật số hiển thị đồng thời nhiều biểu đồ và chỉ số trực quan trên một màn hình duy nhất giúp giám sát tổng thể nhanh chóng.
+
+Câu 29: Yếu tố Vận tốc (Velocity) trong Dữ liệu lớn đề cập đến khía cạnh nào?
+A. Mức độ chính xác và tính toàn vẹn của dữ liệu được lưu trữ.
+B. Khối lượng khổng lồ của thông tin doanh nghiệp thu thập được.
+C. Tốc độ dữ liệu được lưu trữ, phân tích và tạo ra báo cáo.
+D. Tất cả các phương án trên đều hoàn toàn không chính xác.
+Đáp án: C
+Mã: C613
+Gợi ý: "Velocity" luôn gắn với yếu tố thời gian và tốc độ xử lý luồng dữ liệu.
+Giải thích: Chương 6 (4Vs — Velocity · Mã C613): Velocity chỉ tốc độ cực nhanh mà dữ liệu được sinh ra, thu nhận, lưu trữ, phân tích và chuyển hóa thành báo cáo hành động.
+
+Câu 30: Phân tích dữ liệu đề xuất (Prescriptive Analytics) có vai trò gì trong doanh nghiệp?
+A. Tổng hợp một cách chính xác các dữ liệu kinh doanh từ trong quá khứ.
+B. Tất cả các phương án trên đều hoàn toàn không chính xác.
+C. Tìm ra hướng hành động tốt nhất trong số các lựa chọn khác nhau.
+D. Chỉ tập trung vào việc dự báo các rủi ro có thể xảy ra ở tương lai.
+Đáp án: C
+Mã: C613
+Gợi ý: Cấp độ này khuyến nghị cụ thể phương án tối ưu nên làm tiếp theo.
+Giải thích: Chương 6 (Prescriptive Analytics · Mã C613): Phân tích đề xuất sử dụng mô hình tối ưu hóa và mô phỏng để xác định phương án hành động tốt nhất trong nhiều lựa chọn thay thế.
+
+Câu 31: Bốn giai đoạn của quá trình ra quyết định (Decision-Making) bao gồm những gì?
+A. Giai đoạn Thu thập, Chọn lọc, Đánh giá và Lặp lại quy trình.
+B. Giai đoạn Phân tích, Đề xuất, Triển khai và Đánh giá kết quả.
+C. Giai đoạn Xác định, Thiết kế, Lựa chọn và Xem xét kết quả.
+D. Tất cả các phương án trên đều hoàn toàn không chính xác.
+Đáp án: C
+Mã: C613
+Gợi ý: Mô hình Herbert Simon gồm: Intelligence (Xác định) – Design (Thiết kế) – Choice (Lựa chọn) – Review/Implementation (Xem xét kết quả).
+Giải thích: Chương 6 (Quy trình ra quyết định · Mã C613): Quá trình ra quyết định chuẩn gồm 4 giai đoạn: Xác định vấn đề, Thiết kế phương án, Lựa chọn phương án và Xem xét kết quả thực thi.
+
+Câu 32: Lợi ích chính của công cụ Trực quan hóa dữ liệu (Data Visualization) là gì?
+A. Loại bỏ hoàn toàn hệ thống quản trị dữ liệu dạng truyền thống.
+B. Tất cả các phương án trên đều hoàn toàn không chính xác.
+C. Truyền đạt các khái niệm dữ liệu bằng đồ họa để dễ hiểu hơn.
+D. Thay thế hoàn toàn vai trò của các chuyên gia phân tích dữ liệu.
+Đáp án: C
+Mã: C613
+Gợi ý: Hình ảnh hóa giúp người đọc nắm bắt thông điệp từ dữ liệu nhanh và trực quan.
+Giải thích: Chương 6 (Data Visualization · Mã C613): Trực quan hóa dữ liệu truyền đạt xu hướng, phân bố và mối quan hệ trong dữ liệu thông qua biểu đồ đồ họa dễ tiếp thu.
+
+Câu 33: Mô hình dự đoán (Predictive model) tạo ra kết quả gì cho tổ chức?
+A. Tóm tắt toàn bộ dữ liệu kinh doanh của các năm tài chính trước đó.
+B. Dự báo sự kiện tương lai dựa trên xác suất của những gì có thể xảy ra.
+C. Tối ưu hóa chuỗi cung ứng của doanh nghiệp trong thời gian thực.
+D. Tất cả các phương án trên đều hoàn toàn đúng và không có sai sót.
+Đáp án: B
+Mã: C613
+Gợi ý: "Predictive" trả lời câu hỏi "Điều gì có khả năng sẽ xảy ra?".
+Giải thích: Chương 6 (Predictive Model · Mã C613): Mô hình dự đoán học từ dữ liệu lịch sử để ước lượng xác suất và dự báo các sự kiện hoặc hành vi có khả năng xảy ra trong tương lai.
+
+Câu 34: Công cụ kết hợp dữ liệu (Data Mashups) có chức năng chính là gì?
+A. Kết hợp dữ liệu kinh doanh và ứng dụng từ hai hoặc nhiều nguồn.
+B. Tất cả các phương án trên đều hoàn toàn không chính xác.
+C. Tạo các báo cáo dạng giấy từ một nguồn cơ sở dữ liệu duy nhất.
+D. Phân loại hình ảnh tĩnh bằng các thuật toán trí tuệ nhân tạo.
+Đáp án: A
+Mã: C623
+Gợi ý: Data Mashups hợp nhất dữ liệu từ đa nguồn để phục vụ phân tích tổng thể.
+Giải thích: Chương 6 (Data Mashups · Mã C623): Data Mashups tích hợp dữ liệu và ứng dụng từ hai hay nhiều nguồn khác nhau (ví dụ dữ liệu bán hàng nội bộ với bản đồ hoặc thời tiết bên ngoài).
+
+Câu 35: Phân tích tăng cường (Augmented analytics) trong BI hiện đại sở hữu tính năng nào?
+A. Chỉ sử dụng truy vấn cơ sở dữ liệu SQL để lập biểu đồ tĩnh.
+B. Tạo báo cáo truyền thống thông qua hệ thống máy in vật lý.
+C. Tất cả các phương án trên đều hoàn toàn không chính xác.
+D. Dùng trí tuệ nhân tạo tự động hóa việc chuẩn bị dữ liệu.
+Đáp án: D
+Mã: C623
+Gợi ý: Augmented analytics đưa AI/ML hỗ trợ làm sạch, ghép nối và gợi ý phân tích dữ liệu.
+Giải thích: Chương 6 (Augmented Analytics · Mã C623): Phân tích tăng cường ứng dụng AI để tự động hóa khâu làm sạch, chuẩn bị dữ liệu và sinh ra các nhận định thông minh cho người dùng BI.
+
+Câu 36: Sự khác biệt cốt lõi giữa Khoa học dữ liệu (Data Science) và BI truyền thống là gì?
+A. BI truyền thống tập trung chủ yếu vào phân tích dữ liệu đề xuất.
+B. Khoa học dữ liệu chỉ dùng cho dữ liệu tĩnh và có cấu trúc cao.
+C. Khoa học dữ liệu xử lý dữ liệu phi cấu trúc và dự đoán tương lai.
+D. Tất cả các phương án trên đều hoàn toàn không chính xác.
+Đáp án: C
+Mã: C623
+Gợi ý: BI truyền thống nhìn lại quá khứ trên dữ liệu có cấu trúc; Data Science khai phá cả dữ liệu phi cấu trúc để dự đoán tương lai.
+Giải thích: Chương 6 (Data Science vs BI · Mã C623): Khoa học dữ liệu kết hợp thống kê và học máy để xử lý đa dạng dữ liệu (bao gồm phi cấu trúc) và xây dựng mô hình dự đoán tương lai, vượt ra ngoài báo cáo lịch sử của BI truyền thống.
+
+Câu 37: Tính xác thực (Veracity) trong Big Data đóng vai trò cảnh báo vấn đề gì?
+A. Dữ liệu không đầy đủ, thiếu hoặc trùng lặp cần phải được hiệu chỉnh.
+B. Tất cả các phương án trên đều hoàn toàn đúng và không có sai sót.
+C. Sự đa dạng của các định dạng tài liệu được lưu trữ trên nền tảng đám mây.
+D. Khối lượng thông tin quá lớn lưu trữ trong các trung tâm dữ liệu cục bộ.
+Đáp án: A
+Mã: C623
+Gợi ý: "Veracity" nói về chất lượng, độ tin cậy và tính sạch của dữ liệu trước khi phân tích.
+Giải thích: Chương 6 (4Vs — Veracity · Mã C623): Tính xác thực cảnh báo rủi ro dữ liệu nhiễu, thiếu sót, sai lệch hoặc trùng lặp; nếu không làm sạch và hiệu chỉnh sẽ dẫn đến kết quả phân tích sai lệch.
+
+Câu 38: Kỹ thuật khai thác văn bản (Text Mining) khác với khai thác dữ liệu số như thế nào?
+A. Trực quan hóa các số liệu kinh doanh hiện tại thông qua biểu đồ.
+B. Tất cả các phương án trên đều hoàn toàn đúng và không có sai sót.
+C. Diễn giải các từ ngữ và lấy thông tin từ dữ liệu phi cấu trúc.
+D. Làm sạch dữ liệu số học trong kho lưu trữ dữ liệu truyền thống.
+Đáp án: C
+Mã: C623
+Gợi ý: Text Mining làm việc với ngôn ngữ tự nhiên trong tài liệu văn bản thay vì bảng số.
+Giải thích: Chương 6 (Text Mining · Mã C623): Khai thác văn bản áp dụng kỹ thuật xử lý ngôn ngữ để phân tích, diễn giải từ ngữ theo ngữ cảnh và rút trích thông tin có cấu trúc từ văn bản phi cấu trúc.
+
+Câu 39: Mô hình hồi quy chuỗi thời gian (Time-series regression) được sử dụng để làm gì?
+A. Ước tính xu hướng di chuyển của một biến số khi thời gian trôi qua.
+B. Tất cả các phương án trên đều hoàn toàn đúng và không có sai sót.
+C. Kết hợp các báo cáo tài chính nội bộ với nhau trong cùng một hệ thống.
+D. Phân loại nội dung văn bản bằng công nghệ xử lý ngôn ngữ tự nhiên.
+Đáp án: A
+Mã: C623
+Gợi ý: "Time-series" là chuỗi dữ liệu theo mốc thời gian (doanh thu theo tháng, lượng truy cập theo ngày...).
+Giải thích: Chương 6 (Time-series Regression · Mã C623): Hồi quy chuỗi thời gian phân tích các quan sát liên tiếp theo thời gian để phát hiện tính mùa vụ và ước tính xu hướng biến động tương lai.
+
+Câu 40: Tối ưu hóa quyết định (Decision optimization) trong phân tích đề xuất là gì?
+A. Việc phân loại hình ảnh vật thể bằng mạng lưới thần kinh nhân tạo.
+B. Quy trình trích xuất trực tiếp dữ liệu từ các kho lưu trữ quan hệ.
+C. Quá trình tính toán các biến để tìm ra giá trị tối ưu của sự kiện.
+D. Tất cả các phương án trên đều hoàn toàn đúng và không có sai sót.
+Đáp án: C
+Mã: C623
+Gợi ý: Tìm giá trị tối ưu (lớn nhất/nhỏ nhất) thỏa mãn các ràng buộc nguồn lực.
+Giải thích: Chương 6 (Decision Optimization · Mã C623): Tối ưu hóa quyết định sử dụng các biến quyết định, hàm mục tiêu và điều kiện ràng buộc để tính toán phương án đạt kết quả tối ưu nhất.

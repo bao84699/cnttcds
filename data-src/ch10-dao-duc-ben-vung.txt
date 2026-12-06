@@ -1,0 +1,401 @@
+CHƯƠNG 10: ĐẠO ĐỨC KINH DOANH, PHÁT TRIỂN BỀN VỮNG VÀ OUTSOURCING IT
+
+Câu 1: Đạo đức trong kinh doanh và công nghệ thông tin thường được định nghĩa và hiểu một cách khái quát là gì?
+A. Kim chỉ nam đạo đức xác định hành vi đúng hay sai của cá nhân, tổ chức, quốc gia.
+B. Các quy định pháp luật bắt buộc mọi công ty phải tuyệt đối tuân thủ khi kinh doanh.
+C. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn đúng.
+D. Các giá trị lợi nhuận cốt lõi giúp doanh nghiệp luôn chiến thắng trên thị trường.
+Đáp án: A
+Mã: C1011
+Gợi ý: Đạo đức rộng hơn pháp luật — đó là chuẩn mực định hướng điều gì nên làm (đúng) và điều gì không nên làm (sai).
+Giải thích: Chương 10 (Khái niệm đạo đức · Mã C1011): Đạo đức đóng vai trò kim chỉ nam chuẩn mực giúp cá nhân, tổ chức và quốc gia phân định hành vi đúng đắn hay sai trái trong hoạt động kinh doanh và CNTT.
+
+Câu 2: Bất kể doanh nghiệp chọn tuân theo bộ nguyên tắc đạo đức nào, tất cả đều có thể tóm tắt trong ba nguyên lý cơ bản nào?
+A. Trách nhiệm, trách nhiệm giải trình và trách nhiệm pháp lý của tổ chức.
+B. Tính công bằng, khả năng cạnh tranh và sự linh hoạt trong môi trường số.
+C. Tính minh bạch, tính chuyên nghiệp và khả năng tối ưu hóa lợi nhuận.
+D. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn sai.
+Đáp án: A
+Mã: C1011
+Gợi ý: Bộ ba nguyên lý tiếng Anh quen thuộc: Responsibility, Accountability và Liability.
+Giải thích: Chương 10 (Ba nguyên lý đạo đức · Mã C1011): Mọi khuôn khổ đạo đức công nghệ và kinh doanh đều quy về 3 nguyên lý trụ cột: Trách nhiệm (Responsibility), Trách nhiệm giải trình (Accountability) và Trách nhiệm pháp lý (Liability).
+
+Câu 3: Bộ quy tắc đạo đức của một công ty hoặc tổ chức được xây dựng nhằm phục vụ hai mục đích chính yếu nào?
+A. Hướng dẫn nội bộ và tuyên bố bên ngoài về các giá trị cũng như cam kết.
+B. Tăng cường khả năng cạnh tranh cốt lõi và giảm thiểu các chi phí vận hành.
+C. Xây dựng hình ảnh cá nhân cho lãnh đạo và loại bỏ các đối thủ cạnh tranh.
+D. Tối đa hóa lợi nhuận kinh doanh và hạn chế tối đa việc đóng thuế nhà nước.
+Đáp án: A
+Mã: C1011
+Gợi ý: Một mặt hướng dẫn nhân viên bên trong cách hành xử, mặt khác khẳng định cam kết giá trị với công chúng bên ngoài.
+Giải thích: Chương 10 (Bộ quy tắc đạo đức · Mã C1011): Bộ quy tắc đạo đức (Code of Ethics) vừa làm chuẩn mực chỉ dẫn hành vi cho nhân viên nội bộ, vừa là tuyên ngôn công khai về giá trị và cam kết của tổ chức với xã hội.
+
+Câu 4: Theo mô hình các yếu tố rủi ro gian lận, nguyên nhân nào khiến các công ty tự biến mình thành mục tiêu của gian lận nội bộ?
+A. Mức độ tin tưởng nhân viên quá cao mà không có sự giám sát đầy đủ để xác minh.
+B. Ban quản lý đưa ra các chiến lược kinh doanh số không phù hợp với thị trường.
+C. Áp dụng quá nhiều công nghệ trí tuệ nhân tạo vào quy trình sản xuất hàng ngày.
+D. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn đúng.
+Đáp án: A
+Mã: C1011
+Gợi ý: Trong tam giác gian lận (Áp lực – Cơ hội – Hợp lý hóa), thiếu kiểm tra giám sát tạo ra "cơ hội" gian lận.
+Giải thích: Chương 10 (Rủi ro gian lận nội bộ · Mã C1011): Sự tin tưởng tuyệt đối vào nhân viên đi kèm việc buông lỏng kiểm soát, thiếu đối chiếu xác minh tạo kẽ hở thuận lợi cho hành vi gian lận nội bộ.
+
+Câu 5: Sự phân biệt đối xử trên mạng xã hội trong quá trình tuyển dụng của tổ chức xảy ra khi nào?
+A. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn sai.
+B. Ứng viên tự nguyện chia sẻ quá nhiều thông tin cá nhân của mình lên mạng xã hội.
+C. Nhà tuyển dụng đăng tải thông tin tuyển dụng công khai trên mọi nền tảng.
+D. Nhà tuyển dụng dùng thông tin mạng xã hội để đối xử kém thuận lợi với ứng viên.
+Đáp án: D
+Mã: C1011
+Gợi ý: Xảy ra khi thông tin cá nhân không liên quan năng lực (tuổi tác, tôn giáo, quan điểm, gia đình...) bị dùng để đánh rớt ứng viên.
+Giải thích: Chương 10 (Tuyển dụng qua mạng xã hội · Mã C1011): Phân biệt đối xử phát sinh khi nhà tuyển dụng dựa vào thông tin đời tư trên mạng xã hội để đánh giá thiên lệch hoặc đối xử bất công với ứng viên.
+
+Câu 6: Hiệu quả sinh thái trong khía cạnh phát triển bền vững của tổ chức liên quan trực tiếp đến vấn đề nào?
+A. Tăng cường khai thác tài nguyên thiên nhiên nhằm phục vụ nhu cầu sản xuất liên tục.
+B. Tối đa hóa lợi nhuận tài chính mà không cần xem xét đến các tác động môi trường.
+C. Khuyến khích người tiêu dùng mua sắm nhiều hơn để thúc đẩy tăng trưởng kinh tế.
+D. Tạo hàng hóa tốt hơn với ít tài nguyên hơn và tạo ra ít chất thải, ô nhiễm hơn.
+Đáp án: D
+Mã: C1011
+Gợi ý: "Eco-efficiency" nghĩa là tạo giá trị cao hơn với chi phí tài nguyên và tác động môi trường thấp hơn.
+Giải thích: Chương 10 (Hiệu quả sinh thái · Mã C1011): Hiệu quả sinh thái (Eco-efficiency) hướng tới sản xuất sản phẩm chất lượng cao hơn nhưng tiêu tốn ít nguyên liệu, năng lượng và giảm thiểu rác thải, ô nhiễm.
+
+Câu 7: Nguyên tắc ba đáy (Triple Bottom Line) là quy trình được các công ty sử dụng để quản lý các yếu tố nào?
+A. Doanh thu, chi phí cố định và chi phí biến đổi trong các báo cáo tài chính.
+B. Khách hàng, nhà cung cấp và các đối thủ cạnh tranh trong cùng ngành công nghiệp.
+C. Rủi ro, nghĩa vụ và cơ hội về mặt tài chính, mặt xã hội và mặt môi trường.
+D. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn đúng.
+Đáp án: C
+Mã: C1011
+Gợi ý: 3P của Triple Bottom Line gồm: Profit (Tài chính), People (Xã hội) và Planet (Môi trường).
+Giải thích: Chương 10 (Nguyên tắc ba đáy · Mã C1011): Triple Bottom Line đánh giá hiệu quả phát triển bền vững của doanh nghiệp trên ba trụ cột: Tài chính (Profit), Xã hội (People) và Môi trường (Planet).
+
+Câu 8: Khái niệm "Dấu chân carbon" (carbon footprint) trong phát triển bền vững toàn cầu được định nghĩa là gì?
+A. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn sai.
+B. Mức độ phát triển hạ tầng công nghệ thông tin của một quốc gia đang phát triển.
+C. Lượng carbon dioxide và hợp chất thải ra do quá trình đốt nhiên liệu hóa thạch.
+D. Diện tích đất rừng bị phá hủy để xây dựng các trung tâm dữ liệu công nghệ lớn.
+Đáp án: C
+Mã: C1011
+Gợi ý: Dấu chân carbon đo tổng lượng khí nhà kính (chủ yếu là CO2) phát thải từ hoạt động của cá nhân hoặc tổ chức.
+Giải thích: Chương 10 (Dấu chân carbon · Mã C1011): Carbon footprint là tổng lượng khí carbon dioxide và các hợp chất khí nhà kính thải ra môi trường do tiêu thụ năng lượng và đốt nhiên liệu hóa thạch.
+
+Câu 9: Sáng kiến Phát triển Bền vững Điện tử Toàn cầu (GeSI) quy tụ những thành phần chủ chốt nào để đạt mục tiêu bền vững?
+A. Các trường đại học lớn và các viện nghiên cứu khoa học độc lập trên toàn thế giới.
+B. Chỉ bao gồm các tổ chức bảo vệ môi trường và các nhà hoạt động xã hội địa phương.
+C. Các công ty công nghệ thông tin, viễn thông, hiệp hội ngành và tổ chức phi chính phủ.
+D. Các chính phủ quốc gia và các cơ quan an ninh mạng của các nước phát triển nhất.
+Đáp án: C
+Mã: C1011
+Gợi ý: GeSI (Global e-Sustainability Initiative) là liên minh của các doanh nghiệp ICT/viễn thông cùng các hiệp hội và NGO.
+Giải thích: Chương 10 (Sáng kiến GeSI · Mã C1011): GeSI tập hợp các công ty CNTT, doanh nghiệp viễn thông, hiệp hội ngành nghề và các tổ chức phi chính phủ để thúc đẩy ứng dụng công nghệ xanh, bền vững.
+
+Câu 10: Bốn chữ "R" đại diện cho bốn yếu tố cơ bản của tính bền vững môi trường toàn cầu là những từ nào?
+A. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn sai.
+B. Giảm thiểu (Reduce), Tái sử dụng (Reuse), Tái chế (Recycle), và Thu hồi (Recover).
+C. Ghi nhận (Record), Sửa chữa (Repair), Thay thế (Replace), và Phản hồi (Respond).
+D. Tái tạo (Renew), Khôi phục (Restore), Tôn trọng (Respect), và Trách nhiệm (Responsibility).
+Đáp án: B
+Mã: C1011
+Gợi ý: Nhớ bộ 4R kinh điển trong quản lý rác thải điện tử và tài nguyên: Reduce – Reuse – Recycle – Recover.
+Giải thích: Chương 10 (Nguyên tắc 4R · Mã C1011): Bốn chữ R của bền vững môi trường gồm Giảm thiểu (Reduce), Tái sử dụng (Reuse), Tái chế (Recycle) và Thu hồi năng lượng/vật liệu (Recover).
+
+Câu 11: Vì sao công tác đào tạo đạo đức tại nơi làm việc lại là một phần không thể thiếu của bất kỳ chương trình tuân thủ nào?
+A. Nó hoàn toàn thay thế được hệ thống kiểm soát nội bộ và quản trị rủi ro tài chính.
+B. Nó là quy định bắt buộc duy nhất của chính phủ đối với tất cả các doanh nghiệp.
+C. Nó giúp nhân viên hiểu rõ tầm quan trọng để đưa ra quyết định có đạo đức tốt hơn.
+D. Nó là hình thức kỷ luật đối với các nhân viên có năng suất làm việc kém hiệu quả.
+Đáp án: C
+Mã: C1021
+Gợi ý: Có bộ quy tắc nhưng nếu không đào tạo thì nhân viên sẽ không biết áp dụng vào tình huống thực tế.
+Giải thích: Chương 10 (Đào tạo đạo đức · Mã C1021): Đào tạo đạo đức giúp nhân viên nhận diện các vùng xám pháp lý–đạo đức và rèn luyện phán đoán đúng đắn khi xử lý công việc hàng ngày.
+
+Câu 12: Hành vi phi đạo đức hoặc cẩu thả của nhân viên trong việc sử dụng hệ thống CNTT có thể gây ra hệ lụy gì cho tổ chức?
+A. Có thể khiến toàn bộ ngành ngừng hoạt động hoặc làm lộ dữ liệu nhạy cảm của khách hàng.
+B. Giúp doanh nghiệp phát hiện lỗ hổng hệ thống và nâng cấp an ninh một cách chủ động.
+C. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn sai sự thật.
+D. Làm gia tăng lợi nhuận ngắn hạn nhưng không ảnh hưởng đến cấu trúc lâu dài của công ty.
+Đáp án: A
+Mã: C1021
+Gợi ý: Một cú nhấp nhầm hoặc hành vi cố ý phá hoại nội bộ có thể làm tê liệt hệ thống và rò rỉ dữ liệu lớn.
+Giải thích: Chương 10 (Rủi ro hành vi CNTT · Mã C1021): Hành vi bất cẩn hoặc thiếu đạo đức khi vận hành CNTT có thể làm rò rỉ dữ liệu nhạy cảm của khách hàng, thậm chí gây gián đoạn trên diện rộng.
+
+Câu 13: Việc tổ chức giao phó nhiều nhiệm vụ cho một nhân viên và dựa dẫm vào các quy trình kiểm soát không chính thức sẽ dẫn đến rủi ro gì?
+A. Tăng cường khả năng bảo mật thông tin nội bộ mà không cần đầu tư hệ thống lớn.
+B. Cải thiện sự linh hoạt trong công việc và thúc đẩy tinh thần sáng tạo của nhân viên.
+C. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn đúng đắn.
+D. Tạo ra kẽ hở và cơ hội thuận lợi để nhân viên thực hiện các hành vi gian lận nội bộ.
+Đáp án: D
+Mã: C1021
+Gợi ý: Không phân tách nhiệm vụ (segregation of duties) khiến một người dễ tự thao túng và che giấu sai phạm.
+Giải thích: Chương 10 (Kiểm soát nội bộ · Mã C1021): Tập trung quá nhiều quyền hạn cho một cá nhân kết hợp quy trình kiểm soát lỏng lẻo tạo điều kiện lý tưởng cho gian lận nội bộ xảy ra.
+
+Câu 14: Các công cụ phân tích thông minh sử dụng kỹ thuật phân tích và kho dữ liệu tiên tiến để phát hiện bất thường bằng cách nào?
+A. Tự động sa thải nhân viên khi phát hiện bất kỳ giao dịch nào không tuân thủ quy trình.
+B. Ngăn chặn triệt để mọi hành vi truy cập mạng xã hội của nhân viên trong giờ làm việc.
+C. Phân tích dữ liệu để tìm dấu hiệu làm thêm giờ, sai lệch hành vi, sao chép lượng lớn dữ liệu.
+D. Xóa bỏ hoàn toàn dữ liệu nhân sự cũ để giải phóng dung lượng cho các hệ thống máy chủ.
+Đáp án: C
+Mã: C1021
+Gợi ý: Công cụ phát hiện bất thường tìm các dấu vết hành vi khác thường của nội bộ (UEBA/Fraud Analytics).
+Giải thích: Chương 10 (Phát hiện bất thường nội bộ · Mã C1021): Hệ thống phân tích thông minh đối chiếu log truy cập để nhận diện các dấu hiệu bất thường như làm ngoài giờ lạ, hành vi lệch chuẩn hoặc tải xuất khối lượng lớn dữ liệu.
+
+Câu 15: Quyền công dân và các giai cấp được bảo vệ có liên quan như thế nào đến tuyển dụng qua mạng xã hội?
+A. Mạng xã hội hoàn toàn bảo vệ quyền lợi của các nhóm này mà không gây ra bất kỳ rủi ro nào.
+B. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn sai lầm.
+C. Mạng xã hội là công cụ duy nhất để xác minh tính chính xác của các đặc điểm cá nhân này.
+D. Việc sàng lọc trên mạng xã hội có thể tạo ra định kiến và tước đoạt quyền lợi của các nhóm này.
+Đáp án: D
+Mã: C1021
+Gợi ý: Xem hồ sơ mạng xã hội có thể vô tình làm lộ thông tin về chủng tộc, giới tính, tôn giáo, tuổi tác và gây định kiến.
+Giải thích: Chương 10 (Tuyển dụng & Quyền công dân · Mã C1021): Dùng mạng xã hội để sàng lọc ứng viên có thể dẫn đến thành kiến vô thức hoặc cố ý đối với các nhóm được pháp luật bảo vệ, tước đi cơ hội công bằng của họ.
+
+Câu 16: Tình huống "tiến thoái lưỡng nan về mặt đạo đức" trong việc sử dụng CNTT thường phát sinh chủ yếu từ nguyên nhân nào?
+A. Khi mọi quy định pháp luật về công nghệ thông tin đều được ban hành rõ ràng và đầy đủ.
+B. Khi doanh nghiệp từ chối áp dụng các công nghệ mới vì lo sợ rủi ro về mặt tài chính.
+C. Khi không có khuôn khổ rõ ràng để tổ chức quyết định điều gì là đạo đức và điều gì không.
+D. Khi toàn bộ nhân viên trong tổ chức đều đã được đào tạo chuyên sâu về an toàn thông tin.
+Đáp án: C
+Mã: C1021
+Gợi ý: Công nghệ mới phát triển nhanh hơn luật pháp và quy định nội bộ tạo nên các "vùng xám" khó xử lý.
+Giải thích: Chương 10 (Tiến thoái lưỡng nan đạo đức · Mã C1021): Khi thiếu bộ quy chuẩn rõ ràng trước các tình huống công nghệ mới, nhân viên và tổ chức rơi vào thế tiến thoái lưỡng nan giữa nhiều lựa chọn xung đột giá trị.
+
+Câu 17: Một doanh nghiệp được coi là có "Lợi nhuận bền vững" (sustainable profit) trong thời đại công nghệ số khi đáp ứng điều kiện nào?
+A. Tổ chức đó chỉ tập trung vào việc quyên góp từ thiện mà không cần quan tâm doanh thu.
+B. Tổ chức đó đạt được biên lợi nhuận cao nhất ngành bằng mọi giá để vượt qua đối thủ.
+C. Tổ chức đó cung cấp dịch vụ hoặc sản phẩm vừa mang lại lợi nhuận vừa thân thiện môi trường.
+D. Tổ chức đó loại bỏ hoàn toàn các đối thủ cạnh tranh bằng các chiến lược giảm giá sâu.
+Đáp án: C
+Mã: C1021
+Gợi ý: Lợi nhuận bền vững phải hài hòa giữa hiệu quả kinh tế và trách nhiệm bảo vệ môi trường, xã hội.
+Giải thích: Chương 10 (Lợi nhuận bền vững · Mã C1021): Doanh nghiệp đạt lợi nhuận bền vững khi mô hình kinh doanh tạo ra giá trị tài chính ổn định đồng thời thân thiện với môi trường và có trách nhiệm với cộng đồng.
+
+Câu 18: Tác động tiêu cực của việc giao tiếp liên tục qua tin nhắn ngẫu hứng, dựa trên cảm xúc trong tổ chức là gì?
+A. Nâng cao tinh thần làm việc nhóm và tạo ra môi trường làm việc cực kỳ chuyên nghiệp.
+B. Tạo ra sự xao nhãng và gây ra các tác động tiêu cực đến quá trình xã hội hóa của con người.
+C. Giúp nhân viên hoàn thành công việc nhanh hơn mà không cần các buổi họp trực tiếp nào.
+D. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn đúng đắn.
+Đáp án: B
+Mã: C1021
+Gợi ý: Nhắn tin liên tục thiếu kiểm soát làm phân mảnh sự tập trung và giảm giao tiếp gắn kết trực tiếp.
+Giải thích: Chương 10 (Sức khỏe số nơi làm việc · Mã C1021): Lạm dụng nhắn tin tức thời ngẫu hứng làm gián đoạn mạch làm việc, gây xao nhãng và ảnh hưởng tiêu cực tới kỹ năng giao tiếp, xã hội hóa của nhân viên.
+
+Câu 19: Sự phụ thuộc của tổ chức và cá nhân vào các thiết bị CNTT góp phần gây ra biến đổi khí hậu chủ yếu qua hình thức nào?
+A. Thông qua việc giảm bớt nhu cầu sử dụng giấy in truyền thống trong các môi trường văn phòng.
+B. Qua năng lượng vận hành thiết bị và cơ sở hạ tầng, góp phần làm gia tăng đáng kể khí nhà kính.
+C. Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn sai sự thật.
+D. Nhờ vào việc các thiết bị này hấp thụ khí carbon dioxide trong không khí khi đang hoạt động.
+Đáp án: B
+Mã: C1021
+Gợi ý: Hàng tỷ thiết bị và các trung tâm dữ liệu hoạt động 24/7 tiêu thụ lượng điện năng rất lớn.
+Giải thích: Chương 10 (CNTT & Biến đổi khí hậu · Mã C1021): Điện năng dùng để sản xuất và vận hành thiết bị CNTT, mạng và trung tâm dữ liệu phần lớn vẫn tạo phát thải khí nhà kính, góp phần gây biến đổi khí hậu.
+
+Câu 20: Sáng kiến Hiệp ước Khí hậu Paris có vai trò tác động đến chiến lược bền vững của các tổ chức toàn cầu như thế nào?
+A. Nó đặt ra giới hạn phát thải khí nhà kính và làm điểm tập hợp cho các sáng kiến bền vững.
+B. Nó khuyến khích các quốc gia gia tăng khai thác nhiên liệu hóa thạch để phát triển kinh tế.
+C. Nó yêu cầu các công ty CNTT phải ngừng toàn bộ hoạt động sản xuất phần cứng máy tính.
+D. Nó cấm hoàn toàn việc sử dụng thiết bị công nghệ thông tin tại các nước đang phát triển.
+Đáp án: A
+Mã: C1021
+Gợi ý: Hiệp định Paris là cam kết toàn cầu về kiểm soát mức tăng nhiệt độ và giới hạn phát thải carbon.
+Giải thích: Chương 10 (Hiệp ước Khí hậu Paris · Mã C1021): Hiệp ước Paris thiết lập khung mục tiêu cắt giảm phát thải khí nhà kính toàn cầu, tạo động lực và chuẩn tham chiếu cho chiến lược xanh của các doanh nghiệp.
+
+Câu 21: Trong bối cảnh chuyển đổi số tại doanh nghiệp chính phủ như San Diego County, vấn đề an toàn thông tin trong outsourcing IT chủ yếu liên quan đến việc gì?
+A. Tăng số lượng nhân viên nội bộ
+B. Chuyển giao dữ liệu nhạy cảm cho nhà cung cấp bên thứ ba
+C. Không sử dụng ERP
+D. Giảm chi phí phần cứng
+Đáp án: B
+Mã: C1014
+Gợi ý: Khi thuê ngoài (outsourcing) vận hành CNTT, dữ liệu cơ quan nhà nước sẽ do đối tác bên ngoài tiếp cận và quản lý.
+Giải thích: Chương 10 (Case study San Diego County · Mã C1014): Rủi ro bảo mật lớn nhất khi thuê ngoài IT ở khu vực công là việc chuyển giao dữ liệu nhạy cảm của cơ quan và công dân cho nhà cung cấp bên thứ ba.
+
+Câu 22: Hợp đồng outsourcing đầu tiên với Pennant Alliance thất bại phần lớn do kỳ vọng cao, dẫn đến vấn đề đạo đức nào trong quản lý nguồn lực?
+A. Thiếu minh bạch trong phân bổ trách nhiệm giữa các bên
+B. Tăng doanh thu nhanh chóng
+C. Không có SLA
+D. Giảm số lượng hợp đồng
+Đáp án: A
+Mã: C1014
+Gợi ý: Khi không phân định rạch ròi trách nhiệm và kỳ vọng thực tế, hai bên dễ đùn đẩy lỗi khi dự án gặp sự cố.
+Giải thích: Chương 10 (Case study Pennant Alliance · Mã C1014): Kỳ vọng thiếu thực tế trong hợp đồng đầu tiên đi kèm sự thiếu minh bạch về phân bổ trách nhiệm khiến việc quản lý nguồn lực rơi vào bế tắc và mất lòng tin.
+
+Câu 23: Trong outsourcing IT tại San Diego County, việc tích hợp hệ thống email và server cải thiện an toàn thông tin bằng cách nào?
+A. Chỉ tập trung vào ERP
+B. Tăng số lượng server
+C. Không thay đổi bảo mật
+D. Giảm rủi ro tấn công từ các hệ thống phân tán
+Đáp án: D
+Mã: C1014
+Gợi ý: Hợp nhất nhiều máy chủ và hệ thống email rời rạc về một đầu mối giúp dễ vá lỗi và kiểm soát an ninh hơn.
+Giải thích: Chương 10 (Hợp nhất hạ tầng IT · Mã C1014): Chuẩn hóa và tích hợp các hệ thống email, server phân tán giúp thống nhất chính sách bảo mật và giảm bề mặt tấn công mạng.
+
+Câu 24: Vấn đề quyền riêng tư trong outsourcing IT của San Diego County có thể phát sinh khi?
+A. Giảm dữ liệu
+B. Chỉ nội bộ
+C. Dữ liệu công dân được chia sẻ với nhà cung cấp mà không có biện pháp bảo vệ
+D. Không chia sẻ dữ liệu
+Đáp án: C
+Mã: C1014
+Gợi ý: Dữ liệu công dân rất nhạy cảm, nếu bàn giao cho bên thuê ngoài mà thiếu rào chắn bảo vệ sẽ dễ bị lạm dụng.
+Giải thích: Chương 10 (Quyền riêng tư trong Outsourcing · Mã C1014): Nếu dữ liệu cá nhân công dân được chuyển cho đối tác thuê ngoài mà thiếu biện pháp kiểm soát truy cập và bảo vệ pháp lý, quyền riêng tư sẽ bị đe dọa.
+
+Câu 25: Hợp đồng với NGIT cải thiện bằng cách phân loại vấn đề thành priority one và two, liên quan đến bền vững số như thế nào?
+A. Không phân loại
+B. Tối ưu hóa tài nguyên, giảm lãng phí thời gian xử lý
+C. Tăng lãng phí
+D. Chỉ tăng chi phí
+Đáp án: B
+Mã: C1014
+Gợi ý: Phân cấp mức độ ưu tiên sự cố giúp phân bổ đúng nhân lực vào việc khẩn cấp, tránh xử lý dàn trải lãng phí.
+Giải thích: Chương 10 (Case study NGIT · Mã C1014): Phân loại sự cố theo mức độ ưu tiên (Priority 1 & 2) giúp điều phối nguồn lực kỹ thuật hợp lý, rút ngắn thời gian xử lý và giảm lãng phí vận hành.
+
+Câu 26: Trong chuyển đổi số, outsourcing IT giúp San Diego County tập trung vào core competency, nhưng có thể ảnh hưởng đến sức khỏe số của nhân viên bằng cách?
+A. Chỉ lợi nhuận
+B. Không thay đổi
+C. Tăng căng thẳng từ thay đổi hệ thống
+D. Giảm căng thẳng
+Đáp án: C
+Mã: C1014
+Gợi ý: Chuyển đổi hạ tầng và quy trình làm việc mới liên tục dễ tạo áp lực thích nghi lên đội ngũ nhân sự.
+Giải thích: Chương 10 (Sức khỏe số khi Outsourcing · Mã C1014): Dù giúp tổ chức tập trung vào năng lực cốt lõi, việc thay đổi hệ thống và quy trình công nghệ liên tục dễ gây căng thẳng tâm lý cho nhân viên.
+
+Câu 27: Việc giảm số lượng server từ 800 xuống 520 trong outsourcing góp phần vào bền vững môi trường số bằng cách?
+A. Chỉ ERP
+B. Giảm tiêu thụ năng lượng và tài nguyên phần cứng
+C. Không giảm
+D. Tăng server
+Đáp án: B
+Mã: C1014
+Gợi ý: Ít máy chủ vật lý hơn đồng nghĩa ít điện năng chạy máy, ít điện làm mát và ít rác thải phần cứng.
+Giải thích: Chương 10 (Hợp nhất máy chủ · Mã C1014): Cắt giảm từ 800 xuống 520 server giúp tiết kiệm đáng kể điện năng vận hành, làm mát trung tâm dữ liệu và tài nguyên phần cứng.
+
+Câu 28: Đạo đức trong outsourcing IT yêu cầu gì khi chuyển giao nhân viên cho nhà cung cấp?
+A. Không đào tạo
+B. Chỉ hợp đồng
+C. Đảm bảo quyền lợi và đào tạo cho nhân viên
+D. Giảm nhân viên
+Đáp án: C
+Mã: C1014
+Gợi ý: Trong hợp đồng thuê ngoài, hàng trăm nhân viên IT nội bộ có thể được chuyển sang làm cho đối tác.
+Giải thích: Chương 10 (Đạo đức chuyển giao nhân sự · Mã C1014): Tổ chức có trách nhiệm đàm phán bảo vệ quyền lợi, chế độ đãi ngộ và cơ hội đào tạo cho nhân viên khi chuyển giao sang nhà cung cấp dịch vụ.
+
+Câu 29: Trong San Diego County, disaster recovery được thêm vào hợp đồng thứ hai, liên quan đến an toàn thông tin như thế nào?
+A. Chỉ SLA
+B. Không bảo vệ
+C. Bảo vệ dữ liệu khỏi mất mát do sự cố
+D. Tăng rủi ro
+Đáp án: C
+Mã: C1014
+Gợi ý: "Disaster recovery" là kế hoạch khắc phục thảm họa và khôi phục hệ thống dữ liệu khi xảy ra sự cố nghiêm trọng.
+Giải thích: Chương 10 (Khắc phục thảm họa · Mã C1014): Bổ sung điều khoản Disaster Recovery giúp bảo đảm tính sẵn sàng và khôi phục an toàn dữ liệu khi thiên tai hay sự cố mạng xảy ra.
+
+Câu 30: Vấn đề quyền riêng tư trong ERP rollout tại San Diego County có thể là?
+A. Không thu thập
+B. Thu thập dữ liệu công dân mà không đồng ý
+C. Giảm dữ liệu
+D. Chỉ nội bộ
+Đáp án: B
+Mã: C1014
+Gợi ý: Khi triển khai hệ thống hoạch định nguồn lực (ERP) tích hợp nhiều phòng ban, cần tránh thu thập vượt quá sự đồng ý.
+Giải thích: Chương 10 (Triển khai ERP & Quyền riêng tư · Mã C1014): Tích hợp dữ liệu trên hệ thống ERP có nguy cơ vi phạm quyền riêng tư nếu thu thập hoặc gom dữ liệu công dân mà chưa có sự đồng ý hợp lệ.
+
+Câu 31: Outsourcing IT cải thiện giao tiếp giữa các bên, góp phần vào sức khỏe số bằng cách giảm?
+A. Không giao tiếp
+B. Căng thẳng từ tranh chấp hợp đồng
+C. Tăng tranh chấp
+D. Chỉ chi phí
+Đáp án: B
+Mã: C1014
+Gợi ý: Hợp đồng rõ ràng và giao tiếp minh bạch giúp hai bên phối hợp nhịp nhàng thay vì xung đột kéo dài.
+Giải thích: Chương 10 (Quản trị quan hệ đối tác · Mã C1014): Giao tiếp minh bạch và cơ chế phối hợp rõ ràng trong hợp đồng thứ hai giúp giảm hẳn căng thẳng, mâu thuẫn giữa nhân sự hai bên.
+
+Câu 32: Bền vững trong outsourcing IT tại San Diego County được thể hiện qua?
+A. Không quan hệ
+B. Xây dựng mối quan hệ lâu dài với nhà cung cấp
+C. Ngắn hạn
+D. Chỉ phạt
+Đáp án: B
+Mã: C1014
+Gợi ý: Hợp đồng thành công không chỉ chạy theo giá rẻ ngắn hạn mà hướng đến đối tác chiến lược dài hạn.
+Giải thích: Chương 10 (Đối tác bền vững · Mã C1014): Tính bền vững trong thuê ngoài được xây dựng thông qua quan hệ hợp tác tin cậy, cùng có lợi và lâu dài với nhà cung cấp dịch vụ.
+
+Câu 33: Vấn đề đạo đức trong hợp đồng đầu tiên là gì khi kỳ vọng không thực tế?
+A. Tăng lòng tin
+B. Dẫn đến thất vọng và mất lòng tin giữa các bên
+C. Không kỳ vọng
+D. Chỉ thành công
+Đáp án: B
+Mã: C1014
+Gợi ý: Hứa hẹn quá mức nhưng không đủ nguồn lực thực hiện tất yếu phá vỡ niềm tin hợp tác.
+Giải thích: Chương 10 (Bài học hợp đồng đầu tiên · Mã C1014): Đặt mục tiêu và kỳ vọng phi thực tế ngay từ đầu dễ dẫn đến vỡ tiến độ, thất vọng và làm xói mòn lòng tin giữa chính quyền và đối tác.
+
+Câu 34: Trong outsourcing IT của San Diego County, rủi ro dữ liệu nhạy cảm tăng khi chuyển cho nhà cung cấp, nếu thiếu?
+A. Hợp đồng bảo mật và kiểm toán định kỳ
+B. Chỉ ERP
+C. Giảm kiểm toán
+D. Không chuyển dữ liệu
+Đáp án: A
+Mã: C1024
+Gợi ý: Cần cả cam kết ràng buộc pháp lý (bảo mật) lẫn kiểm tra thực tế định kỳ (audit).
+Giải thích: Chương 10 (Kiểm soát rủi ro thuê ngoài · Mã C1024): Nếu thiếu điều khoản bảo mật chặt chẽ và hoạt động kiểm toán an ninh định kỳ, dữ liệu nhạy cảm bàn giao cho bên thứ ba rất dễ bị rò rỉ.
+
+Câu 35: Vấn đề quyền riêng tư trong chuyển đổi số qua outsourcing có thể vi phạm nếu dữ liệu công dân được sử dụng để?
+A. Phân tích mà không có sự đồng ý minh bạch
+B. Không phân tích
+C. Chỉ nội bộ
+D. Giảm dữ liệu
+Đáp án: A
+Mã: C1024
+Gợi ý: Dùng dữ liệu thu thập cho dịch vụ công vào mục đích phân tích khác khi chưa được đồng ý là sai nguyên tắc.
+Giải thích: Chương 10 (Giới hạn sử dụng dữ liệu · Mã C1024): Khai thác dữ liệu công dân để phân tích cho mục đích ngoài phạm vi công bố mà không có sự đồng ý minh bạch sẽ vi phạm quyền riêng tư.
+
+Câu 36: Trong outsourcing, việc áp dụng SLA hợp lý hơn trong hợp đồng thứ hai góp phần vào bền vững số bằng cách?
+A. Chỉ phạt
+B. Không SLA
+C. Tối ưu hóa nguồn lực, giảm lãng phí vận hành
+D. Tăng lãng phí
+Đáp án: C
+Mã: C1024
+Gợi ý: SLA (Thỏa thuận mức dịch vụ) thực tế và rõ ràng giúp nhà cung cấp tập trung đúng chỉ tiêu cần thiết.
+Giải thích: Chương 10 (Vai trò của SLA · Mã C1024): Thiết kế SLA hợp lý và đo lường được giúp phân bổ nguồn lực hợp lý, tránh xử lý chắp vá và giảm lãng phí trong vận hành hệ thống.
+
+Câu 37: Sức khỏe số của nhân viên tại San Diego County có thể bị ảnh hưởng tiêu cực trong outsourcing do?
+A. Không thay đổi
+B. Chỉ lợi ích
+C. Giảm đào tạo
+D. Thay đổi hệ thống dẫn đến đào tạo liên tục và căng thẳng
+Đáp án: D
+Mã: C1024
+Gợi ý: Liên tục cập nhật phần mềm và quy trình mới khiến nhân viên dễ bị quá tải học tập và stress.
+Giải thích: Chương 10 (Tác động nhân sự · Mã C1024): Tốc độ thay đổi hệ thống công nghệ liên tục đòi hỏi nhân viên phải đào tạo lại dồn dập, dễ gây mệt mỏi và căng thẳng kéo dài.
+
+Câu 38: Đạo đức trong quản lý outsourcing yêu cầu doanh nghiệp chính phủ đảm bảo gì khi chọn nhà cung cấp?
+A. Giảm trách nhiệm
+B. Chỉ chi phí thấp
+C. Không minh bạch
+D. Minh bạch và trách nhiệm xã hội trong hợp đồng
+Đáp án: D
+Mã: C1024
+Gợi ý: Lựa chọn đối tác công không chỉ nhìn vào giá rẻ mà phải xem xét tính minh bạch và trách nhiệm xã hội.
+Giải thích: Chương 10 (Đạo đức lựa chọn nhà cung cấp · Mã C1024): Cơ quan nhà nước cần bảo đảm quy trình đấu thầu minh bạch và đưa các tiêu chuẩn trách nhiệm xã hội, bảo vệ lao động vào hợp đồng thuê ngoài.
+
+Câu 39: An toàn thông tin trong ERP rollout có rủi ro nếu?
+A. Chỉ manual
+B. Hệ thống không được mã hóa, dẫn đến lộ dữ liệu
+C. Giảm rủi ro
+D. Không rollout
+Đáp án: B
+Mã: C1024
+Gợi ý: Hệ thống ERP tập trung lượng lớn dữ liệu tài chính và nhân sự, bắt buộc phải được mã hóa khi lưu trữ và truyền tải.
+Giải thích: Chương 10 (Bảo mật hệ thống ERP · Mã C1024): Nếu dữ liệu trên hệ thống ERP không được mã hóa đúng chuẩn, tin tặc xâm nhập được sẽ thu thập toàn bộ thông tin quan trọng của tổ chức.
+
+Câu 40: Quyền riêng tư trong outsourcing IT được bảo vệ bằng cách thêm điều khoản gì vào hợp đồng?
+A. Giảm điều khoản
+B. Tuân thủ quy định như GDPR hoặc tương đương
+C. Không tuân thủ
+D. Chỉ SLA
+Đáp án: B
+Mã: C1024
+Gợi ý: Hợp đồng cần ràng buộc trách nhiệm tuân thủ các khung pháp lý bảo vệ dữ liệu cá nhân như GDPR.
+Giải thích: Chương 10 (Ràng buộc pháp lý bảo vệ dữ liệu · Mã C1024): Đưa điều khoản bắt buộc tuân thủ các chuẩn mực pháp lý như GDPR (hoặc luật bảo vệ dữ liệu tương đương) giúp bảo vệ quyền riêng tư khi thuê ngoài IT.

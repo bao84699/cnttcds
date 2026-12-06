@@ -1,0 +1,201 @@
+CHƯƠNG 4: MẠNG MÁY TÍNH, HẠ TẦNG VIỄN THÔNG VÀ IOT
+
+Câu 1: Băng thông (Bandwidth) của một phương tiện truyền dẫn được định nghĩa là gì?
+A. Là lượng dữ liệu (đo bằng bps) tối đa có thể truyền qua phương tiện và thay đổi linh hoạt tùy theo loại phương tiện.
+B. Là tổng số lượng máy tính và thiết bị di động có thể kết nối đồng thời vào một điểm truy cập mạng duy nhất cục bộ.
+C. Là phần mềm hệ điều hành đóng vai trò kiểm soát luồng giao thông mạng giữa trung tâm dữ liệu và các trạm ngoại vi.
+D. Là khoảng cách vật lý tối đa mà tín hiệu mạng có thể truyền đi an toàn mà không bị suy hao hay biến dạng dữ liệu.
+Đáp án: A
+Mã: C412
+Gợi ý: Băng thông đo dung lượng truyền tải trên một đơn vị thời gian (bit/giây - bps).
+Giải thích: Chương 4 (Hạ tầng truyền dẫn · Mã C412): Băng thông là khả năng truyền tải lượng dữ liệu tối đa của kênh truyền trong một giây (đo bằng bps) và khác nhau giữa cáp đồng, cáp quang hay sóng vô tuyến.
+
+Câu 2: Các cơ chế QoS có thể đóng vai trò giải quyết các bài toán nào trong giao thức truyền dữ liệu doanh nghiệp?
+A. Tất cả các phương án trên đều là nhiệm vụ chuyên biệt của riêng hệ thống định hình QoS.
+B. Kiểm soát triệt để hoàn toàn hành vi đánh cắp dữ liệu mật.
+C. Khôi phục máy chủ ảo khi thảm họa thiên tai tàn phá trung tâm máy chủ.
+D. Đo lường khả năng chỉ định ưu tiên để đảm bảo mức hiệu suất/tốc độ.
+Đáp án: D
+Mã: C432
+Gợi ý: QoS là viết tắt của Quality of Service (Chất lượng dịch vụ mạng).
+Giải thích: Chương 4 (Chất lượng dịch vụ QoS · Mã C432): QoS cho phép phân loại và ưu tiên băng thông cho các luồng dữ liệu quan trọng (như thoại, video thời gian thực, dữ liệu cảm biến) để đảm bảo hiệu suất ổn định.
+
+Câu 3: Ba công nghệ mạng di động nào đã tạo ra sự khác biệt lớn cho việc thu thập dữ liệu và hoạt động kinh doanh hiện nay?
+A. Hệ thống nhận diện khuôn mặt, trí tuệ nhân tạo tạo sinh và máy bay không người lái.
+B. Mã phản hồi nhanh (QR), Nhận dạng tần số vô tuyến (RFID) và Giao tiếp trường gần (NFC).
+C. Truyền hình vệ tinh, cáp quang biển xuyên lục địa và công nghệ in 3D công nghiệp.
+D. Cáp đồng trục, bộ định tuyến có dây truyền thống và các máy in kim đa chức năng.
+Đáp án: B
+Mã: C412
+Gợi ý: Nhớ bộ ba công nghệ nhận diện/giao tiếp không tiếp xúc tầm gần rất phổ biến trong bán lẻ và thanh toán.
+Giải thích: Chương 4 (Công nghệ di động · Mã C412): QR Code, RFID và NFC giúp tự động hóa nhận dạng, thu thập dữ liệu nhanh tại điểm chạm và thúc đẩy thanh toán, quản lý hàng hóa di động.
+
+Câu 4: Sự khác biệt cốt lõi giữa "Chuyển mạch kênh" (Circuit Switching) và "Chuyển mạch gói" (Packet Switching) là gì?
+A. Chuyển mạch kênh chỉ hoạt động trên mạng không dây 5G, trong khi chuyển mạch gói chỉ dùng cho kết nối điện thoại cũ.
+B. Tất cả các phương án trên đều là những so sánh hoàn toàn đúng về hai hình thức chuyển mạch dữ liệu trong mạng.
+C. Chuyển mạch kênh tạo kết nối vật lý chuyên dụng liên tục, còn chuyển mạch gói chia tệp thành các phần nhỏ để gửi.
+D. Chuyển mạch kênh phân chia dữ liệu thành các gói nhỏ, trong khi chuyển mạch gói yêu cầu một đường truyền cố định.
+Đáp án: C
+Mã: C422
+Gợi ý: Điện thoại cố định truyền thống dùng chuyển mạch kênh; Internet hiện đại chia dữ liệu thành các gói tin (packet).
+Giải thích: Chương 4 (Kỹ thuật chuyển mạch · Mã C422): Chuyển mạch kênh thiết lập đường truyền dành riêng suốt phiên liên lạc, còn chuyển mạch gói cắt dữ liệu thành nhiều gói nhỏ đi độc lập rồi ghép lại ở đích.
+
+Câu 5: Sự khác biệt căn bản giữa địa chỉ IPv4 và IPv6 là gì?
+A. Tất cả các phương án trên đều trình bày đúng sự khác biệt cơ bản về kỹ thuật giữa giao thức mạng IPv4 và phiên bản IPv6.
+B. IPv4 chỉ có thể định tuyến được lưu lượng văn bản tĩnh, trong khi IPv6 chuyên xử lý tín hiệu video trực tiếp thời gian thực.
+C. IPv4 sử dụng không gian địa chỉ 32 bit giới hạn, trong khi IPv6 cung cấp không gian địa chỉ 64 bit (hoặc mở rộng hơn).
+D. IPv4 sử dụng hệ thập lục phân 128 bit rất phức tạp, trong khi IPv6 sử dụng hệ thập phân 32 bit đơn giản, dễ nhớ hơn.
+Đáp án: C
+Mã: C412
+Gợi ý: IPv4 bị cạn kiệt địa chỉ vì độ dài chỉ 32 bit; IPv6 mở rộng không gian địa chỉ lớn hơn rất nhiều.
+Giải thích: Chương 4 (Giao thức IP · Mã C412): IPv4 dùng 32 bit nên giới hạn khoảng 4,3 tỷ địa chỉ, còn IPv6 mở rộng vượt bậc không gian địa chỉ để đáp ứng hàng tỷ thiết bị kết nối Internet và IoT.
+
+Câu 6: Extranet khác biệt như thế nào so với mạng nội bộ (Intranet) thông thường?
+A. Extranet chỉ cho phép nhân viên trong công ty truy cập trực tiếp tại văn phòng mà không sử dụng kết nối Internet.
+B. Tất cả các phương án được liệt kê ở trên đều mô tả hoàn toàn sai về tính chất cốt lõi của mạng ngoại vi Extranet.
+C. Extranet là công nghệ kết nối không dây tầm ngắn chỉ hoạt động tốt khi các thiết bị đặt cách nhau dưới mười mét.
+D. Extranet là mạng WAN tạo điều kiện giao tiếp an toàn của công ty với người dùng bên ngoài như nhà cung cấp, đối tác.
+Đáp án: D
+Mã: C422
+Gợi ý: "Intra" là bên trong nội bộ, còn "Extra" là mở rộng kết nối an toàn ra đối tác bên ngoài.
+Giải thích: Chương 4 (Intranet và Extranet · Mã C422): Trong khi Intranet chỉ phục vụ nhân viên nội bộ, Extranet mở rộng quyền truy cập có kiểm soát qua mạng diện rộng cho đối tác, nhà cung cấp hoặc khách hàng tin cậy.
+
+Câu 7: Định nghĩa chung nhất về thuật ngữ "Điện toán di động" (Mobile Computing) là gì?
+A. Các thiết bị truyền dữ liệu qua mạng cho phép con người truy cập thông tin mọi nơi, mọi lúc mà không bị giới hạn vị trí.
+B. Thiết lập hệ thống máy chủ đám mây ảo hóa giúp tính toán các bài toán lượng tử phức tạp trong các phòng nghiên cứu.
+C. Công nghệ sử dụng máy tính để bàn có cấu hình mạnh mẽ nhằm xử lý các tập dữ liệu khổng lồ tại một trung tâm cố định.
+D. Tất cả các phương án được nêu trên đều là các khái niệm chuyên ngành mô tả tính năng của hệ thống điện toán di động.
+Đáp án: A
+Mã: C412
+Gợi ý: Đặc trưng cốt lõi của "di động" là khả năng kết nối và truy cập không phụ thuộc vị trí cố định.
+Giải thích: Chương 4 (Điện toán di động · Mã C412): Điện toán di động cho phép người dùng mang theo thiết bị kết nối không dây để truy cập, trao đổi dữ liệu mọi lúc, mọi nơi.
+
+Câu 8: Thiết bị nào hoạt động như một "người điều phối", chọn đường dẫn tốt nhất để các gói dữ liệu di chuyển từ nguồn đến đích?
+A. Tất cả các thiết bị trên đều đóng vai trò là "người điều phối" điều hướng đường đi tối ưu nhất cho gói dữ liệu mạng.
+B. Router (Bộ định tuyến) liên kết máy tính với Internet và định tuyến các gói dữ liệu di chuyển dựa trên địa chỉ IP.
+C. Client (Máy khách) tiếp nhận mọi thông tin và tự động điều phối dữ liệu qua các hệ thống lưu trữ ngoại vi độc lập.
+D. Network Interface Card (NIC) kiểm soát toàn bộ lưu lượng dữ liệu và chọn tuyến đường dẫn kết nối với máy in cục bộ.
+Đáp án: B
+Mã: C412
+Gợi ý: Từ khóa là "định tuyến" và "địa chỉ IP".
+Giải thích: Chương 4 (Thiết bị mạng · Mã C412): Router đọc địa chỉ IP đích trong từng gói tin để chọn tuyến đường tối ưu nhất chuyển tiếp dữ liệu qua các mạng đến đúng nơi nhận.
+
+Câu 9: Tại sao một doanh nghiệp cần phải sử dụng Mạng riêng ảo (VPN)?
+A. Để thay thế hoàn toàn mạng Internet toàn cầu bằng một hệ thống sóng vô tuyến truyền thống không yêu cầu định tuyến.
+B. Để chia sẻ thông tin công khai không cần mật khẩu cho tất cả các đối tác và khách hàng vãng lai đang truy cập web.
+C. Để tạo ra một mạng cục bộ (LAN) vật lý bằng cáp quang nhằm nối các máy tính trong cùng một phòng ban lại với nhau.
+D. Để định tuyến các kết nối an toàn, mã hóa gói tin qua Internet, giúp nhân viên truy cập mạng công ty từ xa an toàn.
+Đáp án: D
+Mã: C432
+Gợi ý: VPN tạo một "đường hầm mã hóa" trên Internet công cộng để bảo vệ dữ liệu doanh nghiệp khi làm việc từ xa.
+Giải thích: Chương 4 (Mạng riêng ảo VPN · C432): VPN mã hóa lưu lượng truyền trên hạ tầng Internet công cộng, giúp nhân viên từ xa hoặc các chi nhánh kết nối an toàn vào mạng nội bộ doanh nghiệp.
+
+Câu 10: Định nghĩa cơ bản nhất về mạng máy tính (Computer Network) là gì?
+A. Một nhóm các máy tính độc lập không kết nối với nhau để đảm bảo an toàn và bảo mật dữ liệu tuyệt đối.
+B. Hệ thống phần mềm được cài đặt trên một máy chủ duy nhất để quản lý các thiết bị trạm ở khoảng cách xa.
+C. Tập hợp các máy tính được kết nối với nhau nhằm mục đích chia sẻ tài nguyên và các thông tin dữ liệu.
+D. Tất cả các phương án được nêu ở trên đều là những định nghĩa hoàn toàn sai lệch về mạng máy tính hiện nay.
+Đáp án: C
+Mã: C412
+Gợi ý: Mục đích cơ bản của kết nối mạng là chia sẻ tài nguyên (máy in, lưu trữ) và dữ liệu.
+Giải thích: Chương 4 (Khái niệm mạng máy tính · Mã C412): Mạng máy tính là tập hợp hai hay nhiều máy tính/thiết bị kết nối qua phương tiện truyền dẫn nhằm trao đổi thông tin và dùng chung tài nguyên.
+
+Câu 11: Lớp "MiddleWare / Processing Layer" trong kiến trúc IoT có nhiệm vụ gì?
+A. Ngăn chặn triệt để mọi truy cập mạng ngoài.
+B. Chỉ đảm nhiệm chức năng tạo ra giao diện.
+C. Lưu trữ, phân tích và xử lý dữ liệu truyền đến.
+D. Giao tiếp vật lý trực tiếp bằng công nghệ RFID.
+Đáp án: C
+Mã: C422
+Gợi ý: Đây là lớp trung gian xử lý khối dữ liệu thu được từ tầng cảm biến và truyền tải.
+Giải thích: Chương 4 (Kiến trúc IoT · Mã C422): Lớp Middleware/Processing tiếp nhận dữ liệu từ lớp mạng, thực hiện lưu trữ, lọc, phân tích và xử lý trước khi cung cấp cho lớp ứng dụng.
+
+Câu 12: Hai mô hình cấu trúc nào được sử dụng để đánh giá chất lượng dịch vụ mạng dựa trên tích hợp/phân biệt dịch vụ?
+A. Mô hình mã hóa đối xứng cục bộ và Mô hình mã hóa bất đối xứng.
+B. Mô hình Client-Server tĩnh và Mô hình Peer-to-Peer động.
+C. Mô hình dịch vụ tích hợp (IntServ) và dịch vụ khác biệt (DiffServ).
+D. Mô hình chuyển mạch gói dữ liệu và Mô hình chuyển mạch kênh quang.
+Đáp án: C
+Mã: C412
+Gợi ý: Chú ý tên viết tắt tương ứng với "Integrated Services" và "Differentiated Services".
+Giải thích: Chương 4 (Mô hình QoS · Mã C412): IntServ (Integrated Services) đặt trước tài nguyên cho từng luồng, còn DiffServ (Differentiated Services) phân loại gói tin theo mức độ ưu tiên.
+
+Câu 13: Mạng cục bộ (LAN) thường được sở hữu, kiểm soát và quản lý bởi đối tượng nào?
+A. Thường được điều hành bởi một liên minh các tập đoàn đa quốc gia nhằm chia sẻ băng thông rộng lớn toàn cầu.
+B. Thường được sở hữu, kiểm soát và quản lý bởi một cá nhân hoặc một tổ chức duy nhất trong một khu vực hẹp.
+C. Thường được sở hữu và quản lý bởi nhiều nhà cung cấp dịch vụ Internet (ISP) khác nhau trên quy mô toàn cầu.
+D. Thường không thuộc sở hữu của bất kỳ cá nhân nào mà do chính phủ quản lý để phân phối tài nguyên mạng lưới.
+Đáp án: B
+Mã: C412
+Gợi ý: LAN (Local Area Network) phủ phạm vi hẹp như gia đình, văn phòng, tòa nhà.
+Giải thích: Chương 4 (Mạng cục bộ LAN · Mã C412): Mạng LAN hoạt động trong phạm vi địa lý hẹp và thường thuộc quyền sở hữu, quản trị trực tiếp của một cá nhân, trường học hoặc doanh nghiệp.
+
+Câu 14: Mô hình dịch vụ TCP/IP phân lớp Transport (Vận chuyển) có các giao thức phổ biến nào?
+A. Giao thức IPv4 và IPv6 chuyên dùng để cấp phát địa chỉ mạng và điều hướng gói tin từ bộ định tuyến nguồn tới đích.
+B. Giao thức HTTP dùng để tải trang web và FTP dùng để truyền tải tệp tin dung lượng lớn giữa các máy chủ từ xa với nhau.
+C. Giao thức điều khiển truyền dẫn (TCP) và Giao thức gói dữ liệu người dùng (UDP) dùng để truyền dữ liệu qua lại mạng.
+D. Tất cả các phương án trên đều là các giao thức cốt lõi nằm trong lớp Vận chuyển của mô hình tham chiếu chuẩn TCP/IP.
+Đáp án: C
+Mã: C412
+Gợi ý: Lớp Transport gắn liền với bộ đôi TCP (đáng tin cậy) và UDP (tốc độ nhanh).
+Giải thích: Chương 4 (Mô hình TCP/IP · Mã C412): Tầng Transport của TCP/IP sử dụng hai giao thức chính là TCP (truyền tin tin cậy, có kiểm soát lỗi) và UDP (truyền nhanh, độ trễ thấp).
+
+Câu 15: Mạng 4G có đặc điểm gì nổi bật so với các thế hệ mạng 2G và 3G trước đó?
+A. Mạng 4G loại bỏ hoàn toàn việc sử dụng sóng vô tuyến và thay thế bằng hệ thống cáp quang ngầm truyền tải toàn cầu.
+B. Mạng 4G chỉ hỗ trợ thực hiện các cuộc gọi thoại truyền thống mà không có khả năng truy cập Internet hoặc truyền tệp.
+C. Tất cả các phương án được nêu đều là những khác biệt cơ bản giữa mạng 4G và các thế hệ viễn thông di động cũ hơn.
+D. Mạng 4G hoàn toàn dựa trên nền tảng chuyển mạch gói thay vì kết hợp hệ thống con chuyển mạch kênh như 2G và 3G.
+Đáp án: D
+Mã: C422
+Gợi ý: 4G chuyển sang kiến trúc thuần IP (all-IP) chỉ dùng chuyển mạch gói.
+Giải thích: Chương 4 (Mạng di động 4G · Mã C422): Khác với 2G và 3G còn duy trì chuyển mạch kênh cho thoại, mạng 4G hoạt động hoàn toàn trên nền tảng chuyển mạch gói giúp tăng tốc độ và hiệu quả truyền dữ liệu.
+
+Câu 16: Đặc điểm nổi bật nhất của mạng diện rộng (WAN) so với mạng LAN là gì?
+A. Sử dụng sóng vô tuyến tần số cao để giao tiếp độc quyền giữa các thiết bị thông minh trong phạm vi dưới mười mét.
+B. Chỉ bao phủ một diện tích vật lý rất nhỏ như một văn phòng đơn lẻ và được quản lý bởi duy nhất một cá nhân.
+C. Trải rộng trên một khu vực địa lý quy mô lớn và thường do các nhà cung cấp dịch vụ Internet (ISP) cùng quản lý.
+D. Là mạng cung cấp khả năng duyệt web không tốn kém chỉ dành riêng cho nhân viên làm việc bên trong một công ty.
+Đáp án: C
+Mã: C422
+Gợi ý: "Wide Area Network" kết nối nhiều thành phố, quốc gia thông qua hạ tầng của các nhà mạng viễn thông.
+Giải thích: Chương 4 (Mạng diện rộng WAN · Mã C422): WAN kết nối các mạng LAN trên phạm vi địa lý rộng lớn (liên vùng, quốc gia, toàn cầu) và thường thuê hạ tầng từ các ISP.
+
+Câu 17: Khái niệm Internet of Things (IoT) được mô tả chính xác nhất là gì?
+A. Mạng lưới các đối tượng vật lý được nhúng thiết bị điện tử, cảm biến, phần mềm và kết nối mạng để thu thập, trao đổi dữ liệu.
+B. Một bộ giao thức bảo mật mạng nhằm ngăn chặn tin tặc tấn công vào các hệ thống máy tính tài chính của các công ty lớn.
+C. Tất cả các phương án trên đều là những khái niệm được công nhận rộng rãi mô tả bản chất của hệ sinh thái công nghệ IoT.
+D. Một mạng xã hội trực tuyến chuyên dành cho các thiết bị máy tính để bàn giao tiếp với nhau qua các tệp tin hình ảnh động.
+Đáp án: A
+Mã: C412
+Gợi ý: IoT kết nối các "vật" (things) thông qua cảm biến và phần mềm để tự động thu thập, trao đổi dữ liệu.
+Giải thích: Chương 4 (Internet vạn vật IoT · Mã C412): IoT là mạng lưới các thiết bị vật lý được gắn cảm biến, bộ xử lý và kết nối mạng để tự động thu thập và trao đổi dữ liệu qua Internet.
+
+Câu 18: Trong mô hình tham chiếu OSI, Lớp 1 (Physical Layer) thực hiện chức năng gì?
+A. Duy trì kết nối logic và chịu trách nhiệm kiểm soát các cổng, phiên làm việc giữa các ứng dụng trên nhiều máy tính.
+B. Truyền luồng bit dữ liệu thô qua phương tiện vật lý, cung cấp các thông số kỹ thuật cơ và điện cho thiết bị truyền dẫn.
+C. Cung cấp giao diện tương tác trực tiếp giữa con người và máy tính để các ứng dụng phần mềm truy cập dịch vụ mạng.
+D. Dịch thuật, mã hóa và nén dữ liệu mạng để đảm bảo thông tin luôn ở định dạng có thể sử dụng được cho người dùng cuối.
+Đáp án: B
+Mã: C412
+Gợi ý: Lớp 1 là lớp thấp nhất, xử lý tín hiệu điện/quang/sóng và dòng bit 0–1 trên dây dẫn.
+Giải thích: Chương 4 (Mô hình OSI · Mã C412): Tầng Vật lý (Physical Layer) đảm nhận truyền các chuỗi bit thô qua môi trường truyền dẫn vật lý cùng các chuẩn cơ khí, điện áp và tín hiệu.
+
+Câu 19: Sự ra đời của IPv6 giải quyết trực tiếp vấn đề gì của hạ tầng mạng Internet?
+A. Tự động chuyển đổi tín hiệu sóng tương tự sang tín hiệu số kỹ thuật số.
+B. Đảm bảo tốc độ truyền tải nhanh gấp hàng nghìn lần so với cáp quang.
+C. Hạn chế hoàn toàn mọi cuộc tấn công phần mềm tống tiền ransomware.
+D. Cung cấp không gian địa chỉ khổng lồ để đáp ứng sự gia tăng thiết bị.
+Đáp án: D
+Mã: C432
+Gợi ý: Sự bùng nổ smartphone và IoT khiến kho địa chỉ IPv4 32-bit bị cạn kiệt.
+Giải thích: Chương 4 (Vai trò của IPv6 · Mã C432): IPv6 giải quyết triệt để tình trạng cạn kiệt địa chỉ IPv4, cung cấp không gian địa chỉ khổng lồ cho hàng tỷ thiết bị di động và IoT.
+
+Câu 20: Vai trò của QoS trong việc tạo ra Chỉ số KPI cho doanh nghiệp là gì?
+A. Đảm bảo dữ liệu từ các cảm biến IoT truyền tải ổn định để phân tích chính xác.
+B. Xóa bỏ hoàn toàn nhu cầu về các cuộc họp giao ban giữa các phòng ban.
+C. Tạo ra một hệ thống mạng vô hình giúp ẩn giấu báo cáo kinh doanh nội bộ.
+D. Tất cả các phương án trên đều là những lợi ích của việc kiểm soát KPI ứng dụng QoS.
+Đáp án: A
+Mã: C432
+Gợi ý: KPI chính xác đòi hỏi dữ liệu vận hành/cảm biến đầu vào không bị mất mát hay trễ lớn trên đường truyền.
+Giải thích: Chương 4 (QoS và KPI · Mã C432): Cơ chế QoS bảo đảm luồng dữ liệu thời gian thực từ thiết bị và cảm biến IoT được truyền ổn định, nhờ đó hệ thống tính toán chỉ số KPI doanh nghiệp chính xác và kịp thời.

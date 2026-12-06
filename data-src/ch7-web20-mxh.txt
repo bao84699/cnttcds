@@ -1,0 +1,401 @@
+CHƯƠNG 7: WEB 2.0, MẠNG XÃ HỘI, CÔNG CỤ TÌM KIẾM VÀ WEB NGỮ NGHĨA
+
+Câu 1: Thuật ngữ nào dùng để mô tả giai đoạn Web đặc trưng bởi mạng xã hội và nội dung do người dùng tự tạo?
+A. Mạng lưới Công nghệ Web 3.0
+B. Mạng lưới Công nghệ Web 4.0
+C. Mạng lưới Công nghệ Web 2.0
+D. Mạng lưới Công nghệ Web 1.0
+Đáp án: C
+Mã: C713
+Gợi ý: Giai đoạn chuyển từ trang web tĩnh chỉ đọc sang tương tác và nội dung người dùng tự tạo (UGC).
+Giải thích: Chương 7 (Web 2.0 · Mã C713): Web 2.0 đặc trưng bởi tính tương tác hai chiều, mạng xã hội, blog, wiki và nội dung do chính người dùng tạo ra và chia sẻ.
+
+Câu 2: Trọng tâm và mục tiêu tiếp thị chính của nền tảng Web 2.0 (Social Web) đối với doanh nghiệp là gì?
+A. Tạo ra sức ảnh hưởng đến khách hàng
+B. Tất cả các phương án trên đều đúng
+C. Xây dựng mối quan hệ với khách hàng
+D. Phân phối luồng thông tin một chiều
+Đáp án: C
+Mã: C713
+Gợi ý: Mạng xã hội không chỉ phát thông báo một chiều mà tập trung đối thoại và gắn kết lâu dài.
+Giải thích: Chương 7 (Tiếp thị Web 2.0 · Mã C713): Trọng tâm tiếp thị trên Social Web là tương tác hai chiều nhằm xây dựng niềm tin và mối quan hệ bền chặt với khách hàng.
+
+Câu 3: Tính năng cốt lõi nào của Web 2.0 cho phép mạng xã hội phát triển mạnh mẽ và kết nối người dùng?
+A. Tất cả các phương án trên đều hoàn toàn sai
+B. Chỉ cho phép tiếp nhận thông tin thụ động
+C. Độc quyền phát sóng các video trực tuyến
+D. Tạo và chia sẻ nội dung do người dùng tạo
+Đáp án: D
+Mã: C713
+Gợi ý: UGC (User-Generated Content) là động lực cốt lõi của mọi mạng xã hội.
+Giải thích: Chương 7 (Đặc trưng Web 2.0 · Mã C713): Khả năng tự tạo lập, bình luận và chia sẻ nội dung do người dùng tạo (UGC) giúp các cộng đồng mạng xã hội phát triển nhanh chóng.
+
+Câu 4: Ứng dụng Web 2.0 nào cho phép người dùng đánh dấu và dán nhãn nội dung trực tuyến bằng các từ khóa?
+A. Ứng dụng phân phối Really Simple Syndication
+B. Ứng dụng chỉnh sửa tài liệu qua mạng nội bộ
+C. Ứng dụng tạo mô hình và kết xuất hình ảnh
+D. Ứng dụng đánh dấu trang và gắn thẻ nội dung
+Đáp án: D
+Mã: C713
+Gợi ý: Đó là khái niệm Social Bookmarking & Tagging (đánh dấu trang xã hội và gắn thẻ từ khóa).
+Giải thích: Chương 7 (Ứng dụng Web 2.0 · Mã C713): Các công cụ đánh dấu trang xã hội (Social Bookmarking) cho phép lưu liên kết và gắn thẻ (tags) từ khóa để phân loại, tìm kiếm và chia sẻ dễ dàng.
+
+Câu 5: Thuật ngữ nào đề cập đến việc sử dụng Web để kêu gọi vốn tài trợ từ cộng đồng cho các dự án kinh doanh?
+A. Hình thức Crowdsourcing (Nguồn lực đám đông)
+B. Hình thức Social commerce (Thương mại xã hội)
+C. Hình thức Crowdfunding (Gây quỹ từ đám đông)
+D. Hình thức Microblogging (Tiểu blog trực tuyến)
+Đáp án: C
+Mã: C713
+Gợi ý: "Funding" nghĩa là tài trợ vốn/tài chính.
+Giải thích: Chương 7 (Crowdfunding · Mã C713): Crowdfunding là hình thức huy động nguồn vốn tài trợ từ nhiều cá nhân trong cộng đồng trực tuyến (ví dụ Kickstarter, Indiegogo) cho một dự án hoặc sản phẩm mới.
+
+Câu 6: Các trang web thương mại điện tử trực tuyến tiên phong ban đầu như Amazon, eBay chủ yếu tham gia vào mô hình nào?
+A. Mô hình kinh doanh thương mại điện tử C2C
+B. Tất cả các mô hình trên đều hoàn toàn chính xác
+C. Mô hình kinh doanh thương mại điện tử B2B
+D. Mô hình kinh doanh thương mại điện tử B2C
+Đáp án: D
+Mã: C713
+Gợi ý: Doanh nghiệp bán hàng hóa trực tiếp tới người tiêu dùng cuối cùng là B2C (Business-to-Consumer).
+Giải thích: Chương 7 (Thương mại điện tử · Mã C713): Các nền tảng tiên phong như Amazon hay mô hình bán lẻ trực tuyến ban đầu chủ yếu phục vụ mô hình B2C (doanh nghiệp bán trực tiếp cho người tiêu dùng).
+
+Câu 7: Ứng dụng Microblog trên nền tảng mạng xã hội có những đặc điểm nổi bật nào sau đây?
+A. Nội dung giới hạn chỉ chứa hình ảnh và âm thanh
+B. Nội dung bài viết rất dài và không được cập nhật
+C. Tất cả các phương án trên đều hoàn toàn không đúng
+D. Nội dung tin nhắn rất ngắn gọn và đăng thường xuyên
+Đáp án: D
+Mã: C713
+Gợi ý: Ví dụ điển hình của Microblog là X (Twitter) với các bài đăng ngắn, cập nhật liên tục theo thời gian thực.
+Giải thích: Chương 7 (Microblogging · Mã C713): Microblog cho phép người dùng đăng tải các thông điệp ngắn gọn (giới hạn ký tự), cập nhật nhanh và thường xuyên tới người theo dõi.
+
+Câu 8: Khái niệm Mashups trong Web 2.0 được hiểu là loại hình ứng dụng hoặc công nghệ nào?
+A. Ứng dụng web lấy dữ liệu kết hợp từ nhiều nguồn
+B. Hệ thống định vị toàn cầu bằng vệ tinh nhân tạo
+C. Nền tảng chia sẻ tệp tin đa phương tiện ngang hàng
+D. Công nghệ lưu trữ dữ liệu đám mây trực tuyến
+Đáp án: A
+Mã: C713
+Gợi ý: Ví dụ: kết hợp dữ liệu bất động sản với bản đồ Google Maps trên cùng một trang web.
+Giải thích: Chương 7 (Web Mashups · Mã C713): Mashup là ứng dụng web tích hợp dữ liệu hoặc chức năng từ nhiều nguồn dịch vụ (API) khác nhau để tạo nên dịch vụ mới giá trị hơn.
+
+Câu 9: Loại công cụ tìm kiếm nào kết hợp kết quả của một thư mục do con người tạo ra và trình thu thập tự động?
+A. Công cụ tìm kiếm Meta tổng hợp nhiều kết quả
+B. Công cụ tìm kiếm thu thập nội dung theo chu kỳ
+C. Công cụ tìm kiếm ngữ nghĩa xử lý các ngôn ngữ
+D. Công cụ tìm kiếm kết hợp (Hybrid search engines)
+Đáp án: D
+Mã: C713
+Gợi ý: "Hybrid" nghĩa là lai/kết hợp giữa danh bạ biên tập thủ công và bot tự động (crawler).
+Giải thích: Chương 7 (Công cụ tìm kiếm · Mã C713): Công cụ tìm kiếm kết hợp (Hybrid search engine) phối hợp cả danh mục phân loại do con người biên tập lẫn kết quả lập chỉ mục từ trình thu thập web tự động.
+
+Câu 10: Chiến lược nào giúp thiết kế trang web để cải thiện vị trí trong danh sách kết quả tự nhiên (không phải trả tiền)?
+A. Quản trị chiến dịch quảng cáo trả phí (PPC)
+B. Đầu tư toàn bộ vào các công cụ tìm kiếm doanh nghiệp
+C. Áp dụng tiếp thị công cụ tìm kiếm trực tuyến (SEM)
+D. Tối ưu hóa các tiêu chí của công cụ tìm kiếm (SEO)
+Đáp án: D
+Mã: C713
+Gợi ý: Kết quả tự nhiên (organic results) được cải thiện bằng SEO, còn quảng cáo trả phí là PPC/SEM.
+Giải thích: Chương 7 (Tìm kiếm & Tiếp thị · Mã C713): SEO (Search Engine Optimization) tối ưu cấu trúc, nội dung và liên kết trang web để đạt thứ hạng cao trong kết quả tìm kiếm tự nhiên không mất phí click.
+
+Câu 11: Sự phát triển tiếp theo của World Wide Web kết hợp các công nghệ thông minh xử lý ngôn ngữ được gọi là gì?
+A. Mạng lưới dịch vụ truyền thông (The Social Web)
+B. Giai đoạn sơ khai của mạng (The Early Web)
+C. Tất cả các phương án được nêu trên đều hoàn toàn sai
+D. Mạng lưới dữ liệu ngữ nghĩa (The Semantic Web)
+Đáp án: D
+Mã: C713
+Gợi ý: Web thế hệ mới giúp máy tính hiểu được ngữ nghĩa của dữ liệu và ngôn ngữ tự nhiên (Semantic Web / Web 3.0).
+Giải thích: Chương 7 (Web ngữ nghĩa · Mã C713): The Semantic Web (Mạng lưới dữ liệu ngữ nghĩa) giúp máy tính hiểu ý nghĩa thông tin và ngữ cảnh truy vấn thay vì chỉ khớp từ khóa máy móc.
+
+Câu 12: Cấu trúc dữ liệu nào giúp công cụ tìm kiếm xác định vị trí các trang chứa từ khóa một cách hiệu quả nhất?
+A. Bảng chỉ mục tiện ích phân tích hệ thống mạng
+B. Bảng cấu trúc hệ thống phân cấp thư mục mạng
+C. Bảng chỉ mục đảo ngược (Inverted Index Layout)
+D. Bảng quản lý kho lưu trữ thông tin trực tuyến
+Đáp án: C
+Mã: C713
+Gợi ý: Thay vì từ trang web liệt kê từ khóa, cấu trúc này ánh xạ ngược từ mỗi từ khóa sang danh sách các trang chứa nó.
+Giải thích: Chương 7 (Cơ chế lập chỉ mục · Mã C713): Bảng chỉ mục đảo ngược (Inverted Index) lưu ánh xạ từ từng từ khóa đến danh sách tài liệu/trang web chứa từ khóa đó, giúp truy vấn cực nhanh.
+
+Câu 13: Công cụ đề xuất thông tin cho khách hàng dựa trên thuộc tính của các mặt hàng họ từng tương tác gọi là gì?
+A. Phương pháp kết hợp hỗn hợp giữa nhiều mô hình
+B. Phương pháp lọc thông tin bằng trí tuệ nhân tạo
+C. Phương pháp lọc nội dung dựa trên thuộc tính
+D. Phương pháp lọc cộng tác theo nhóm người dùng
+Đáp án: C
+Mã: C713
+Gợi ý: Chú ý cụm từ "dựa trên thuộc tính của các mặt hàng" → Content-based filtering.
+Giải thích: Chương 7 (Hệ thống đề xuất · Mã C713): Phương pháp lọc dựa trên nội dung (Content-based filtering) phân tích đặc tính sản phẩm người dùng từng thích/mua để gợi ý các sản phẩm có thuộc tính tương tự.
+
+Câu 14: Trong các công cụ đề xuất, thách thức "khởi động nguội" (Cold start) là vấn đề xảy ra trong trường hợp nào?
+A. Khi số lượng sản phẩm trên trang web quá lớn
+B. Tất cả các phương án được nêu đều hoàn toàn đúng
+C. Khi người dùng mới chưa cung cấp bất kỳ dữ liệu gì
+D. Khi hệ thống không thể xử lý yêu cầu tìm kiếm
+Đáp án: C
+Mã: C713
+Gợi ý: "Cold start" xảy ra khi hệ thống chưa có lịch sử tương tác hay đánh giá nào để làm cơ sở gợi ý.
+Giải thích: Chương 7 (Thách thức hệ thống đề xuất · Mã C713): Vấn đề khởi động nguội (Cold start) xuất hiện khi người dùng mới hoặc mặt hàng mới chưa có dữ liệu lịch sử tương tác để hệ thống gợi ý chính xác.
+
+Câu 15: Thuật ngữ "Enterprise 2.0" mô tả việc tích hợp các tính năng mạng xã hội và Web 2.0 vào hệ thống nào?
+A. Hệ thống thương mại điện tử phục vụ khách hàng
+B. Mạng nội bộ kết hợp công cụ xã hội của doanh nghiệp
+C. Mạng lưới kết nối toàn cầu giữa chính phủ các quốc gia
+D. Hệ thống quản lý giảng dạy trong các trường đại học
+Đáp án: B
+Mã: C713
+Gợi ý: "Enterprise" nghĩa là doanh nghiệp, dùng công cụ Web 2.0 cho cộng tác nội bộ.
+Giải thích: Chương 7 (Enterprise 2.0 · Mã C713): Enterprise 2.0 là việc đưa các công cụ mạng xã hội, wiki, blog, gắn thẻ vào mạng nội bộ (Intranet) của doanh nghiệp để tăng chia sẻ tri thức và cộng tác.
+
+Câu 16: Các nhà nghiên cứu Li và Bernoff đã đưa ra 5 chiến lược thúc đẩy tương tác mạng xã hội. Phương án nào sau đây KHÔNG thuộc 5 chiến lược này?
+A. Tiếp thêm sinh lực cho những người ủng hộ thương hiệu
+B. Bỏ qua ý kiến của những người dùng có vẻ tiêu cực
+C. Hỗ trợ khách hàng thông qua mạng xã hội doanh nghiệp
+D. Lắng nghe mọi trao đổi của khách hàng trực tuyến
+Đáp án: B
+Mã: C723
+Gợi ý: 5 chiến lược của Li & Bernoff gồm: Listening (Lắng nghe), Talking (Nói chuyện), Energizing (Tiếp thêm sinh lực), Supporting (Hỗ trợ) và Embracing (Đón nhận ý tưởng).
+Giải thích: Chương 7 (Chiến lược mạng xã hội · Mã C723): Doanh nghiệp cần lắng nghe và phản hồi cả ý kiến tiêu cực để cải thiện dịch vụ; "bỏ qua ý kiến tiêu cực" không nằm trong 5 chiến lược của Li và Bernoff.
+
+Câu 17: Thỏa thuận Điều khoản dịch vụ (TOS) trên các mạng lưới truyền thông xã hội có ý nghĩa gì đối với người dùng?
+A. Cam kết duy trì chất lượng của các sản phẩm bán ra
+B. Tài liệu hướng dẫn sử dụng tính năng của các trang web
+C. Quyền được tự do bán thông tin cho các bên thứ ba
+D. Danh sách chính sách, quyền hạn và trách nhiệm người dùng
+Đáp án: D
+Mã: C723
+Gợi ý: TOS (Terms of Service) là bản hợp đồng quy định quyền lợi, giới hạn trách nhiệm và quy tắc sử dụng nền tảng.
+Giải thích: Chương 7 (Điều khoản dịch vụ TOS · Mã C723): TOS liệt kê rõ các chính sách, quyền hạn, nghĩa vụ và giới hạn trách nhiệm pháp lý giữa nhà cung cấp nền tảng và người dùng.
+
+Câu 18: Sự khác biệt nền tảng cơ bản nhất giữa kỷ nguyên Web 1.0 và Web 2.0 về khía cạnh quản lý nội dung là gì?
+A. Tác giả kiểm soát thông tin chuyển sang người dùng tạo nội dung
+B. Nội dung tĩnh chuyển sang tập trung vào video và âm thanh
+C. Tất cả các phương án được nêu trên đều hoàn toàn chính xác
+D. Các ứng dụng phần mềm trả phí chuyển sang mô hình miễn phí
+Đáp án: A
+Mã: C723
+Gợi ý: Web 1.0 do chủ sở hữu/tác giả trang web xuất bản một chiều; Web 2.0 trao quyền tạo nội dung cho cộng đồng.
+Giải thích: Chương 7 (Web 1.0 vs Web 2.0 · Mã C723): Bước ngoặt cốt lõi từ Web 1.0 sang Web 2.0 là quyền kiểm soát nội dung dịch chuyển từ tác giả/quản trị viên sang chính cộng đồng người dùng tạo và tương tác.
+
+Câu 19: Việc một doanh nghiệp tự thiết lập và quản trị mạng xã hội riêng tư (Private SNS) có thách thức lớn nhất là gì?
+A. Đòi hỏi nhiều thời gian, sự chú ý và nguồn lực đáng kể để quản lý
+B. Rất dễ bị tấn công bởi các nhóm tin tặc trên môi trường mạng
+C. Chỉ cho phép số lượng rất ít người truy cập vào nền tảng của họ
+D. Công nghệ để thiết lập hệ thống mạng vô cùng phức tạp và đắt đỏ
+Đáp án: A
+Mã: C723
+Gợi ý: Khác với dùng nền tảng công cộng có sẵn cộng đồng, tự nuôi một Private SNS tốn rất nhiều công sức duy trì tương tác.
+Giải thích: Chương 7 (Mạng xã hội riêng tư · Mã C723): Dù giúp kiểm soát dữ liệu tốt hơn, Private SNS đòi hỏi doanh nghiệp phải đầu tư lớn về thời gian, nhân lực kiểm duyệt và duy trì sự gắn kết của người dùng.
+
+Câu 20: Mục tiêu ưu tiên hàng đầu của chiến lược tiếp thị nội dung (Content marketing) trên blog của doanh nghiệp là gì?
+A. Cung cấp thông tin hữu ích để thu hút các khách hàng tiềm năng
+B. Nhanh chóng thay thế hoàn toàn các kênh truyền thông truyền thống
+C. Tất cả các phương án được nêu ở trên đều là mục tiêu quan trọng
+D. Trực tiếp quảng cáo và bán các sản phẩm hoặc dịch vụ
+Đáp án: A
+Mã: C723
+Gợi ý: Content marketing thu hút khách hàng bằng giá trị kiến thức trước khi bán hàng lộ liễu.
+Giải thích: Chương 7 (Tiếp thị nội dung · Mã C723): Mục tiêu hàng đầu của Content marketing trên blog là chia sẻ thông tin hữu ích, giải quyết vấn đề cho độc giả để thu hút và nuôi dưỡng khách hàng tiềm năng.
+
+Câu 21: Web 2.0 được đặc trưng bởi những yếu tố cốt lõi nào so với các thế hệ Web trước đó?
+A. Tập trung hoàn toàn vào các nội dung tĩnh do quản trị viên web thiết kế và tạo ra.
+B. Tập trung vào trang web động, mạng xã hội và các nội dung do người dùng tự tạo.
+C. Tập trung vào trí tuệ nhân tạo và xử lý ngôn ngữ tự nhiên cấp độ siêu văn bản.
+D. Tập trung vào việc thay thế hoàn toàn nền tảng mạng máy tính truyền thống cũ.
+Đáp án: B
+Mã: C715
+Gợi ý: Web 2.0 nổi bật bởi tính động (dynamic), kết nối xã hội và nội dung người dùng tự tạo.
+Giải thích: Chương 7 (Đặc trưng Web 2.0 · Mã C715): So với Web 1.0 tĩnh, Web 2.0 chuyển trọng tâm sang các ứng dụng web động, mạng xã hội và nội dung do người dùng tự tạo.
+
+Câu 22: Công nghệ AJAX đóng vai trò như thế nào trong sự phát triển của Web 2.0?
+A. Tất cả các phương án trên đều là những định nghĩa chính xác về công nghệ AJAX.
+B. Là một loại cơ sở dữ liệu phi cấu trúc chuyên dùng trong lưu trữ đám mây nội bộ.
+C. Là một công nghệ mang tính đột phá tạo tiền đề quan trọng cho ứng dụng Web 2.0.
+D. Là công nghệ duy nhất dùng để thiết kế giao diện đồ họa 3D cho các website.
+Đáp án: C
+Mã: C715
+Gợi ý: AJAX cho phép tải dữ liệu bất đồng bộ mà không cần tải lại toàn bộ trang, giúp web mượt như ứng dụng desktop.
+Giải thích: Chương 7 (Công nghệ AJAX · Mã C715): AJAX giúp trình duyệt cập nhật từng phần giao diện theo thời gian thực mà không cần nạp lại cả trang, tạo nền tảng kỹ thuật đột phá cho Web 2.0.
+
+Câu 23: Sự khác biệt cơ bản giữa Crowdsourcing và Crowdfunding là gì?
+A. Cả hai đều yêu cầu người tham gia phải ký kết thỏa thuận dịch vụ (TOS) về bảo mật.
+B. Crowdsourcing để tạo ý tưởng và giải quyết vấn đề, crowdfunding để kêu gọi tài trợ vốn.
+C. Cả hai nền tảng này đều chỉ phục vụ mục đích từ thiện thông qua mạng lưới trực tuyến.
+D. Crowdsourcing dùng để huy động nguồn vốn lớn, crowdfunding dùng để lấy ý tưởng mới.
+Đáp án: B
+Mã: C715
+Gợi ý: "Sourcing" = tìm nguồn lực/ý tưởng/công sức; "Funding" = tìm nguồn tiền/vốn.
+Giải thích: Chương 7 (Crowdsourcing vs Crowdfunding · Mã C715): Crowdsourcing khai thác trí tuệ, ý tưởng và công sức đóng góp từ đám đông để giải quyết bài toán; còn Crowdfunding huy động tài chính từ cộng đồng.
+
+Câu 24: Thỏa thuận Điều khoản dịch vụ (TOS) trong quản lý danh tính số và sử dụng nền tảng là gì?
+A. Là phần mềm chuyên dụng dùng để theo dõi các cuộc hội thoại trên phương tiện truyền thông.
+B. Là một tính năng kỹ thuật giúp tăng tốc độ tải trang của các mạng xã hội phổ biến.
+C. Là công cụ phân tích từ khóa được sử dụng rộng rãi trong tiếp thị tìm kiếm trên nền tảng Web.
+D. Là danh sách các chính sách, giới hạn trách nhiệm và quyền lợi khi dùng dịch vụ trực tuyến.
+Đáp án: D
+Mã: C715
+Gợi ý: TOS xác lập khung quy định giữa người dùng và nhà cung cấp dịch vụ số.
+Giải thích: Chương 7 (Điều khoản dịch vụ TOS · Mã C715): TOS là văn bản nêu rõ các chính sách sử dụng, quyền lợi người dùng, phạm vi dữ liệu và giới hạn trách nhiệm của nhà cung cấp dịch vụ trực tuyến.
+
+Câu 25: Khái niệm mạng nội bộ (Intranet) được hiểu như thế nào trong môi trường doanh nghiệp?
+A. Một loại công cụ tìm kiếm ngữ nghĩa được thiết kế dành riêng cho người dùng di động.
+B. Một mạng lưới công cộng cho phép bất kỳ ai truy cập để chia sẻ tài liệu mở miễn phí.
+C. Một mạng riêng biệt sử dụng công nghệ Web để tăng năng suất và hợp tác trong nội bộ.
+D. Tất cả các phương án trên đều là những mô tả hoàn toàn chính xác về mạng Intranet này.
+Đáp án: C
+Mã: C715
+Gợi ý: Intranet dùng giao thức/giao diện web nhưng giới hạn phạm vi riêng tư bên trong tổ chức.
+Giải thích: Chương 7 (Mạng nội bộ Intranet · Mã C715): Intranet là mạng riêng của tổ chức ứng dụng công nghệ web để nhân viên chia sẻ thông tin, tài liệu và cộng tác an toàn trong nội bộ.
+
+Câu 26: Bách khoa toàn thư trực tuyến Wikipedia là một ví dụ điển hình cho loại ứng dụng nào?
+A. Một dự án wiki cho phép cộng đồng hợp tác để cùng tạo ra và chỉnh sửa nội dung web.
+B. Một mạng xã hội riêng tư (Private SNS) được thiết kế chỉ dành riêng cho giới học thuật.
+C. Một nền tảng tiểu blog (microblog) chứa các thông điệp có nội dung rất ngắn gọn.
+D. Một hệ thống lọc cộng tác có chức năng đề xuất thông tin dựa trên lịch sử xem của bạn.
+Đáp án: A
+Mã: C715
+Gợi ý: Tên "Wikipedia" bắt nguồn trực tiếp từ mô hình trang cộng tác mở "Wiki".
+Giải thích: Chương 7 (Ứng dụng Wiki · Mã C715): Wikipedia là dự án wiki nổi tiếng nhất, nơi hàng triệu người dùng trên thế giới cùng biên soạn, bổ sung và kiểm duyệt nội dung mở.
+
+Câu 27: "Crawlers" hay "Spiders" trong hoạt động của công cụ tìm kiếm được hiểu là gì?
+A. Tất cả các phương án trên đều sai hoàn toàn khi đề cập đến khái niệm Crawler hay Spiders.
+B. Là một loại vi-rút độc hại chuyên dùng để lấy cắp danh tính người dùng trên các mạng xã hội.
+C. Là các chương trình máy tính nhỏ thực hiện tác vụ tự động quét trang web để tìm thông tin.
+D. Là những nhân viên trực tiếp đánh giá trang web để đưa vào các danh bạ trực tuyến.
+Đáp án: C
+Mã: C715
+Gợi ý: "Nhện tìm kiếm" tự động bò theo các siêu liên kết để thu thập nội dung trang web về lập chỉ mục.
+Giải thích: Chương 7 (Cơ chế công cụ tìm kiếm · Mã C715): Web Crawlers (hay Spiders) là các bot tự động duyệt qua các trang web và liên kết để thu thập dữ liệu phục vụ lập chỉ mục tìm kiếm.
+
+Câu 28: SEO (Search Engine Optimization) được định nghĩa là chiến lược như thế nào?
+A. Là việc thiết kế trang web để cải thiện thứ hạng tự nhiên trên trang kết quả tìm kiếm.
+B. Là kỹ thuật định vị thông tin bằng hình ảnh trực quan trên các thiết bị điện thoại di động.
+C. Là việc tạo ra các chiến dịch tiếp thị nội dung thông qua công cụ viết blog của doanh nghiệp.
+D. Là việc mua quảng cáo PPC để luôn xuất hiện ở vị trí đầu tiên trên các trang SERP.
+Đáp án: A
+Mã: C715
+Gợi ý: SEO hướng tới thứ hạng tự nhiên (organic), khác với mua quảng cáo trả tiền cho mỗi lượt nhấp (PPC).
+Giải thích: Chương 7 (Tối ưu hóa tìm kiếm SEO · C715): SEO là tập hợp kỹ thuật thiết kế, tối ưu nội dung và cấu trúc website nhằm nâng cao thứ hạng hiển thị tự nhiên trên trang kết quả tìm kiếm.
+
+Câu 29: Phương pháp "Lọc dựa trên nội dung" (Content-based filtering) trong hệ thống đề xuất là gì?
+A. Đề xuất sản phẩm dựa trên các tính năng của mặt hàng mà khách hàng đã tương tác trước đó.
+B. Đề xuất thông qua việc kết hợp điểm số toán học của nhiều thuật toán gợi ý khác nhau lại.
+C. Đề xuất bằng cách so sánh điểm đánh giá trung bình của sản phẩm trên trang mua sắm điện tử.
+D. Đề xuất hoàn toàn dựa trên sự giống nhau của người dùng này với những người dùng khác.
+Đáp án: A
+Mã: C715
+Gợi ý: Đối chiếu đặc điểm sản phẩm mới với đặc điểm của sản phẩm mà chính người dùng đó đã thích.
+Giải thích: Chương 7 (Content-based Filtering · Mã C715): Lọc theo nội dung phân tích thuộc tính/tính năng của các mặt hàng người dùng từng quan tâm để gợi ý thêm các mặt hàng tương đồng.
+
+Câu 30: Phương pháp "Lọc cộng tác" (Collaborative filtering) đưa ra đề xuất dựa trên cơ sở nào?
+A. Gợi ý sản phẩm bằng cách phân tích sâu các thành phần cấu tạo kỹ thuật của sản phẩm.
+B. Gợi ý sản phẩm dựa trên sự giống nhau về lịch sử mua hàng hoặc đặc điểm của các người dùng.
+C. Gợi ý sản phẩm dựa trên việc máy tính đọc siêu dữ liệu bằng các kỹ thuật Web ngữ nghĩa hiện đại.
+D. Gợi ý sản phẩm ngẫu nhiên để khắc phục triệt để tình trạng thiếu hụt thông tin người dùng mới.
+Đáp án: B
+Mã: C715
+Gợi ý: "Người giống bạn đã mua gì thì hệ thống sẽ gợi ý cái đó cho bạn".
+Giải thích: Chương 7 (Collaborative Filtering · Mã C715): Lọc cộng tác tìm những người dùng có hành vi, sở thích hoặc lịch sử mua hàng tương tự nhau để gợi ý sản phẩm chéo giữa họ.
+
+Câu 31: Nền tảng Quora được phân loại và biết đến chủ yếu như là một công cụ gì?
+A. Một nền tảng gọi vốn từ cộng đồng (crowdfunding) dành riêng cho các dự án phát triển phần mềm.
+B. Một dịch vụ giám sát mạng xã hội cao cấp yêu cầu người tham gia phải trả phí đăng ký hàng tháng.
+C. Một công cụ tìm kiếm doanh nghiệp chuyên dùng để quản lý hệ thống hồ sơ nội bộ công ty.
+D. Một trang web Hỏi & Đáp chất lượng cao có sự kiểm duyệt chặt chẽ và hồ sơ người dùng rõ ràng.
+Đáp án: D
+Mã: C715
+Gợi ý: Quora nổi tiếng với mô hình cộng đồng đặt câu hỏi và chuyên gia/người dùng trả lời chất lượng cao.
+Giải thích: Chương 7 (Mạng Hỏi & Đáp · Mã C715): Quora là nền tảng Hỏi & Đáp (Q&A) trực tuyến cho phép người dùng đặt câu hỏi, bình chọn câu trả lời chất lượng kèm hồ sơ định danh và kiểm duyệt nội dung.
+
+Câu 32: Năm chiến lược mà Li và Bernoff đề xuất để thúc đẩy tương tác trên truyền thông xã hội là gì?
+A. Tối ưu hóa SEO, Chạy SEM, Tìm kiếm từ khóa, Tối ưu hóa di động, và Đánh giá kết quả chiến dịch.
+B. Lắng nghe giám sát, Nói chuyện, Tiếp thêm sinh lực, Hỗ trợ người dùng, và Đón nhận các ý tưởng mới.
+C. Tạo mạng lưới blog, Gắn thẻ nội dung mạng, Lưu trữ trên đám mây, Xây dựng Wiki, và Mạng xã hội.
+D. Quảng cáo định hướng, Giảm giá, Theo dõi người dùng, Bán chéo sản phẩm, và Xây dựng thương hiệu số.
+Đáp án: B
+Mã: C725
+Gợi ý: Năm chữ tiếng Anh tương ứng: Listening, Talking, Energizing, Supporting, Embracing.
+Giải thích: Chương 7 (Chiến lược Li & Bernoff · Mã C725): Năm chiến lược tương tác mạng xã hội gồm: Lắng nghe giám sát, Nói chuyện, Tiếp thêm sinh lực cho người ủng hộ, Hỗ trợ khách hàng và Đón nhận ý tưởng mới.
+
+Câu 33: Mạng xã hội riêng tư (Private SNS) có đặc điểm gì khác biệt so với mạng xã hội công cộng?
+A. Private SNS cho phép kiểm soát mức độ cao hơn nhưng đòi hỏi rất nhiều thời gian, sự chú ý và nguồn lực.
+B. Private SNS chủ yếu được các tập đoàn dùng để tiếp thị lan truyền tới đối tượng công chúng rộng lớn.
+C. Tất cả các phương án trên đều là những nhận định hoàn toàn chính xác về mạng xã hội riêng tư này.
+D. Private SNS không yêu cầu thời gian quản lý và có rào cản công nghệ rất lớn khi triển khai thiết lập.
+Đáp án: A
+Mã: C725
+Gợi ý: Doanh nghiệp làm chủ hoàn toàn không gian riêng nhưng đổi lại phải tự vận hành và nuôi dưỡng cộng đồng.
+Giải thích: Chương 7 (Private SNS · Mã C725): Private SNS giúp doanh nghiệp kiểm soát chặt nội dung, thành viên và bảo mật, song tốn kém nhiều thời gian, công sức và nguồn lực duy trì.
+
+Câu 34: Giá trị cốt lõi mà tính năng "Tìm kiếm doanh nghiệp" (Enterprise Search) mang lại là gì?
+A. Loại bỏ hoàn toàn sự cần thiết của các hệ thống quản lý nội dung số truyền thống bên trong tổ chức.
+B. Khai thác giá trị từ dữ liệu nội bộ bị phân tán để nhân viên ra quyết định kịp thời, nâng cao năng suất.
+C. Chặn nhân viên truy cập vào các mạng xã hội giải trí trong suốt thời gian làm việc tại văn phòng công ty.
+D. Tất cả các phương án trên đều là những lợi ích và mục tiêu chính của hệ thống tìm kiếm cấp doanh nghiệp.
+Đáp án: B
+Mã: C725
+Gợi ý: Dữ liệu công ty thường nằm rải rác ở email, ổ đĩa chung, ERP, CRM; Enterprise Search gom lại để tìm nhanh.
+Giải thích: Chương 7 (Enterprise Search · Mã C725): Tìm kiếm doanh nghiệp giúp lập chỉ mục và truy xuất dữ liệu nằm phân tán ở nhiều hệ thống nội bộ, giúp nhân viên tìm đúng thông tin và nâng cao năng suất.
+
+Câu 35: Thách thức lớn nhất khi doanh nghiệp triển khai SEM (Quảng cáo trả tiền cho mỗi lần nhấp chuột - PPC) là gì?
+A. Doanh nghiệp phải phụ thuộc hoàn toàn vào số lượng người dùng sử dụng công cụ đánh dấu trang xã hội trực tuyến.
+B. Quá trình thiết kế lại toàn bộ mã nguồn HTML của trang web công ty là một công việc rất khó khăn, tốn kém.
+C. Việc lập ngân sách cho chiến dịch rất khó khăn do công cụ tìm kiếm sử dụng hệ thống đấu giá từ khóa động.
+D. Thuật toán phân tích tự nhiên liên tục thay đổi khiến các quảng cáo trả tiền không còn được ưu tiên hiển thị nữa.
+Đáp án: C
+Mã: C725
+Gợi ý: Giá mỗi lượt nhấp (CPC) thay đổi liên tục theo mức cạnh tranh đấu giá của các đối thủ.
+Giải thích: Chương 7 (Thách thức SEM/PPC · Mã C725): Vì vị trí quảng cáo phụ thuộc hệ thống đấu giá từ khóa động theo thời gian thực, chi phí mỗi nhấp chuột biến động khiến việc dự toán ngân sách trở nên khó khăn.
+
+Câu 36: Đâu là một trong những tính năng và lợi ích thực tế nổi bật của hệ thống Tìm kiếm ngữ nghĩa?
+A. Nó tự động loại bỏ tất cả các lỗi chính tả của người dùng mà không cần đưa ra bất kỳ thông báo đề xuất nào.
+B. Nó chỉ cung cấp duy nhất danh sách các liên kết truyền thống chứ không bao giờ trả lời các câu hỏi một cách trực tiếp.
+C. Tất cả các phương án trên đều là những tính năng ưu việt của công nghệ tìm kiếm ngữ nghĩa thế hệ mới hiện nay.
+D. Nó có thể hiểu mục đích của người dùng, đưa ra kết quả tham khảo liên quan và cụm từ được chú thích ngữ nghĩa.
+Đáp án: D
+Mã: C725
+Gợi ý: Semantic Search hiểu ý định (intent) đằng sau câu truy vấn chứ không chỉ đếm số lần xuất hiện từ khóa.
+Giải thích: Chương 7 (Tìm kiếm ngữ nghĩa · Mã C725): Tìm kiếm ngữ nghĩa hiểu ý định truy vấn của người dùng và mối liên hệ khái niệm để trả về câu trả lời sát nghĩa cùng gợi ý ngữ nghĩa liên quan.
+
+Câu 37: Trong các công cụ đề xuất, hệ thống kết hợp xếp tầng (Cascade hybrid) xử lý dữ liệu như thế nào?
+A. Sử dụng thuật toán hoàn toàn khác nhau cho cùng một nhóm người dùng nhằm mục đích thử nghiệm và tìm ra lỗi hệ thống.
+B. Kết hợp điểm số bằng phương pháp toán học để tạo ra một điểm số trọng số chung duy nhất cho tất cả mọi sản phẩm.
+C. Gán thứ tự ưu tiên cho các hệ thống; hệ thống xếp hạng thấp hơn được dùng để phá vỡ sự ngang bằng của hệ thống trên.
+D. Trình bày các kết quả gợi ý độc lập từ nhiều hệ thống thuật toán khác nhau nằm cạnh nhau trên cùng một giao diện hiển thị.
+Đáp án: C
+Mã: C725
+Gợi ý: "Cascade" là dạng tầng nối tiếp — bộ lọc chính xếp hạng trước, bộ lọc phụ tinh chỉnh các mục đồng hạng.
+Giải thích: Chương 7 (Cascade Hybrid · Mã C725): Hệ thống xếp tầng sắp xếp thứ tự ưu tiên các thuật toán; kỹ thuật chính xử lý trước và kỹ thuật tiếp theo dùng để phân định các kết quả bị ngang bằng.
+
+Câu 38: Khái niệm Ontology (Bản thể luận) trong nền tảng Web ngữ nghĩa (Semantic Web) có ý nghĩa như thế nào?
+A. Là một hệ thống tường lửa bảo mật tự động mã hóa toàn bộ dữ liệu cá nhân của người dùng khi trực tuyến trên mạng.
+B. Là một giao thức mạng chuyên dùng để truyền tải các tệp tin đa phương tiện có dung lượng lớn trên các nền tảng mạng xã hội.
+C. Là cơ sở xác định mối quan hệ giữa các dữ liệu, dựa trên khái niệm bộ ba: chủ ngữ, vị ngữ và tân ngữ để máy tính hiểu.
+D. Là ngôn ngữ lập trình front-end chuyên dùng để thiết kế giao diện đồ họa cho các trợ lý ảo thông minh trên điện thoại di động.
+Đáp án: C
+Mã: C725
+Gợi ý: Trong Web ngữ nghĩa (RDF/OWL), tri thức được mô tả qua các bộ ba (triples): Chủ ngữ – Vị ngữ – Tân ngữ.
+Giải thích: Chương 7 (Ontology & Web ngữ nghĩa · Mã C725): Ontology định nghĩa cấu trúc khái niệm và mối quan hệ giữa các thực thể dữ liệu theo mô hình bộ ba (subject – predicate – object) để máy tính suy luận được.
+
+Câu 39: Thách thức "Tính thưa thớt" (Sparsity) mà các hệ thống gợi ý cộng tác thường xuyên gặp phải là gì?
+A. Việc thiếu hụt một lượng lớn dữ liệu đánh giá từ người dùng khiến hệ thống không thể tạo ra các so sánh và đề xuất ổn định.
+B. Hệ thống không có bất kỳ thông tin nào về người dùng mới đăng nhập để có thể đưa ra các gợi ý sản phẩm phù hợp.
+C. Thông tin về các tính năng sản phẩm chưa được chuyển đổi thủ công sang định dạng có cấu trúc để máy tính có thể đọc được.
+D. Hệ thống vướng phải lỗi thuật toán chỉ gợi ý các mặt hàng quá giống với sở thích cũ, gây nhàm chán cho người tiêu dùng.
+Đáp án: A
+Mã: C735
+Gợi ý: Khi có hàng triệu sản phẩm nhưng mỗi người chỉ đánh giá rất ít món, ma trận người dùng–sản phẩm trở nên "thưa thớt".
+Giải thích: Chương 7 (Vấn đề Sparsity · Mã C735): Tính thưa thớt xảy ra khi phần lớn người dùng chỉ tương tác với tỷ lệ rất nhỏ sản phẩm, làm thiếu dữ liệu chồng lấn để lọc cộng tác so sánh và đề xuất chính xác.
+
+Câu 40: Tích hợp Xử lý ngôn ngữ tự nhiên (NLP) kết hợp Trí tuệ nhân tạo (AI) sẽ làm thay đổi Web 3.0 như thế nào?
+A. Nó giúp máy tính hiểu ngữ cảnh truy vấn tốt hơn, cho phép con người giao tiếp với công cụ tìm kiếm dễ dàng như khi nói chuyện với người khác.
+B. Nó chỉ có khả năng hỗ trợ việc xử lý số liệu kế toán thô và tự động phân tích các báo cáo tài chính nội bộ của các doanh nghiệp lớn.
+C. Nó là một quy trình bảo mật yêu cầu mã hóa tất cả dữ liệu người dùng bằng ngôn ngữ lập trình đặc biệt trước khi đưa vào công cụ tìm kiếm.
+D. Sự kết hợp này sẽ giúp loại bỏ hoàn toàn sự cần thiết của các trình duyệt web truyền thống trên điện thoại di động thông minh trong tương lai.
+Đáp án: A
+Mã: C735
+Gợi ý: NLP + AI giúp tương tác tìm kiếm chuyển từ gõ từ khóa rời rạc sang hỏi đáp hội thoại tự nhiên.
+Giải thích: Chương 7 (NLP & AI trong Web 3.0 · Mã C735): Kết hợp NLP và AI giúp máy tính hiểu sâu ngữ cảnh và ý định, biến việc tìm kiếm trên Web 3.0 trở nên tự nhiên như trò chuyện với con người.

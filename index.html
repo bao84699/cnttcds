@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="author" content="NVB">
+<meta name="copyright" content="© 2026 NVB">
+<meta name="theme-color" content="#fbf1e3">
+<title>CNTT. – Ôn tập &amp; Thi thử CNTT trong Chuyển đổi số | © NVB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Roboto+Slab:wght@600;700;800;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Áp dụng giao diện sáng/tối & cỡ chữ trước khi vẽ trang để tránh nháy màn hình
+  (function () {
+    try {
+      var s = JSON.parse(localStorage.getItem('cnttcds.settings') || '{}');
+      var dark = s.theme ? s.theme === 'dark' : false;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      document.documentElement.style.setProperty('--qscale', s.fs || 1);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<div class="swoosh sw1" aria-hidden="true"></div>
+<div class="swoosh sw2" aria-hidden="true"></div>
+<div class="frame" id="frame">
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#/" title="Về trang tổng quan – Tác quyền © 2026 NVB">
+      <span class="brand-main">CNTT<span>.</span></span>
+      <span class="brand-copy">Chuyển đổi số · © NVB</span>
+    </a>
+    <nav class="top-nav" id="topNav" aria-label="Điều hướng chính"></nav>
+    <div class="top-tools" id="topTools"></div>
+  </header>
+  <div class="workspace">
+    <main class="main" id="app" tabindex="-1"></main>
+    <aside class="rail" id="rail"></aside>
+  </div>
+</div>
+<footer class="site-foot">© 2026 <b>NVB</b> · Nền tảng ôn thi <b>Công nghệ thông tin trong Chuyển đổi số</b> — vui lòng không sao chép hoặc sử dụng với mục đích thương mại khi chưa được đồng ý.</footer>
+<nav class="mob-nav" id="mobNav" aria-label="Điều hướng (điện thoại)"></nav>
+<div class="mob-bar" id="mobBar" hidden></div>
+<div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script src="js/parser.js"></script>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

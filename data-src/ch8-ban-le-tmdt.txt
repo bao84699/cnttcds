@@ -1,0 +1,401 @@
+CHƯƠNG 8: BÁN LẺ THÔNG MINH, THƯƠNG MẠI ĐIỆN TỬ, QUYỀN RIÊNG TƯ VÀ ĐẠO ĐỨC SỐ
+
+Câu 1: Trong Amazon Go, công nghệ theo dõi khách hàng chủ yếu liên quan đến vấn đề nào sau đây về quyền riêng tư?
+A. Yêu cầu thanh toán bằng tiền mặt
+B. Không thu thập dữ liệu tài khoản
+C. Không sử dụng QR code
+D. Theo dõi chuyển động và lựa chọn sản phẩm bằng camera
+Đáp án: D
+Mã: C814
+Gợi ý: Cửa hàng không thu ngân dùng hàng loạt camera trần để nhận biết khách lấy món hàng nào.
+Giải thích: Chương 8 (Amazon Go & Quyền riêng tư · Mã C814): Hệ thống camera giám sát liên tục chuyển động và hành vi cầm/đặt sản phẩm của khách hàng gây lo ngại về mức độ theo dõi trong không gian mua sắm.
+
+Câu 2: Quick Response (QR) code trong Amazon Go được sử dụng để làm gì, và nó liên quan đến an toàn thông tin như thế nào?
+A. Không liên quan đến dữ liệu cá nhân
+B. Chỉ dùng để mở cửa hàng
+C. Xác thực tài khoản khách hàng và liên kết với phương thức thanh toán
+D. Chỉ hiển thị giá sản phẩm
+Đáp án: C
+Mã: C814
+Gợi ý: Khách hàng quét mã QR trên ứng dụng khi bước qua cổng vào cửa hàng để hệ thống biết ai đang mua.
+Giải thích: Chương 8 (Mã QR trong Amazon Go · Mã C814): Mã QR định danh và xác thực tài khoản Amazon của khách tại cổng vào, đồng thời kết nối trực tiếp với phương thức thanh toán tự động nên cần bảo mật cao.
+
+Câu 3: Computer Vision (CV) trong Amazon Go là công nghệ gì, và nó có thể gây lo ngại về quyền riêng tư vì lý do nào?
+A. Chỉ dùng để tính tiền
+B. Công nghệ cho máy móc nhìn và thu thập thông tin từ hình ảnh
+C. Không theo dõi khách hàng
+D. Chỉ áp dụng cho sản phẩm
+Đáp án: B
+Mã: C814
+Gợi ý: "Computer Vision" là Thị giác máy tính — giúp hệ thống phân tích luồng hình ảnh/video từ camera.
+Giải thích: Chương 8 (Computer Vision · Mã C814): Thị giác máy tính cho phép máy móc nhận diện hình ảnh khách hàng và sản phẩm từ camera, làm phát sinh rủi ro thu thập dữ liệu hình ảnh cá nhân ngoài mong muốn.
+
+Câu 4: Sensor Fusion trong hệ thống Amazon Go kết hợp dữ liệu từ nhiều nguồn để giảm bất định, nhưng có thể dẫn đến vấn đề gì về quyền riêng tư?
+A. Tăng tốc độ thanh toán
+B. Giảm giá sản phẩm
+C. Theo dõi chính xác hơn hành vi khách hàng
+D. Không thu thập dữ liệu
+Đáp án: C
+Mã: C814
+Gợi ý: Kết hợp camera + cảm biến kệ hàng + trọng lượng giúp hệ thống ghi nhận chi tiết từng thao tác của khách.
+Giải thích: Chương 8 (Sensor Fusion · Mã C814): Tổng hợp đa cảm biến nâng cao độ chính xác nhận diện, đồng nghĩa với việc hồ sơ hành vi mua sắm của từng cá nhân được ghi nhận chi tiết và sâu sát hơn.
+
+Câu 5: Deep Learning trong Amazon Go là một phần của AI, và nó học từ dữ liệu lớn để làm gì, liên quan đến đạo đức sử dụng dữ liệu?
+A. Theo dõi và dự đoán hành vi mua sắm
+B. Chỉ quản lý kho hàng
+C. Không sử dụng dữ liệu khách hàng
+D. Chỉ bán sản phẩm
+Đáp án: A
+Mã: C814
+Gợi ý: Mô hình học sâu khai thác dữ liệu hành vi khách hàng để phân tích và dự báo xu hướng tiêu dùng.
+Giải thích: Chương 8 (Deep Learning trong bán lẻ · Mã C814): Deep Learning phân tích dữ liệu lớn về hành vi trong cửa hàng để theo dõi và dự đoán thói quen mua sắm, đặt ra yêu cầu minh bạch và công bằng dữ liệu.
+
+Câu 6: Showrooming được định nghĩa là gì trong tài liệu, và nó có thể ảnh hưởng đến bền vững như thế nào?
+A. Mua trực tiếp ở cửa hàng
+B. Không liên quan đến online
+C. Xem sản phẩm ở cửa hàng rồi mua online, có thể tăng lãng phí vận chuyển
+D. Chỉ áp dụng cho mobile
+Đáp án: C
+Mã: C814
+Gợi ý: Khách tới cửa hàng vật lý để trải nghiệm thử hàng nhưng lại đặt mua trực tuyến để có giá rẻ hơn.
+Giải thích: Chương 8 (Showrooming & Bền vững · Mã C814): Showrooming là hành vi xem thử sản phẩm tại cửa hàng truyền thống rồi đặt mua online, có thể làm tăng số chuyến giao hàng riêng lẻ và phát thải vận chuyển.
+
+Câu 7: Omnichannel retailing nhấn mạnh sự tiện lợi, nhưng có thể gây vấn đề sức khỏe số nếu dẫn đến?
+A. Giảm mua sắm
+B. Chỉ mua ở cửa hàng
+C. Tăng thời gian sử dụng thiết bị di động để mua sắm
+D. Không dùng công nghệ
+Đáp án: C
+Mã: C814
+Gợi ý: Mua sắm đa kênh liền mạch mọi lúc mọi nơi dễ khiến người dùng dán mắt vào điện thoại lâu hơn.
+Giải thích: Chương 8 (Omnichannel & Sức khỏe số · Mã C814): Sự tiện lợi liên tục trên đa kênh dễ kéo dài thời gian sử dụng thiết bị di động, gây mỏi mắt, xao nhãng và thói quen mua sắm quá đà.
+
+Câu 8: Trong e-commerce, dữ liệu từ loyalty programs được sử dụng để làm gì, và liên quan đến quyền riêng tư?
+A. Chỉ bán hàng
+B. Phân tích lịch sử mua sắm khách hàng
+C. Không thu thập dữ liệu
+D. Giảm giá
+Đáp án: B
+Mã: C814
+Gợi ý: Chương trình khách hàng thân thiết (loyalty) tích điểm gắn liền với việc ghi nhận mọi hóa đơn của khách.
+Giải thích: Chương 8 (Loyalty Programs · Mã C814): Doanh nghiệp dùng dữ liệu thẻ thành viên/tích điểm để phân tích chi tiết lịch sử mua sắm và cá nhân hóa tiếp thị, đòi hỏi bảo vệ quyền riêng tư khách hàng.
+
+Câu 9: 5G networks trong retailing có thể tăng kết nối, nhưng lo ngại về an toàn thông tin là gì?
+A. Giảm kết nối
+B. Tăng nguy cơ hack dữ liệu do tốc độ cao
+C. Không ảnh hưởng
+D. Chỉ dùng cho cửa hàng
+Đáp án: B
+Mã: C814
+Gợi ý: Kết nối cực nhanh với mật độ thiết bị IoT bán lẻ dày đặc làm mở rộng bề mặt tấn công mạng.
+Giải thích: Chương 8 (Mạng 5G trong bán lẻ · Mã C814): Tốc độ cao và số lượng lớn thiết bị kết nối trên 5G khiến lượng dữ liệu luân chuyển khổng lồ và làm tăng nguy cơ rò rỉ hoặc tấn công đánh cắp dữ liệu.
+
+Câu 10: Subscription-based retailing như Amazon Prime có thể thúc đẩy bền vững bằng cách?
+A. Giảm tần suất giao hàng riêng lẻ, tiết kiệm bao bì
+B. Không giao hàng
+C. Tăng lãng phí
+D. Chỉ mua một lần
+Đáp án: A
+Mã: C814
+Gợi ý: Gom đơn giao định kỳ theo gói thuê bao giúp tối ưu lộ trình giao nhận.
+Giải thích: Chương 8 (Bán lẻ theo gói đăng ký · Mã C814): Mô hình đăng ký định kỳ giúp doanh nghiệp dự báo nhu cầu chính xác, gom đơn vận chuyển nên giảm chuyến giao lẻ và tiết kiệm bao bì.
+
+Câu 11: Facial recognition trong Amazon Go tiềm năng được đề xuất để thay thế QR code, nhưng gây lo ngại gì về quyền riêng tư?
+A. Chỉ dùng cho nhân viên
+B. Giảm tiện lợi
+C. Không theo dõi
+D. Nhận diện khách hàng mà không cần quét mã
+Đáp án: D
+Mã: C814
+Gợi ý: Dữ liệu sinh trắc học khuôn mặt có thể bị thu thập tự động ngay khi khách bước vào mà không cần thao tác chủ động.
+Giải thích: Chương 8 (Nhận diện khuôn mặt · Mã C814): Nhận diện khuôn mặt tự động xác định danh tính khách hàng ngay khi xuất hiện trước camera mà không cần quét mã, gây lo ngại lớn về giám sát sinh trắc học.
+
+Câu 12: Supply chain hiệu quả như của Walmart và Amazon có thể góp phần vào bền vững bằng cách?
+A. Tăng lãng phí
+B. Chỉ bán giá thấp
+C. Giảm lãng phí hàng tồn kho và vận chuyển
+D. Không quản lý
+Đáp án: C
+Mã: C814
+Gợi ý: Chuỗi cung ứng thông minh điều phối hàng hóa sát nhu cầu thực tế, tránh dư thừa và chạy xe rỗng.
+Giải thích: Chương 8 (Chuỗi cung ứng bền vững · Mã C814): Tối ưu chuỗi cung ứng giúp cân đối tồn kho hợp lý, giảm hàng hóa hư hỏng/tồn đọng và cắt giảm quãng đường, nhiên liệu vận chuyển.
+
+Câu 13: Mobile commerce có thể gây vấn đề sức khỏe số vì?
+A. Chỉ dùng ở cửa hàng
+B. Không liên quan
+C. Giảm sử dụng phone
+D. Tăng nghiện mua sắm qua app di động
+Đáp án: D
+Mã: C814
+Gợi ý: Thông báo khuyến mãi và thanh toán một chạm trên điện thoại kích thích hành vi mua sắm bốc đồng.
+Giải thích: Chương 8 (M-commerce & Sức khỏe số · Mã C814): Mua sắm di động với thiết kế gây cuốn hút và thông báo liên tục dễ dẫn đến nghiện mua sắm, mất kiểm soát thời gian dùng ứng dụng.
+
+Câu 14: Dựa trên Amazon Go, việc thu thập dữ liệu về lưu lượng khách hàng trong cửa hàng có thể vi phạm quyền riêng tư nếu?
+A. Dữ liệu được sử dụng mà không có sự đồng ý rõ ràng của khách hàng
+B. Chỉ dùng để tính tiền
+C. Chỉ áp dụng cho sản phẩm
+D. Không thu thập dữ liệu
+Đáp án: A
+Mã: C824
+Gợi ý: Nguyên tắc cơ bản của bảo vệ dữ liệu là minh bạch mục đích và có sự đồng ý (consent) của người dùng.
+Giải thích: Chương 8 (Quyền riêng tư dữ liệu · Mã C824): Thu thập và khai thác dữ liệu di chuyển, lưu lượng khách hàng cho mục đích khác ngoài dịch vụ cốt lõi mà không thông báo và xin đồng ý rõ ràng sẽ vi phạm quyền riêng tư.
+
+Câu 15: Trong omnichannel retailing, sự tiện lợi như "buy online pick-up in store" có thể ảnh hưởng đến bền vững như thế nào?
+A. Giảm số lượng chuyến giao hàng, tiết kiệm nhiên liệu
+B. Không ảnh hưởng
+C. Tăng lãng phí bao bì
+D. Chỉ tăng giá
+Đáp án: A
+Mã: C824
+Gợi ý: BOPIS (mua online, nhận tại cửa hàng) kết hợp vận chuyển hàng loạt tới điểm bán thay vì giao lẻ từng nhà.
+Giải thích: Chương 8 (Omnichannel & Bền vững · Mã C824): Hình thức mua trực tuyến nhận tại cửa hàng (BOPIS) giảm đáng kể số chuyến xe giao tận nhà riêng lẻ, góp phần tiết kiệm nhiên liệu và khí thải.
+
+Câu 16: Vấn đề đạo đức trong việc sử dụng deep learning ở Amazon Go là gì?
+A. Giảm nhân viên
+B. Có thể phân biệt đối xử dựa trên dữ liệu hành vi
+C. Không học từ dữ liệu
+D. Chỉ bán hàng
+Đáp án: B
+Mã: C824
+Gợi ý: Mô hình AI học sâu có thể gắn nhãn thiên lệch hoặc đối xử thiếu công bằng với một số nhóm khách hàng.
+Giải thích: Chương 8 (Đạo đức AI trong bán lẻ · Mã C824): Nếu dữ liệu huấn luyện hoặc quy tắc đánh giá hành vi có thiên lệch, thuật toán deep learning có thể gây ra sự phân biệt đối xử bất công với khách hàng.
+
+Câu 17: An toàn thông tin trong QR code của Amazon Go có rủi ro nếu?
+A. Không cần app
+B. Không liên kết tài khoản
+C. Hacker truy cập tài khoản qua mã quét giả mạo
+D. Chỉ dùng tiền mặt
+Đáp án: C
+Mã: C824
+Gợi ý: Mã QR gắn trực tiếp với phiên đăng nhập và ví thanh toán nên nếu bị đánh cắp/giả mạo sẽ rất nguy hiểm.
+Giải thích: Chương 8 (An toàn QR Code · Mã C824): Nếu kẻ tấn công đánh cắp, sao chép hoặc tạo mã QR giả mạo (quishing), chúng có thể chiếm quyền truy cập tài khoản và thực hiện giao dịch trái phép.
+
+Câu 18: Showrooming có thể dẫn đến vấn đề sức khỏe số bằng cách khuyến khích?
+A. Chỉ mua ở cửa hàng
+B. So sánh giá liên tục trên mobile, tăng thời gian màn hình
+C. Không dùng công nghệ
+D. Giảm mua sắm
+Đáp án: B
+Mã: C824
+Gợi ý: Người mua vừa đi cửa hàng vừa liên tục lướt điện thoại dò giá ở nhiều sàn khác nhau.
+Giải thích: Chương 8 (Showrooming & Sức khỏe số · Mã C824): Thói quen vừa xem hàng vừa kiểm tra, so sánh giá liên tục trên điện thoại làm tăng thời gian nhìn màn hình và tạo áp lực tâm lý khi mua sắm.
+
+Câu 19: Trong e-commerce, việc sử dụng recommendation systems dựa trên dữ liệu cá nhân có thể vi phạm quyền riêng tư nếu?
+A. Dữ liệu được chia sẻ với bên thứ ba mà không thông báo
+B. Chỉ bán giá thấp
+C. Không gợi ý sản phẩm
+D. Không thu thập dữ liệu
+Đáp án: A
+Mã: C824
+Gợi ý: Tự ý chuyển giao hồ sơ sở thích khách hàng cho đối tác quảng cáo bên ngoài là hành vi xâm phạm quyền riêng tư.
+Giải thích: Chương 8 (Hệ thống gợi ý & Quyền riêng tư · Mã C824): Chia sẻ hoặc bán dữ liệu sở thích, lịch sử duyệt web của khách hàng cho bên thứ ba mà không thông báo minh bạch là vi phạm quyền riêng tư.
+
+Câu 20: 5G networks trong retailing có thể cải thiện bền vững bằng cách hỗ trợ?
+A. Không dùng AI
+B. Tăng tiêu thụ năng lượng
+C. Robot trong cửa hàng, giảm lãng phí lao động thủ công
+D. Giảm kết nối
+Đáp án: C
+Mã: C824
+Gợi ý: Mạng 5G độ trễ cực thấp giúp điều khiển robot kiểm kê, vận hành kho/cửa hàng hiệu quả hơn.
+Giải thích: Chương 8 (5G & Bền vững · Mã C824): 5G hỗ trợ kết nối thời gian thực cho robot và tự động hóa kiểm kê trong cửa hàng/kho bãi, giúp giảm sai sót và lãng phí vận hành.
+
+Câu 21: Vấn đề đạo đức trong việc giảm nhân viên nhờ công nghệ Amazon Go là?
+A. Tăng việc làm
+B. Không ảnh hưởng
+C. Mất việc làm cho cashier, ảnh hưởng đến công bằng xã hội
+D. Chỉ tăng doanh thu
+Đáp án: C
+Mã: C824
+Gợi ý: Tự động hóa thu ngân ("Just Walk Out") tác động trực tiếp tới vị trí nhân viên tính tiền.
+Giải thích: Chương 8 (Tác động xã hội của tự động hóa · Mã C824): Loại bỏ quầy thu ngân truyền thống khiến nhiều lao động thu ngân mất việc làm, đặt ra bài toán đạo đức về công bằng xã hội và chuyển đổi nghề nghiệp.
+
+Câu 22: Fulfillment as a Service (FaaS) có thể góp phần vào bền vững bằng cách?
+A. Chỉ bán online
+B. Không quản lý kho
+C. Tăng lãng phí
+D. Tối ưu hóa logistics, giảm khí thải từ vận chuyển
+Đáp án: D
+Mã: C824
+Gợi ý: Dịch vụ hoàn tất đơn hàng chuyên nghiệp dùng chung hạ tầng kho vận giúp gom tải và tối ưu tuyến đường.
+Giải thích: Chương 8 (FaaS & Bền vững · Mã C824): FaaS tối ưu mạng lưới kho bãi, đóng gói và lộ trình giao vận cho nhiều nhà bán hàng, nhờ đó giảm quãng đường di chuyển và lượng khí thải carbon.
+
+Câu 23: Mobile payment trong m-commerce có rủi ro an toàn thông tin nếu?
+A. Chỉ thanh toán tiền mặt
+B. Dữ liệu thẻ tín dụng bị hack qua app
+C. Không dùng mobile
+D. Giảm tiện lợi
+Đáp án: B
+Mã: C824
+Gợi ý: Lưu thông tin thẻ trong ứng dụng di động thiếu bảo mật dễ trở thành mục tiêu đánh cắp.
+Giải thích: Chương 8 (Thanh toán di động · Mã C824): Nếu ứng dụng thanh toán thiếu mã hóa mạnh hoặc thiết bị bị nhiễm mã độc, dữ liệu thẻ tín dụng và tài khoản ngân hàng dễ bị tin tặc đánh cắp.
+
+Câu 24: Subscription-based retailing có thể ảnh hưởng đến sức khỏe số bằng cách?
+A. Khuyến khích mua sắm định kỳ, dẫn đến chi tiêu quá mức và stress
+B. Chỉ mua một lần
+C. Không dùng app
+D. Giảm mua sắm
+Đáp án: A
+Mã: C824
+Gợi ý: Gia hạn tự động hàng tháng khiến người dùng dễ đăng ký nhiều gói vượt quá khả năng chi trả.
+Giải thích: Chương 8 (Subscription & Sức khỏe số · Mã C824): Cơ chế trừ tiền và giao hàng định kỳ tự động dễ khiến người tiêu dùng chi tiêu quá mức không kiểm soát, gây áp lực tài chính và căng thẳng tâm lý.
+
+Câu 25: Trong Amazon Go, việc sử dụng facial recognition tiềm năng có vấn đề quyền riêng tư vì?
+A. Không theo dõi
+B. Chỉ dùng QR code
+C. Giảm theo dõi
+D. Theo dõi mà không cần sự đồng ý, dẫn đến giám sát liên tục
+Đáp án: D
+Mã: C824
+Gợi ý: Camera nhận diện khuôn mặt có thể theo dõi hành tung cá nhân một cách thụ động và liên tục.
+Giải thích: Chương 8 (Giám sát sinh trắc học · Mã C824): Nhận diện khuôn mặt có thể quét và theo dõi khách hàng liên tục mà không có sự đồng ý chủ động của họ, tạo cảm giác bị giám sát mọi nơi.
+
+Câu 26: Supply chain của Amazon có thể thúc đẩy bền vững bằng cách?
+A. Chỉ bán giá cao
+B. Tăng lãng phí
+C. Theo dõi thực tế thời gian, giảm hàng tồn kho thừa và lãng phí
+D. Không tối ưu
+Đáp án: C
+Mã: C824
+Gợi ý: Giám sát chuỗi cung ứng theo thời gian thực giúp điều tiết lượng hàng vừa đủ.
+Giải thích: Chương 8 (Chuỗi cung ứng Amazon · Mã C824): Theo dõi chuỗi cung ứng theo thời gian thực giúp dự báo chính xác nhu cầu, hạn chế sản xuất dư thừa, tồn kho quá hạn và lãng phí tài nguyên.
+
+Câu 27: Vấn đề đạo đức trong omnichannel là gì khi sử dụng dữ liệu khách hàng để cá nhân hóa?
+A. Có thể thao túng hành vi mua sắm mà không minh bạch
+B. Không cá nhân hóa
+C. Chỉ bán chung
+D. Giảm dữ liệu
+Đáp án: A
+Mã: C824
+Gợi ý: Cá nhân hóa quá mức dựa trên tâm lý hành vi có thể dẫn dắt khách hàng mua những thứ không thực sự cần.
+Giải thích: Chương 8 (Đạo đức cá nhân hóa · Mã C824): Khi doanh nghiệp khai thác dữ liệu đa kênh để thiết kế thông điệp thúc ép mua hàng thiếu minh bạch, cá nhân hóa có thể biến thành thao túng hành vi người tiêu dùng.
+
+Câu 28: Phân tích vấn đề đạo đức: Việc Amazon Go sử dụng AI để theo dõi có thể dẫn đến phân biệt đối xử nếu dữ liệu bị bias, dựa trên?
+A. Chỉ tính tiền
+B. Tăng việc làm
+C. Không dùng AI
+D. Deep learning học từ dữ liệu không đa dạng
+Đáp án: D
+Mã: C834
+Gợi ý: Thiên vị thuật toán (AI bias) thường bắt nguồn từ tập dữ liệu huấn luyện thiếu tính đại diện và đa dạng.
+Giải thích: Chương 8 (Thiên vị AI · Mã C834): Nếu mô hình deep learning được huấn luyện trên tập dữ liệu không đa dạng về nhân khẩu học hoặc hành vi, hệ thống dễ nhận diện sai hoặc phân biệt đối xử với nhóm thiểu số.
+
+Câu 29: Trong bối cảnh quyền riêng tư, so sánh Amazon Go với showrooming: Cả hai đều liên quan đến?
+A. Thu thập dữ liệu hành vi mà có thể không được khách hàng nhận thức đầy đủ
+B. Chỉ mua ở cửa hàng
+C. Không thu thập dữ liệu
+D. Giảm công nghệ
+Đáp án: A
+Mã: C834
+Gợi ý: Dù ở cửa hàng vật lý thông minh hay khi lướt web so sánh giá, dấu vết hành vi người dùng đều bị ghi lại âm thầm.
+Giải thích: Chương 8 (So sánh quyền riêng tư · Mã C834): Cả cửa hàng không thu ngân lẫn hành vi tìm kiếm/so sánh khi showrooming đều thu thập dày đặc dữ liệu hành vi mà người dùng thường không nhận thức hết phạm vi.
+
+Câu 30: Đánh giá bền vững: 5G networks trong retailing có thể giảm tác động môi trường bằng cách hỗ trợ omnichannel, nhưng rủi ro là?
+A. Tăng tiêu thụ năng lượng cho dữ liệu lớn, bù đắp lợi ích
+B. Chỉ dùng 4G
+C. Giảm năng lượng
+D. Không kết nối
+Đáp án: A
+Mã: C834
+Gợi ý: Lưu lượng dữ liệu tăng vọt trên trạm phát 5G và trung tâm dữ liệu cũng tiêu tốn rất nhiều điện năng.
+Giải thích: Chương 8 (Nghịch lý bền vững 5G · Mã C834): Dù 5G giúp tối ưu vận hành đa kênh, việc truyền tải và xử lý lượng dữ liệu khổng lồ đòi hỏi điện năng cao cho hạ tầng mạng và data center, có thể triệt tiêu phần lợi ích xanh.
+
+Câu 31: Vấn đề an toàn thông tin trong mobile commerce: Subscription models như Stitch Fix có rủi ro nếu?
+A. Giảm rủi ro
+B. Chỉ giao hàng
+C. Không thu thập dữ liệu
+D. Dữ liệu cá nhân (kích cỡ, sở thích) bị lộ dẫn đến lừa đảo cá nhân hóa
+Đáp án: D
+Mã: C834
+Gợi ý: Các dịch vụ chọn đồ định kỳ lưu giữ hồ sơ cá nhân rất chi tiết (số đo, phong cách, địa chỉ), nếu lộ sẽ dễ bị kẻ xấu lợi dụng lừa đảo nhắm mục tiêu.
+Giải thích: Chương 8 (Bảo mật m-commerce · Mã C834): Hồ sơ chi tiết về số đo, sở thích và địa chỉ trong các gói đăng ký nếu bị rò rỉ sẽ giúp kẻ gian thực hiện các cuộc tấn công lừa đảo cá nhân hóa (spear phishing) có độ tin cậy cao.
+
+Câu 32: Phân tích sức khỏe số: Omnichannel có thể góp phần vào nghiện mua sắm bằng cách?
+A. Giảm tích hợp
+B. Tích hợp seamless giữa online và offline, khuyến khích mua impulsively
+C. Không dùng mobile
+D. Chỉ mua cần thiết
+Đáp án: B
+Mã: C834
+Gợi ý: Trải nghiệm quá mượt mà (seamless) xóa bỏ mọi ma sát thanh toán, kích thích mua sắm bốc đồng (impulsive buying).
+Giải thích: Chương 8 (Sức khỏe số & Omnichannel · Mã C834): Sự kết nối liền mạch giữa cửa hàng trực tiếp, web và app di động loại bỏ rào cản thanh toán, dễ kích thích hành vi mua sắm bốc đồng và lệ thuộc tiêu dùng.
+
+Câu 33: Đạo đức trong supply chain: Walmart và Amazon đạt lợi thế bằng logistics, nhưng có thể gây vấn đề gì về bền vững?
+A. Không logistics
+B. Tăng áp lực lên nhà cung cấp, dẫn đến lao động kém bền vững
+C. Giảm áp lực
+D. Chỉ giá thấp
+Đáp án: B
+Mã: C834
+Gợi ý: Ép giá và yêu cầu thời gian giao hàng quá gấp buộc nhà cung cấp phải cắt giảm chi phí nhân công hoặc an toàn lao động.
+Giải thích: Chương 8 (Đạo đức chuỗi cung ứng · Mã C834): Áp lực tối ưu tốc độ và giá rẻ từ các tập đoàn bán lẻ lớn có thể đẩy gánh nặng sang nhà cung cấp, dẫn đến điều kiện làm việc khắc nghiệt và lao động kém bền vững.
+
+Câu 34: Quyền riêng tư trong e-commerce: Dữ liệu từ loyalty programs có thể bị lạm dụng nếu?
+A. Không thu thập
+B. Giảm dữ liệu
+C. Bán cho bên thứ ba, vi phạm quy định như GDPR
+D. Chỉ dùng nội bộ
+Đáp án: C
+Mã: C834
+Gợi ý: Bán dữ liệu hồ sơ khách hàng trái phép vi phạm trực tiếp các đạo luật bảo vệ dữ liệu như GDPR.
+Giải thích: Chương 8 (Quyền riêng tư & GDPR · Mã C834): Việc tự ý bán hoặc chuyển giao dữ liệu lịch sử mua sắm từ chương trình khách hàng thân thiết cho bên thứ ba vi phạm nghiêm trọng các quy định bảo vệ dữ liệu như GDPR.
+
+Câu 35: Đánh giá bền vững: Fulfillment as a Service (FaaS) tối ưu hóa giao hàng, nhưng có thể tăng?
+A. Không giao hàng
+B. Bao bì nhựa và khí thải nếu không quản lý xanh
+C. Giảm bao bì
+D. Chỉ bán ở cửa hàng
+Đáp án: B
+Mã: C834
+Gợi ý: Mở rộng giao nhận nhanh quy mô lớn mà thiếu vật liệu tái chế hoặc xe điện vẫn làm gia tăng rác thải bao bì và phát thải.
+Giải thích: Chương 8 (Mặt trái FaaS · Mã C834): Nếu thiếu tiêu chuẩn đóng gói xanh và phương tiện thân thiện môi trường, tốc độ xử lý đơn hàng cao qua FaaS có thể làm tăng rác thải bao bì nhựa và khí thải giao nhận.
+
+Câu 36: Vấn đề sức khỏe số trong m-commerce: Mobile payment khuyến khích chi tiêu nhanh, dẫn đến?
+A. Nợ nần và stress tài chính do thiếu suy nghĩ
+B. Không payment
+C. Giảm chi tiêu
+D. Chỉ tiền mặt
+Đáp án: A
+Mã: C834
+Gợi ý: Thanh toán một chạm hoặc mua trước trả sau làm giảm "cảm giác đau khi trả tiền", dễ gây vung tay quá trán.
+Giải thích: Chương 8 (Tác động thanh toán di động · Mã C834): Thanh toán di động quá nhanh và tiện lợi khiến người dùng dễ chi tiêu thiếu cân nhắc, tích lũy nợ nần và chịu căng thẳng tài chính.
+
+Câu 37: Phân tích đạo đức: Facial recognition ở Amazon Go có thể vi phạm quyền con người nếu?
+A. Sử dụng để giám sát mà không có lựa chọn opt-out
+B. Tăng opt-in
+C. Chỉ dùng QR
+D. Không giám sát
+Đáp án: A
+Mã: C834
+Gợi ý: Khách hàng phải có quyền từ chối (opt-out) việc thu thập dữ liệu sinh trắc học khuôn mặt của mình.
+Giải thích: Chương 8 (Quyền từ chối sinh trắc học · Mã C834): Triển khai nhận diện khuôn mặt để giám sát hàng loạt mà không cho người dân lựa chọn từ chối (opt-out) xâm phạm quyền tự chủ và quyền riêng tư cá nhân.
+
+Câu 38: An toàn thông tin trong omnichannel: Tích hợp dữ liệu giữa channels có rủi ro?
+A. Giảm rủi ro
+B. Chỉ một channel
+C. Không tích hợp
+D. Lỗ hổng bảo mật dẫn đến breach dữ liệu toàn hệ thống
+Đáp án: D
+Mã: C834
+Gợi ý: Khi mọi kênh bán hàng nối chung một kho dữ liệu khách hàng, một điểm yếu ở bất kỳ kênh nào cũng có thể làm lộ toàn bộ.
+Giải thích: Chương 8 (Rủi ro tích hợp đa kênh · Mã C834): Đồng bộ dữ liệu tập trung xuyên suốt các kênh tạo thuận lợi nhưng cũng khiến một lỗ hổng ở kênh vệ tinh có thể dẫn đến rò rỉ dữ liệu toàn hệ thống.
+
+Câu 39: Bền vững trong retailing: Subscription models giảm lãng phí, nhưng có thể tăng nếu?
+A. Khách hàng hủy và trả hàng thường xuyên, tăng vận chuyển
+B. Chỉ mua một lần
+C. Giảm trả hàng
+D. Không hủy
+Đáp án: A
+Mã: C834
+Gợi ý: Chu trình giao đi rồi khách trả lại hàng liên tục (reverse logistics) làm đội chi phí môi trường.
+Giải thích: Chương 8 (Bền vững trong Subscription · Mã C834): Với các dịch vụ gửi hộp đồ thử định kỳ, nếu tỷ lệ hoàn trả và hủy đơn cao sẽ làm phát sinh thêm nhiều lượt vận chuyển hai chiều, gây hại môi trường.
+
+Câu 40: Suy luận tổng hợp: Trong môi trường số, retailing như Amazon Go cân bằng giữa tiện lợi và các vấn đề đạo đức/quyền riêng tư bằng cách?
+A. Chỉ tập trung doanh thu
+B. Không cần minh bạch
+C. Giảm tiện lợi
+D. Cần minh bạch và đồng ý từ khách hàng để thu thập dữ liệu
+Đáp án: D
+Mã: C834
+Gợi ý: Giải pháp bền vững nhất là vẫn mang lại tiện lợi nhưng phải công khai cách dùng dữ liệu và tôn trọng quyền đồng ý của khách.
+Giải thích: Chương 8 (Cân bằng tiện lợi & đạo đức · Mã C834): Doanh nghiệp bán lẻ thông minh chỉ phát triển bền vững khi giữ được sự tiện lợi công nghệ song song với minh bạch chính sách dữ liệu và xin sự đồng ý rõ ràng từ khách hàng.

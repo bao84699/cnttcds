@@ -1,0 +1,401 @@
+CHƯƠNG 1: CHUYỂN ĐỔI SỐ, MÔ HÌNH KINH DOANH SỐ & ỨNG DỤNG AI TRONG DOANH NGHIỆP
+
+Câu 1: Kinh tế theo nhu cầu là hoạt động kinh tế được tạo ra bởi các công ty công nghệ nhằm mục đích gì?
+A. Đáp ứng ngay lập tức việc cung cấp sản phẩm và dịch vụ.
+B. Chia sẻ hàng hóa hoặc dịch vụ giữa các cá nhân tư nhân.
+C. Cung cấp các hệ thống ERP phức tạp.
+D. Cho phép khách hàng sở hữu tài sản.
+Đáp án: A
+Mã: C111
+Gợi ý: Nghĩ về nghĩa của cụm "on-demand" (khi cần là có ngay).
+Giải thích: Chương 1 (Kinh tế theo nhu cầu · Mã C111): Kinh tế theo nhu cầu (On-demand economy) sử dụng nền tảng số để kết nối và đáp ứng ngay lập tức nhu cầu sản phẩm hoặc dịch vụ của người tiêu dùng.
+
+Câu 2: Mô hình kinh doanh nào cho phép khách hàng được cấp quyền sử dụng tạm thời sản phẩm/dịch vụ nhưng không sở hữu chúng?
+A. On-Demand (Theo nhu cầu)
+B. Access-over-Ownership (Truy cập thay vì Sở hữu)
+C. Freemium (miễn phí một phần)
+D. Subscription (Đăng ký)
+Đáp án: B
+Mã: C111
+Gợi ý: Tên tiếng Anh của mô hình nhấn mạnh quyền "truy cập" thay vì "sở hữu".
+Giải thích: Chương 1 (Mô hình kinh doanh số · Mã C111): Mô hình Access-over-Ownership cho phép người dùng trả phí để sử dụng tạm thời tài sản hoặc dịch vụ (như thuê xe theo giờ) mà không cần mua đứt quyền sở hữu.
+
+Câu 3: Số hóa (Digitization) là gì?
+A. Việc sử dụng Trí tuệ nhân tạo (AI) để tự động hóa.
+B. Việc tái cấu trúc triệt để quy trình kinh doanh.
+C. Quá trình chuyển đổi bất kỳ loại hoạt động hoặc thông tin nào thành định dạng kỹ thuật số.
+D. Việc thay đổi căn bản cách thức hoạt động của công ty.
+Đáp án: C
+Mã: C111
+Gợi ý: Phân biệt Digitization (chuyển đổi định dạng sang số) với Digital Transformation (chuyển đổi cách vận hành).
+Giải thích: Chương 1 (Khái niệm Số hóa · Mã C111): Số hóa (Digitization) là bước chuyển đổi thông tin, tài liệu hoặc hoạt động từ dạng vật lý/tương tự sang định dạng kỹ thuật số để máy tính xử lý được.
+
+Câu 4: Mô hình kinh doanh (Business model) được định nghĩa là gì?
+A. Các bước chính thức hóa quy trình kinh doanh.
+B. Chiến lược cốt lõi của công ty để tạo ra lợi nhuận.
+C. Kế hoạch mua sắm tài nguyên IT.
+D. Sơ đồ tổ chức của một công ty.
+Đáp án: B
+Mã: C111
+Gợi ý: Trọng tâm của mô hình kinh doanh là cách doanh nghiệp tạo giá trị và thu về lợi nhuận.
+Giải thích: Chương 1 (Mô hình kinh doanh · Mã C111): Mô hình kinh doanh là chiến lược cốt lõi mô tả cách thức một tổ chức tạo ra, phân phối giá trị và thu về lợi nhuận.
+
+Câu 5: Một trong sáu mục tiêu kinh doanh mà IT nên tập trung vào là "Phát triển sản phẩm" (Product development) nhằm mục đích gì?
+A. Tự động hóa các quy trình thủ công hiện có.
+B. Tăng cường hiệu quả các quy trình kinh doanh nội bộ.
+C. Giảm chi phí giao dịch.
+D. Giúp doanh nghiệp phản ứng nhanh chóng trước nhu cầu thay đổi của khách hàng.
+Đáp án: D
+Mã: C111
+Gợi ý: Phát triển sản phẩm gắn với việc đáp ứng thị trường và khách hàng kịp thời.
+Giải thích: Chương 1 (Mục tiêu kinh doanh của IT · Mã C111): Tập trung vào phát triển sản phẩm giúp doanh nghiệp đổi mới nhanh và phản ứng kịp thời trước sự thay đổi nhu cầu của khách hàng.
+
+Câu 6: Mô hình kinh doanh Freemium hoạt động như thế nào?
+A. Khách hàng nhận được phiên bản sản phẩm/dịch vụ miễn phí cơ bản và có tùy chọn nâng cấp lên phiên bản trả phí.
+B. Khách hàng là "sản phẩm".
+C. Khách hàng trả tiền để truy cập tạm thời.
+D. Khách hàng trả phí hàng tháng cho dịch vụ.
+Đáp án: A
+Mã: C111
+Gợi ý: Freemium là ghép của "Free" (miễn phí) và "Premium" (cao cấp/trả phí).
+Giải thích: Chương 1 (Mô hình Freemium · Mã C111): Freemium cung cấp miễn phí các tính năng cơ bản để thu hút đông đảo người dùng, sau đó thu phí khi họ nâng cấp lên gói tính năng nâng cao.
+
+Câu 7: Kiến trúc IT (IT architecture) là gì?
+A. Hệ điều hành và phần cứng máy tính.
+B. Các hệ thống thông tin lỗi thời đã được duy trì qua nhiều thập kỷ.
+C. Tập hợp các tầng phần cứng, phần mềm và mạng.
+D. Quá trình lập kế hoạch, mua lại, xây dựng, điều chỉnh và giao tiếp với các nguồn lực IT được triển khai trong một tổ chức.
+Đáp án: D
+Mã: C111
+Gợi ý: Chú ý phân biệt định nghĩa toàn diện về quản trị và triển khai nguồn lực IT trong tổ chức.
+Giải thích: Chương 1 (Kiến trúc IT · Mã C111): Kiến trúc IT bao gồm toàn bộ quá trình lập kế hoạch, mua sắm, xây dựng, điều chỉnh và tương tác với các nguồn lực công nghệ thông tin của tổ chức.
+
+Câu 8: Chữ 'C' trong SMAC là viết tắt của công nghệ hội tụ nào?
+A. Control
+B. Collaboration
+C. Cloud
+D. Content
+Đáp án: C
+Mã: C111
+Gợi ý: SMAC gồm Social, Mobile, Analytics và một nền tảng điện toán đám mây.
+Giải thích: Chương 1 (Công nghệ hội tụ SMAC · Mã C111): SMAC là viết tắt của 4 trụ cột công nghệ gồm Social (Xã hội), Mobile (Di động), Analytics (Phân tích) và Cloud (Đám mây).
+
+Câu 9: Điện toán đám mây là hệ thống máy tính trên internet cung cấp gì?
+A. Các nguồn lực tính toán được chia sẻ.
+B. Mạng nội bộ riêng biệt.
+C. Các hệ thống cũ (legacy systems).
+D. Các thiết bị phần cứng cá nhân độc quyền.
+Đáp án: A
+Mã: C111
+Gợi ý: Đám mây cho phép nhiều người dùng dùng chung hạ tầng tài nguyên qua Internet.
+Giải thích: Chương 1 (Điện toán đám mây · Mã C111): Điện toán đám mây cung cấp theo yêu cầu các nguồn lực tính toán dùng chung (máy chủ, lưu trữ, phần mềm) thông qua Internet.
+
+Câu 10: Theo mô hình ba thành phần của quy trình kinh doanh, "Inputs" (Đầu vào) bao gồm những gì?
+A. Hoạt động chuyển đổi.
+B. Sản phẩm, dịch vụ, kế hoạch.
+C. Nguyên liệu thô, dữ liệu, kiến thức, chuyên môn.
+D. Khách hàng và đối thủ cạnh tranh.
+Đáp án: C
+Mã: C111
+Gợi ý: Inputs là những tài nguyên cần đưa vào trước khi thực hiện bước xử lý/chuyển đổi.
+Giải thích: Chương 1 (Quy trình kinh doanh · Mã C111): Trong mô hình Inputs – Processing – Outputs, đầu vào bao gồm nguyên liệu thô, dữ liệu, kiến thức và chuyên môn phục vụ hoạt động chuyển đổi.
+
+Câu 11: Tác động mạnh mẽ nhất của mô hình SMAC đối với hoạt động kinh doanh là gì?
+A. Giảm chi phí phần cứng.
+B. Cho phép các công ty cung cấp trải nghiệm khách hàng độc đáo và theo nhu cầu (on-demand), vượt trội hơn đối thủ cạnh tranh.
+C. Giúp các công ty tránh sự kiểm soát của chính phủ.
+D. Chỉ liên quan đến việc sử dụng ứng dụng di động.
+Đáp án: B
+Mã: C121
+Gợi ý: Sự kết hợp Social + Mobile + Analytics + Cloud tạo ra lợi thế cạnh tranh trực tiếp về trải nghiệm khách hàng.
+Giải thích: Chương 1 (Tác động của SMAC · Mã C121): SMAC giúp doanh nghiệp cá nhân hóa và cung cấp trải nghiệm khách hàng theo nhu cầu tức thời, tạo ưu thế vượt trội so với đối thủ.
+
+Câu 12: Bước đầu tiên trong tám giai đoạn của Tái cấu trúc Quy trình Kinh doanh (BPR) là gì?
+A. Thực hiện Cải tiến Liên tục (Perform Continuous Improvement).
+B. Phát triển Tầm nhìn và Mục tiêu (Develop Vision and Objectives).
+C. Thực hiện Quy trình mới (Implement New Process).
+D. Đánh giá quy trình mới (Evaluate New Process).
+Đáp án: B
+Mã: C121
+Gợi ý: Trước khi thiết kế hay triển khai quy trình mới, tổ chức cần xác định đích đến chiến lược.
+Giải thích: Chương 1 (Tái cấu trúc quy trình BPR · Mã C121): Giai đoạn đầu tiên của BPR là Phát triển Tầm nhìn và Mục tiêu để định hướng toàn bộ quá trình tái thiết kế quy trình.
+
+Câu 13: Sau khi quy trình mới được đánh giá (Bước 7), bước cuối cùng trong BPR là gì?
+A. Tự động hóa các quy trình cũ.
+B. Đưa quy trình mới vào vận hành.
+C. Xác định đòn bẩy thay đổi.
+D. Thực hiện Cải tiến Liên tục (Perform Continuous Improvement).
+Đáp án: D
+Mã: C121
+Gợi ý: Sau khi đánh giá (Bước 7), quy trình không dừng lại mà tiếp tục được tối ưu hóa lâu dài.
+Giải thích: Chương 1 (Tái cấu trúc quy trình BPR · Mã C121): Bước thứ 8 (bước cuối cùng) trong BPR là Thực hiện Cải tiến Liên tục để duy trì và nâng cao hiệu quả quy trình mới.
+
+Câu 14: Ví dụ nào sau đây là công ty Access-over-Ownership?
+A. Netflix.
+B. Zipcar.
+C. Google.
+D. Uber.
+Đáp án: B
+Mã: C121
+Gợi ý: Công ty cho thuê xe tự lái theo giờ/ngày mà khách hàng không sở hữu chiếc xe.
+Giải thích: Chương 1 (Mô hình Access-over-Ownership · Mã C121): Zipcar là ví dụ điển hình cho mô hình Truy cập thay vì Sở hữu vì người dùng chỉ trả phí thuê xe sử dụng tạm thời thay vì mua xe.
+
+Câu 15: Mô hình kinh doanh Ecosystem bao gồm điều gì?
+A. Khách hàng là "sản phẩm".
+B. Khách hàng được bán một bộ sản phẩm/dịch vụ phụ thuộc lẫn nhau mà khi mua, giá trị sẽ tăng lên dựa trên số lượng sở hữu.
+C. Khách hàng chỉ trả tiền thuê hàng tháng.
+D. Khách hàng được cung cấp phiên bản cơ bản miễn phí.
+Đáp án: B
+Mã: C121
+Gợi ý: Hệ sinh thái (Ecosystem) tạo giá trị cộng hưởng khi người dùng dùng nhiều sản phẩm/dịch vụ liên kết với nhau.
+Giải thích: Chương 1 (Mô hình Ecosystem · Mã C121): Trong mô hình hệ sinh thái, các sản phẩm và dịch vụ gắn kết, bổ trợ lẫn nhau giúp giá trị trải nghiệm tăng lên khi khách hàng sử dụng càng nhiều thành phần.
+
+Câu 16: Để trở thành một "informed user" (người dùng hiểu biết), bạn cần hiểu những điều gì?
+A. Hiểu cách IT có thể cải thiện hiệu suất tổ chức và nâng cao trải nghiệm khách hàng.
+B. Chỉ tập trung vào các hệ thống cũ.
+C. Chỉ biết cách tự sửa chữa phần cứng.
+D. Chỉ tập trung vào cách IT tác động đến hiệu suất công việc.
+Đáp án: A
+Mã: C121
+Gợi ý: Người dùng hiểu biết nhìn thấy cả hiệu suất bên trong tổ chức lẫn giá trị mang lại cho khách hàng.
+Giải thích: Chương 1 (Người dùng hiểu biết · Mã C121): Một "informed user" cần hiểu cách công nghệ thông tin cải thiện hiệu quả vận hành của tổ chức đồng thời nâng cao trải nghiệm khách hàng.
+
+Câu 17: Sau khi Uber mở rộng ra ngoài Hoa Kỳ, họ đã gặp phải những khó khăn gì ở các quốc gia như Trung Quốc, Nga, Ấn Độ và Đông Nam Á?
+A. Các vấn đề về múi giờ.
+B. Kháng cự và cạnh tranh từ các công ty địa phương.
+C. Thiếu tài xế biết nói tiếng Anh.
+D. Công nghệ ứng dụng di động không hoạt động.
+Đáp án: B
+Mã: C131
+Gợi ý: Tại mỗi khu vực như Trung Quốc (Didi), Đông Nam Á (Grab), Uber đối đầu với các đối thủ bản địa rất mạnh.
+Giải thích: Chương 1 (Case study Uber · Mã C131): Khi mở rộng quốc tế, Uber vấp phải sự kháng cự pháp lý và cạnh tranh gay gắt từ các nền tảng gọi xe địa phương am hiểu thị trường bản địa.
+
+Câu 18: Chiến lược tăng trưởng hiệu quả của Airbnb (ngoài việc mở rộng địa lý) bao gồm điều gì?
+A. Xây dựng các khách sạn riêng của họ.
+B. Phát triển các tính năng dịch vụ khách hàng mới, chẳng hạn như "Airbnb Plus" và "Trải nghiệm du lịch" (Travel Experiences).
+C. Hạn chế danh sách phòng cho thuê trong các căn hộ.
+D. Chỉ tập trung vào các thị trường lớn ở Mỹ.
+Đáp án: B
+Mã: C131
+Gợi ý: Airbnb mở rộng sang phân khúc chỗ ở chất lượng kiểm định và các hoạt động trải nghiệm tại điểm đến.
+Giải thích: Chương 1 (Case study Airbnb · Mã C131): Bên cạnh mở rộng thị trường, Airbnb tăng trưởng bằng cách tung ra các dịch vụ giá trị gia tăng như Airbnb Plus và Travel Experiences.
+
+Câu 19: Yếu tố nào đang thúc đẩy các doanh nghiệp chuyển đổi kỹ thuật số các mô hình kinh doanh hiện có?
+A. Vì khách hàng đang đòi hỏi nhiều hơn (dịch vụ tốt hơn, nhanh hơn) và IT giúp đáp ứng những nhu cầu đó.
+B. Để giảm lương cho nhân viên.
+C. Để loại bỏ các hệ thống cũ (legacy systems).
+D. Bắt buộc bởi chính phủ.
+Đáp án: A
+Mã: C131
+Gợi ý: Động lực lớn nhất của chuyển đổi số xuất phát từ kỳ vọng ngày càng cao của khách hàng và năng lực đáp ứng của IT.
+Giải thích: Chương 1 (Động lực chuyển đổi số · Mã C131): Kỳ vọng của khách hàng về dịch vụ nhanh hơn, tiện lợi hơn cùng sự tiến bộ của IT là lực đẩy chính buộc doanh nghiệp chuyển đổi số mô hình kinh doanh.
+
+Câu 20: BPR khác với cải tiến quy trình kinh doanh liên tục (BPM) như thế nào?
+A. BPR tập trung vào tự động hóa, còn BPM tập trung vào xóa bỏ.
+B. BPR chỉ áp dụng cho quy trình đa chức năng, còn BPM chỉ áp dụng cho quy trình chính thức.
+C. BPR chỉ áp dụng IT, còn BPM không áp dụng IT.
+D. BPR là thiết kế lại triệt để các quy trình cốt lõi để đạt được sự cải thiện đáng kể, còn BPM là phương pháp luận, công cụ và công nghệ để hỗ trợ và liên tục cải tiến.
+Đáp án: D
+Mã: C131
+Gợi ý: BPR nhấn mạnh thay đổi đột phá/triệt để (radical redesign), còn BPM nhấn mạnh quản trị và cải tiến liên tục.
+Giải thích: Chương 1 (Phân biệt BPR và BPM · Mã C131): BPR tái thiết kế triệt để quy trình cốt lõi để tạo bước nhảy vọt, trong khi BPM là hệ thống phương pháp và công cụ giúp theo dõi, tối ưu và cải tiến liên tục.
+
+Câu 21: Trong chuyển đổi số doanh nghiệp, đặc điểm bản chất nào giúp phân biệt AI nền tảng với ứng dụng AI đơn lẻ?
+A. AI nền tảng chủ yếu tối ưu hiệu năng hạ tầng CNTT
+B. AI nền tảng có khả năng tích hợp và dùng chung cho nhiều quy trình
+C. AI nền tảng hoạt động độc lập với dữ liệu doanh nghiệp
+D. AI nền tảng tập trung giải quyết một bài toán nghiệp vụ cụ thể
+Đáp án: B
+Mã: C115
+Gợi ý: Từ khóa là "nền tảng" (platform) — không đứng riêng lẻ cho một tác vụ duy nhất.
+Giải thích: Chương 1 (AI nền tảng · Mã C115): AI nền tảng đóng vai trò hạ tầng thông minh dùng chung, dễ dàng tích hợp vào nhiều quy trình và phòng ban khác nhau thay vì chỉ phục vụ một tác vụ rời rạc.
+
+Câu 22: Khi nói công cụ số là “công cụ nhận thức mở rộng”, cách hiểu phù hợp nhất là:
+A. Công cụ số hỗ trợ con người xử lý thông tin và ra quyết định tốt hơn
+B. Công cụ số tự động hóa quy trình mà không cần can thiệp của con người
+C. Công cụ số chủ yếu thực hiện các tác vụ lưu trữ và truy xuất dữ liệu
+D. Công cụ số thay thế hoàn toàn tư duy và phán đoán của con người
+Đáp án: A
+Mã: C115
+Gợi ý: "Mở rộng" nhận thức nghĩa là hỗ trợ nâng cao năng lực con người chứ không thay thế hoàn toàn.
+Giải thích: Chương 1 (Công cụ nhận thức mở rộng · Mã C115): Công cụ số đóng vai trò trợ lực trí tuệ, giúp con người tổng hợp, phân tích thông tin nhanh và đưa ra quyết định chính xác hơn.
+
+Câu 23: Ví dụ nào sau đây phản ánh đúng việc AI được vận dụng để giải quyết vấn đề đơn giản trong doanh nghiệp?
+A. Tối ưu kiến trúc vi xử lý cho trung tâm dữ liệu
+B. Phát triển thuật toán mã hóa thế hệ mới
+C. Phân loại yêu cầu khách hàng và gợi ý phản hồi phù hợp
+D. Thiết kế hệ điều hành chuyên dụng
+Đáp án: C
+Mã: C115
+Gợi ý: Chọn tác vụ nghiệp vụ phổ biến, ít rủi ro như phân loại ticket/yêu cầu và gợi ý câu trả lời.
+Giải thích: Chương 1 (Ứng dụng AI bước đầu · Mã C115): Phân loại yêu cầu khách hàng và gợi ý phản hồi là bài toán nghiệp vụ đơn giản, lặp lại nhiều và dễ mang lại giá trị nhanh cho doanh nghiệp.
+
+Câu 24: Giao tiếp số trong doanh nghiệp khác giao tiếp truyền thống chủ yếu ở điểm nào?
+A. Phụ thuộc vào nền tảng công nghệ và dữ liệu số
+B. Giảm vai trò phản hồi của con người
+C. Không cần xem xét ngữ cảnh trao đổi
+D. Không đòi hỏi kỹ năng giao tiếp
+Đáp án: A
+Mã: C115
+Gợi ý: Kênh trao đổi và thông tin trong giao tiếp số vận hành trên hạ tầng công nghệ và dữ liệu.
+Giải thích: Chương 1 (Giao tiếp số · Mã C115): Giao tiếp số diễn ra thông qua các nền tảng công nghệ và dựa trên dữ liệu số, cho phép kết nối đa chiều và lưu vết thông tin dễ dàng.
+
+Câu 25: Danh tính số của một cá nhân trong doanh nghiệp được hiểu chính xác nhất là:
+A. Thông tin về thiết bị và phần mềm sử dụng
+B. Tập hợp thuộc tính định danh, vai trò và quyền truy cập
+C. Hồ sơ lưu trữ trong hệ thống CNTT
+D. Địa chỉ mạng và vị trí làm việc
+Đáp án: B
+Mã: C115
+Gợi ý: Danh tính số gắn với việc xác định "bạn là ai", giữ vai trò gì và được phép truy cập gì.
+Giải thích: Chương 1 (Danh tính số · Mã C115): Danh tính số là tập hợp các thuộc tính định danh (tài khoản, thông tin cá nhân) gắn liền với vai trò và quyền truy cập của cá nhân trong hệ thống số.
+
+Câu 26: Mục tiêu cốt lõi của quản lý danh tính số trong doanh nghiệp là:
+A. Chuẩn hóa giao diện người dùng
+B. Đảm bảo đúng người, đúng quyền, đúng thời điểm truy cập
+C. Giảm chi phí vận hành công nghệ
+D. Nâng cao hiệu năng hệ thống CNTT
+Đáp án: B
+Mã: C115
+Gợi ý: Nguyên tắc vàng của quản lý truy cập và danh tính (IAM) xoay quanh 3 chữ "đúng".
+Giải thích: Chương 1 (Quản lý danh tính số · Mã C115): Quản lý danh tính số nhằm xác thực và phân quyền chặt chẽ, bảo đảm đúng người được cấp đúng quyền hạn vào đúng thời điểm cần thiết.
+
+Câu 27: Công cụ cộng tác số mang lại giá trị chính nào cho doanh nghiệp?
+A. Chuẩn hóa cách thức làm việc cá nhân
+B. Tăng mức độ kiểm soát thủ công
+C. Hỗ trợ phối hợp công việc theo thời gian thực
+D. Giảm nhu cầu chia sẻ thông tin giữa các bộ phận
+Đáp án: C
+Mã: C115
+Gợi ý: Cộng tác (collaboration) nhấn mạnh sự phối hợp tức thời giữa nhiều thành viên.
+Giải thích: Chương 1 (Công cụ cộng tác số · Mã C115): Các nền tảng cộng tác số giúp đội ngũ cùng chỉnh sửa, trao đổi và phối hợp công việc theo thời gian thực dù làm việc từ xa.
+
+Câu 28: Chatbot AI trong doanh nghiệp thường được triển khai với mục đích chính là:
+A. Hỗ trợ giao tiếp và xử lý các yêu cầu lặp lại
+B. Phân tích hiệu năng hệ thống
+C. Quản trị hạ tầng mạng nội bộ
+D. Thay thế hoàn toàn bộ phận chăm sóc khách hàng
+Đáp án: A
+Mã: C115
+Gợi ý: Chatbot rất hiệu quả với các câu hỏi thường gặp và tương tác trực tuyến liên tục.
+Giải thích: Chương 1 (Chatbot AI · Mã C115): Chatbot AI giúp tiếp nhận, phản hồi nhanh các yêu cầu lặp đi lặp lại của khách hàng hoặc nhân viên 24/7, giảm tải cho nhân sự xử lý ca phức tạp.
+
+Câu 29: Công cụ số chỉ thực sự phát huy hiệu quả khi:
+A. Được tích hợp vào quy trình nghiệp vụ cụ thể
+B. Không cần dữ liệu đầu vào
+C. Không cần đào tạo người sử dụng
+D. Được triển khai độc lập với quy trình nghiệp vụ
+Đáp án: A
+Mã: C115
+Gợi ý: Công nghệ tách rời quy trình vận hành thực tế sẽ khó tạo ra giá trị kinh doanh.
+Giải thích: Chương 1 (Triển khai công cụ số · Mã C115): Công cụ số chỉ mang lại hiệu quả thực chất khi gắn kết chặt chẽ và tối ưu hóa trực tiếp một quy trình nghiệp vụ cụ thể của doanh nghiệp.
+
+Câu 30: Hợp tác số cho phép doanh nghiệp đa chi nhánh:
+A. Làm việc hiệu quả mà không cần kết nối mạng
+B. Giảm tính minh bạch trong trao đổi
+C. Tăng độ trễ trong giao tiếp nội bộ
+D. Phối hợp và chia sẻ tài nguyên không phụ thuộc vị trí địa lý
+Đáp án: D
+Mã: C115
+Gợi ý: Lợi thế lớn nhất với doanh nghiệp nhiều chi nhánh là xóa bỏ rào cản khoảng cách.
+Giải thích: Chương 1 (Hợp tác số · Mã C115): Nền tảng hợp tác số giúp các chi nhánh ở nhiều địa điểm khác nhau phối hợp công việc và chia sẻ tài nguyên thông suốt không phụ thuộc vị trí địa lý.
+
+Câu 31: AI được xem là công nghệ xuyên suốt trong chuyển đổi số vì:
+A. Chỉ phục vụ cho bộ phận CNTT
+B. Có khả năng hỗ trợ nhiều lĩnh vực nghiệp vụ khác nhau
+C. Không cần sự tham gia của con người
+D. Không phụ thuộc vào dữ liệu doanh nghiệp
+Đáp án: B
+Mã: C115
+Gợi ý: Từ chăm sóc khách hàng, tài chính, nhân sự đến chuỗi cung ứng đều có thể ứng dụng AI.
+Giải thích: Chương 1 (Vai trò xuyên suốt của AI · Mã C115): AI có tính ứng dụng rộng rãi, hỗ trợ tự động hóa và ra quyết định trên hầu hết các mảng nghiệp vụ trong quá trình chuyển đổi số.
+
+Câu 32: Danh tính số gắn trực tiếp nhất với yếu tố nào sau đây?
+A. Phần mềm ứng dụng đang sử dụng
+B. Con người và vai trò trong tổ chức
+C. Thiết bị và hệ điều hành
+D. Hạ tầng mạng doanh nghiệp
+Đáp án: B
+Mã: C115
+Gợi ý: Danh tính đại diện cho chủ thể thực hiện hành động và thẩm quyền của họ trong tổ chức.
+Giải thích: Chương 1 (Danh tính số · Mã C115): Danh tính số phản ánh trực tiếp thông tin định danh của con người cùng vai trò, vị trí và thẩm quyền của họ trong tổ chức.
+
+Câu 33: Một doanh nghiệp triển khai chatbot AI nhưng hiệu quả thấp. Nguyên nhân có khả năng cao nhất là:
+A. Dữ liệu và quy trình nghiệp vụ chưa được chuẩn hóa
+B. Nhân sự chưa quen sử dụng công cụ số
+C. Hạ tầng phần cứng chưa đủ mạnh
+D. Chưa sử dụng mô hình AI thế hệ mới
+Đáp án: A
+Mã: C125
+Gợi ý: AI hoạt động dựa trên chất lượng dữ liệu đầu vào và luồng quy trình rõ ràng.
+Giải thích: Chương 1 (Triển khai Chatbot AI · Mã C125): Nếu dữ liệu tri thức rời rạc và quy trình xử lý chưa chuẩn hóa, chatbot AI sẽ trả lời thiếu chính xác và không kết nối được với bước xử lý tiếp theo.
+
+Câu 34: Vai trò quan trọng nhất của AI trong giao tiếp số doanh nghiệp là:
+A. Phân tích ngữ nghĩa và ngữ cảnh để cá nhân hóa tương tác
+B. Chuẩn hóa nội dung trao đổi theo kịch bản cố định
+C. Lưu trữ lịch sử giao tiếp phục vụ báo cáo
+D. Tự động hóa luồng trao đổi thông tin
+Đáp án: A
+Mã: C125
+Gợi ý: Điểm mạnh vượt trội của AI so với kịch bản cứng là hiểu ý định và ngữ cảnh người dùng.
+Giải thích: Chương 1 (AI trong giao tiếp số · Mã C125): Nhờ xử lý ngôn ngữ tự nhiên, AI hiểu được ngữ nghĩa và ngữ cảnh hội thoại để phản hồi tự nhiên, cá nhân hóa theo từng đối tượng.
+
+Câu 35: Công cụ quản lý dự án số hỗ trợ hợp tác hiệu quả thông qua:
+A. Giao việc thủ công giữa các thành viên
+B. Giảm trách nhiệm cá nhân trong nhóm
+C. Phân quyền, theo dõi tiến độ và minh bạch thông tin
+D. Tách biệt các nhóm làm việc
+Đáp án: C
+Mã: C125
+Gợi ý: Các công cụ như Jira, Trello, Asana giúp mọi thành viên nắm rõ ai làm gì và đến đâu.
+Giải thích: Chương 1 (Quản lý dự án số · Mã C125): Công cụ quản lý dự án số tăng hiệu quả hợp tác nhờ phân rõ trách nhiệm, cập nhật tiến độ trực quan và minh bạch thông tin chung.
+
+Câu 36: Quản lý danh tính số không hiệu quả có thể dẫn đến:
+A. Gia tăng hiệu suất vận hành
+B. Giảm chi phí bảo mật
+C. Tăng khả năng mở rộng hệ thống
+D. Truy cập trái phép và rò rỉ dữ liệu
+Đáp án: D
+Mã: C125
+Gợi ý: Nếu cấp thừa quyền hoặc không thu hồi tài khoản kịp thời sẽ phát sinh lỗ hổng an ninh.
+Giải thích: Chương 1 (Rủi ro quản lý danh tính · Mã C125): Quản lý danh tính lỏng lẻo khiến kẻ xấu hoặc người không có thẩm quyền dễ xâm nhập trái phép, gây rò rỉ dữ liệu doanh nghiệp.
+
+Câu 37: Trong kiến trúc doanh nghiệp số, AI nền tảng thường đảm nhiệm vai trò:
+A. Cung cấp hạ tầng phần cứng
+B. Đảm bảo kết nối mạng
+C. Xử lý thông minh và hỗ trợ ra quyết định
+D. Hiển thị thông tin cho người dùng
+Đáp án: C
+Mã: C125
+Gợi ý: Lớp AI phân tích dữ liệu và đưa ra dự báo/gợi ý thông minh cho nghiệp vụ.
+Giải thích: Chương 1 (Kiến trúc doanh nghiệp số · Mã C125): AI nền tảng đóng vai trò bộ não xử lý dữ liệu thông minh, giúp tự động hóa nhận diện mẫu và hỗ trợ lãnh đạo, nhân viên ra quyết định.
+
+Câu 38: Quản lý danh tính số được xem là nền tảng của an ninh số vì:
+A. Có thể triển khai nhanh chóng
+B. Kiểm soát quyền truy cập mọi tài nguyên số
+C. Liên quan trực tiếp đến mật khẩu người dùng
+D. Không phụ thuộc chính sách tổ chức
+Đáp án: B
+Mã: C125
+Gợi ý: Trong môi trường đám mây và làm việc từ xa, danh tính trở thành vành đai bảo mật chính.
+Giải thích: Chương 1 (An ninh số & Danh tính · Mã C125): Mọi hành động đọc, sửa hay truyền dữ liệu đều đi qua xác thực danh tính; do đó kiểm soát danh tính là kiểm soát cửa ngõ vào mọi tài nguyên số.
+
+Câu 39: Hợp tác số tích hợp AI mang lại lợi ích vượt trội nào?
+A. Giảm vai trò của con người
+B. Giảm minh bạch trong phối hợp
+C. Gợi ý thông minh và hỗ trợ ra quyết định nhóm
+D. Giảm lượng dữ liệu trao đổi
+Đáp án: C
+Mã: C125
+Gợi ý: AI trong công cụ họp/làm việc nhóm giúp tóm tắt, đề xuất đầu việc và hỗ trợ quyết định nhanh.
+Giải thích: Chương 1 (Hợp tác số tích hợp AI · Mã C125): AI giúp tổng hợp thảo luận, gợi ý thông tin liên quan đúng lúc và hỗ trợ các thành viên ra quyết định nhóm nhanh và chính xác hơn.
+
+Câu 40: AI nên được áp dụng cho các bài toán đơn giản trong giai đoạn đầu nhằm:
+A. Giảm rủi ro và tăng khả năng chấp nhận của tổ chức
+B. Giảm nhu cầu đào tạo
+C. Tránh giới hạn thuật toán
+D. Bù đắp thiếu hụt dữ liệu
+Đáp án: A
+Mã: C125
+Gợi ý: Bắt đầu nhỏ với bài toán rõ ràng giúp chứng minh hiệu quả nhanh và giảm tâm lý e ngại đổi mới.
+Giải thích: Chương 1 (Lộ trình ứng dụng AI · Mã C125): Triển khai AI từ các bài toán đơn giản giúp kiểm soát rủi ro kỹ thuật/tài chính, tạo niềm tin và nâng cao sự đồng thuận trong tổ chức.
