@@ -1371,6 +1371,9 @@ Giải thích: Chương 9 (Hiệu ứng hộp đen · Mã C914): Black box effec
       }
       saveSession();
       closeModal();
+      if (window.CNTTAnalytics) {
+        window.CNTTAnalytics.trackEvent('exam_submit', { mode: S.mode, score: Number(score.toFixed(2)), total: S.ids.length });
+      }
       if (auto) {
         playChime('end');
         showToast('⏰ Hết giờ! Hệ thống đã tự động thu bài và chấm điểm.', 3600);
@@ -1749,6 +1752,7 @@ Giải thích: Chương 9 (Hiệu ứng hộp đen · Mã C914): Black box effec
 
     const { path, params } = currentRoute();
     renderChrome(path);
+    if (window.CNTTAnalytics) window.CNTTAnalytics.trackPage(path);
 
     if (path === '/session' && S) {
       renderSession();
